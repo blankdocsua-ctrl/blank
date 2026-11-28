@@ -1,4 +1,4 @@
-import { isFieldVisible, PAST_ONLY_DOC_DATE, todayIso, type DocumentDefinition } from "@/lib/documents";
+import { isFieldVisible, todayIso, type DocumentDefinition } from "@/lib/documents";
 import { daysBetweenIso, inclusiveDays, isValidIsoDate } from "@/lib/date";
 import { parseAmount } from "@/lib/words";
 
@@ -72,12 +72,6 @@ export function validateDocument(
         errors[field.name] = "positiveInteger";
       }
     }
-  }
-
-  // Власна дата претензії чи пояснювальної пишеться після події, тому майбутнє тут — помилка.
-  if (PAST_ONLY_DOC_DATE.has(doc.slug)) {
-    const own = values.date ?? "";
-    if (!errors.date && isValidIsoDate(own) && own > todayIso()) errors.date = "futureDate";
   }
 
   if (doc.dateRange) {

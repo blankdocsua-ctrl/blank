@@ -248,7 +248,24 @@ export function DocumentWorkspace({
       await navigator.clipboard.writeText(documentToText(model));
       setCopied(true);
     } catch {
-      setError(t("error"));
+      // Старий Safari чи заблокований Clipboard API — пробуємо класичний спосіб.
+      const text = documentToText(model);
+      const area = document.createElement("textarea");
+      area.value = text;
+      area.setAttribute("readonly", "");
+      area.style.position = "fixed";
+      area.style.opacity = "0";
+      document.body.appendChild(area);
+      area.select();
+      let ok = false;
+      try {
+        ok = document.execCommand("copy");
+      } catch {
+        ok = false;
+      }
+      area.remove();
+      if (ok) setCopied(true);
+      else setError(t("error"));
     }
   }
 
@@ -297,7 +314,7 @@ export function DocumentWorkspace({
       <Button
         type="button"
         size={compact ? "sm" : "default"}
-        className="gap-1.5 px-3 text-[11px] sm:text-xs"
+        className="col-span-2 h-11 gap-2 px-3 text-[12px] sm:text-[13px]"
         disabled={busy !== null}
         onClick={() => download("pdf")}
         title={!validation.valid ? remainingHint : undefined}
@@ -313,7 +330,7 @@ export function DocumentWorkspace({
         type="button"
         variant="outline"
         size={compact ? "sm" : "default"}
-        className="gap-1.5 px-3 text-[11px] sm:text-xs"
+        className="h-10 gap-1.5 border-[color:var(--input)] px-3 text-[11.5px]"
         disabled={busy !== null}
         onClick={() => download("docx")}
         title={!validation.valid ? remainingHint : undefined}
@@ -329,7 +346,7 @@ export function DocumentWorkspace({
         type="button"
         variant="outline"
         size={compact ? "sm" : "default"}
-        className="col-span-2 gap-1.5 px-3 text-[11px] sm:text-xs"
+        className="h-10 gap-1.5 px-3 text-[11.5px]"
         onClick={copyText}
       >
         {copied ? <Check className="size-4" strokeWidth={3} aria-hidden="true" /> : <Copy className="size-4" aria-hidden="true" />}
@@ -339,7 +356,7 @@ export function DocumentWorkspace({
         type="button"
         variant="ghost"
         size={compact ? "sm" : "default"}
-        className="gap-1.5 border border-border bg-card/60 px-3 text-[11px] sm:text-xs"
+        className="h-9 gap-1.5 border border-border bg-card/50 px-3 text-[11.5px]"
         disabled={busy !== null}
         onClick={() => window.print()}
       >
@@ -350,13 +367,13 @@ export function DocumentWorkspace({
         type="button"
         variant="ghost"
         size={compact ? "sm" : "default"}
-        className="gap-1.5 border border-border bg-card/60 px-3 text-[11px] sm:text-xs"
+        className="h-9 gap-1.5 border border-border bg-card/50 px-3 text-[11.5px]"
         onClick={reset}
       >
         <RotateCcw className="size-4" aria-hidden="true" />
         {t("reset")}
       </Button>
-      <p className="col-span-2 mt-0.5 text-center text-[8.5px] font-bold leading-4 text-ink-muted">
+      <p className="col-span-2 mt-0.5 text-center text-[9.5px] font-bold leading-4 text-ink-muted">
         {t("exportMeta", { date: formatUADate(doc.revisionDate) })}
       </p>
     </div>
@@ -590,17 +607,17 @@ export function DocumentWorkspace({
 
   return (
     <div data-category={doc.category}>
-      <div className="mb-4 grid grid-cols-2 gap-1 rounded-lg border border-border bg-secondary/70 p-1 lg:hidden">
+      <div className="mb-4 grid grid-cols-2 gap-1 rounded-xl border border-border bg-secondary/70 p-1 lg:hidden">
         <button
           type="button"
           onClick={() => setMobileView("form")}
           aria-pressed={mobileView === "form"}
           className={cn(
-            "inline-flex items-center justify-center gap-1.5 rounded-md py-2.5 text-[12px] font-extrabold transition-colors",
+            "inline-flex min-h-11 items-center justify-center gap-1.5 rounded-lg text-[13px] font-extrabold transition-colors",
             mobileView === "form" ? "bg-card text-ink shadow-soft" : "text-ink-muted",
           )}
         >
-          <PenLine className="size-3.5" aria-hidden="true" />
+          <PenLine className="size-4" aria-hidden="true" />
           {t("mobileForm")}
         </button>
         <button
@@ -608,11 +625,11 @@ export function DocumentWorkspace({
           onClick={() => setMobileView("preview")}
           aria-pressed={mobileView === "preview"}
           className={cn(
-            "inline-flex items-center justify-center gap-1.5 rounded-md py-2.5 text-[12px] font-extrabold transition-colors",
+            "inline-flex min-h-11 items-center justify-center gap-1.5 rounded-lg text-[13px] font-extrabold transition-colors",
             mobileView === "preview" ? "bg-card text-ink shadow-soft" : "text-ink-muted",
           )}
         >
-          <Eye className="size-3.5" aria-hidden="true" />
+          <Eye className="size-4" aria-hidden="true" />
           {t("mobilePreview")}
         </button>
       </div>
@@ -628,21 +645,23 @@ export function DocumentWorkspace({
           aria-label={t("formTitle")}
           className={cn("paper-panel overflow-hidden", mobileView === "preview" && "hidden lg:block")}
         >
-          <div className="border-b border-border bg-surface/55 px-5 py-4">
-            <div className="flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between sm:gap-4">
-              <div>
-                <h2 className="flex items-center gap-2 text-[15px] font-extrabold tracking-[-0.01em] text-ink">
-                  <PenLine className="size-4 text-primary" aria-hidden="true" />
-                  {t("formTitle")}
-                </h2>
-                <p className="mt-1 text-[11px] text-ink-muted">{t("formSubtitle")}</p>
+          <div className="border-b border-border bg-surface/60 px-4 py-4 sm:px-5">
+            <div className="flex flex-col gap-3">
+              <div className="flex items-start justify-between gap-3">
+                <div className="min-w-0">
+                  <h2 className="flex items-center gap-2 text-[15px] font-extrabold tracking-[-0.01em] text-ink">
+                    <PenLine className="size-4 shrink-0 text-[color:var(--cat)]" aria-hidden="true" />
+                    {t("formTitle")}
+                  </h2>
+                  <p className="mt-1 text-[11.5px] text-ink-muted">{t("formSubtitle")}</p>
+                </div>
               </div>
-              <div className="flex flex-wrap items-center gap-1 sm:shrink-0 sm:justify-end">
+              <div className="flex flex-wrap items-center gap-1.5">
                 <Button
                   type="button"
                   variant="outline"
                   size="sm"
-                  className="h-8 gap-1.5 px-2 text-[10.5px]"
+                  className="h-8 gap-1.5 px-2.5 text-[11px]"
                   onClick={fillExample}
                 >
                   <Sparkles className="size-3.5" aria-hidden="true" />
@@ -652,7 +671,7 @@ export function DocumentWorkspace({
                   type="button"
                   variant="ghost"
                   size="sm"
-                  className="h-8 gap-1.5 px-2 text-[10.5px]"
+                  className="h-8 gap-1.5 px-2.5 text-[11px]"
                   onClick={reset}
                 >
                   <RotateCcw className="size-3.5" aria-hidden="true" />
@@ -663,7 +682,7 @@ export function DocumentWorkspace({
             <div className="mt-3 flex items-center justify-between gap-3 border-t border-border/70 pt-2.5">
               <p
                 className={cn(
-                  "inline-flex items-center gap-1.5 text-[9.5px] font-bold",
+                  "inline-flex items-center gap-1.5 text-[10px] font-bold",
                   hasDraft ? "text-[color:var(--success)]" : "text-ink-muted",
                 )}
                 aria-live="polite"
@@ -677,7 +696,7 @@ export function DocumentWorkspace({
                 )}
                 {statusText}
               </p>
-              <span className="hidden items-center gap-1 text-[9px] font-bold text-ink-muted sm:inline-flex">
+              <span className="hidden items-center gap-1 text-[9.5px] font-bold text-ink-muted sm:inline-flex">
                 <LockKeyhole className="size-2.5" aria-hidden="true" />
                 {t("privacyStrong")}
               </span>
@@ -686,8 +705,8 @@ export function DocumentWorkspace({
 
           <div className="divide-y divide-border/70">
             {groups.map(({ group, fields }) => (
-              <section key={group} className="p-5">
-                <h3 className="mb-3 flex items-center gap-2 text-[10px] font-extrabold uppercase tracking-[0.16em] text-ink-muted">
+              <section key={group} className="p-4 sm:p-5">
+                <h3 className="mb-3 flex items-center gap-2 text-[10.5px] font-extrabold uppercase tracking-[0.15em] text-ink-muted">
                   <span className="size-1.5 rounded-full cat-dot" aria-hidden="true" />
                   {tf(`groups.${group}`)}
                 </h3>
@@ -696,18 +715,23 @@ export function DocumentWorkspace({
             ))}
           </div>
 
-          <div className="border-t border-border bg-surface/55 p-4">
+          <div className="border-t border-border bg-surface/60 p-4 sm:p-5">
             <p
               className={cn(
-                "mb-2.5 text-[10px] font-bold leading-4",
+                "mb-3 flex items-center gap-1.5 text-[11px] font-bold leading-4",
                 validation.valid ? "text-[color:var(--success)]" : "text-ink-muted",
               )}
             >
+              {validation.valid ? (
+                <Check className="size-3.5 shrink-0" strokeWidth={3} aria-hidden="true" />
+              ) : (
+                <span className="size-1.5 shrink-0 rounded-full bg-[color:var(--warning)]" aria-hidden="true" />
+              )}
               {remainingHint}
             </p>
             {actions()}
             {error && (
-              <p className="mt-2.5 flex items-start gap-1.5 text-[10.5px] font-bold text-destructive" role="alert">
+              <p className="mt-2.5 flex items-start gap-1.5 text-[11px] font-bold text-destructive" role="alert">
                 <AlertCircle className="mt-0.5 size-3.5 shrink-0" aria-hidden="true" />
                 {error}
               </p>
@@ -763,17 +787,17 @@ export function DocumentWorkspace({
       </div>
 
       {caveats.length > 0 && (
-        <section className="mt-6 rounded-xl border border-[color:var(--warning-border)] bg-[color:var(--warning-surface)] p-4 sm:p-5" aria-labelledby="caveats-title">
+        <section className="mt-5 rounded-xl border border-[color:var(--warning-border)] bg-[color:var(--warning-surface)] p-4 sm:p-5" aria-labelledby="caveats-title">
           <div className="flex items-start gap-2.5">
             <AlertTriangle className="mt-0.5 size-4 shrink-0 text-[color:var(--warning)]" aria-hidden="true" />
             <div className="min-w-0">
-              <h2 id="caveats-title" className="text-[13px] font-extrabold text-ink">{t("caveatsTitle")}</h2>
-              <p className="mt-0.5 text-[10.5px] leading-4 text-ink-soft">{t("caveatsSubtitle")}</p>
+              <h2 id="caveats-title" className="text-[13.5px] font-extrabold text-ink">{t("caveatsTitle")}</h2>
+              <p className="mt-0.5 text-[11px] leading-4 text-ink-soft">{t("caveatsSubtitle")}</p>
             </div>
           </div>
           <ul className="mt-3 grid gap-2 sm:grid-cols-2">
             {caveats.map((item) => (
-              <li key={item.text} className="flex items-start gap-2 text-[11px] leading-5 text-ink-soft">
+              <li key={item.text} className="flex items-start gap-2 text-[12px] leading-5 text-ink-soft">
                 <span className="mt-[7px] size-1.5 shrink-0 rounded-full bg-[color:var(--warning)]" aria-hidden="true" />
                 <span>
                   {item.text}
@@ -791,15 +815,15 @@ export function DocumentWorkspace({
       )}
 
       {nextSteps.length > 0 && (
-        <section className="mt-4 rounded-lg border border-border bg-card p-4 sm:p-5" aria-labelledby="next-steps-title">
+        <section className="mt-4 rounded-xl border border-border bg-card p-4 shadow-soft sm:p-5" aria-labelledby="next-steps-title">
           <div className="flex items-center gap-2">
             <ListChecks className="size-4 text-[color:var(--finance)]" aria-hidden="true" />
-            <h2 id="next-steps-title" className="text-[13px] font-extrabold text-ink">{t("nextStepsTitle")}</h2>
+            <h2 id="next-steps-title" className="text-[13.5px] font-extrabold text-ink">{t("nextStepsTitle")}</h2>
           </div>
           <ol className="mt-3 grid gap-2.5 sm:grid-cols-2">
             {nextSteps.map((step, index) => (
-              <li key={step} className="flex items-start gap-2.5 text-[11px] leading-5 text-ink-soft">
-                <span className="grid size-5 shrink-0 place-items-center rounded-full bg-secondary text-[9px] font-extrabold text-ink">{index + 1}</span>
+              <li key={step} className="flex items-start gap-2.5 text-[12px] leading-5 text-ink-soft">
+                <span className="grid size-5 shrink-0 place-items-center rounded-full bg-secondary text-[9.5px] font-extrabold text-ink">{index + 1}</span>
                 <span>{step}</span>
               </li>
             ))}

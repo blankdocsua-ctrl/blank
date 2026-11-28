@@ -144,12 +144,12 @@ export default async function DocumentPage({ params }: PageProps) {
       />
 
       <div data-category={doc.category} className="document-route">
-        <section className="relative overflow-hidden border-b border-border/70 pb-8 pt-6 sm:pb-10 sm:pt-8">
-          <div className="hero-mesh pointer-events-none absolute inset-0 -z-10 opacity-60" aria-hidden="true" />
+        <section className="relative overflow-hidden border-b border-border/60 pb-7 pt-5 sm:pb-9 sm:pt-7">
+          <div className="hero-mesh pointer-events-none absolute inset-0 -z-10 opacity-70" aria-hidden="true" />
           <div className="container-page">
             <nav
               aria-label={t("breadcrumbLabel")}
-              className="flex flex-wrap items-center gap-1.5 text-[10px] font-bold text-ink-muted"
+              className="flex flex-wrap items-center gap-1.5 text-[10.5px] font-bold text-ink-muted"
             >
               <Link href="/" className="transition-colors hover:text-primary">
                 {t("breadcrumbHome")}
@@ -164,7 +164,7 @@ export default async function DocumentPage({ params }: PageProps) {
               </span>
             </nav>
 
-            <div className="mt-7 grid gap-6 lg:grid-cols-[minmax(0,1fr)_auto] lg:items-end">
+            <div className="mt-6 grid gap-5 lg:grid-cols-[minmax(0,1fr)_auto] lg:items-end">
               <div>
                 <div className="flex flex-wrap items-center gap-2">
                   <CategoryPill category={doc.category} label={tc(doc.category)} />
@@ -177,17 +177,17 @@ export default async function DocumentPage({ params }: PageProps) {
                     {tn("local")}
                   </span>
                 </div>
-                <h1 className="mt-4 max-w-[24ch] text-[2rem] font-extrabold leading-[1.08] tracking-[-0.04em] text-ink sm:text-4xl lg:text-[2.85rem]">
+                <h1 className="mt-4 max-w-[26ch] text-[1.85rem] font-extrabold leading-[1.06] tracking-[-0.04em] text-ink sm:text-[2.25rem] lg:text-[2.6rem]">
                   {title}
                 </h1>
-                <p className="mt-3 max-w-[64ch] text-[13.5px] leading-7 text-ink-soft sm:text-[15px]">
+                <p className="mt-3 max-w-[62ch] text-[13.5px] leading-6 text-ink-soft sm:text-[14.5px] sm:leading-7">
                   {intro}
                 </p>
               </div>
 
               <div className="flex flex-wrap items-center gap-2 lg:justify-end">
                 <ShareButton title={title} />
-                <span className="inline-flex items-center gap-1.5 rounded-md border border-border bg-card/80 px-3 py-2 text-[10px] font-bold text-ink-muted">
+                <span className="inline-flex items-center gap-1.5 rounded-md border border-border bg-card/85 px-3 py-2 text-[10.5px] font-bold text-ink-muted">
                   <FileText className="size-3.5" aria-hidden="true" />
                   A4 · PDF · DOCX
                 </span>
@@ -196,12 +196,12 @@ export default async function DocumentPage({ params }: PageProps) {
           </div>
         </section>
 
-        <section className="container-page py-8 sm:py-10">
+        <section className="container-page py-7 sm:py-9">
           <NextIntlClientProvider messages={clientMessages}>
             <DocumentWorkspaceLoader doc={doc} title={title} />
           </NextIntlClientProvider>
 
-          <div className="mt-6 flex flex-col gap-2 rounded-lg border border-border bg-surface/60 px-4 py-3 text-[10.5px] leading-5 text-ink-muted sm:flex-row sm:items-center sm:justify-between">
+          <div className="mt-5 flex flex-col gap-2 rounded-lg border border-border bg-surface/60 px-4 py-3 text-[11px] leading-5 text-ink-muted sm:flex-row sm:items-center sm:justify-between">
             <p className="inline-flex items-start gap-2">
               <LockKeyhole className="mt-0.5 size-3.5 shrink-0 text-[color:var(--personal)]" aria-hidden="true" />
               <span>

@@ -62,10 +62,13 @@ const config: Config = {
         "success-soft": "var(--success-soft)",
         warning: "var(--warning)",
         "warning-soft": "var(--warning-soft)",
+        "warning-surface": "var(--warning-surface)",
+        "warning-border": "var(--warning-border)",
         danger: "var(--danger)",
         "danger-soft": "var(--danger-soft)",
         info: "var(--info)",
         "info-soft": "var(--info-soft)",
+        "background-deep": "var(--background-deep)",
       },
       fontFamily: {
         sans: ["var(--font-ui)"],
@@ -91,6 +94,9 @@ const config: Config = {
         page: "1200px",
         prose: "68ch",
       },
+      spacing: {
+        18: "4.5rem",
+      },
       keyframes: {
         "accordion-down": {
           from: { height: "0" },
@@ -101,8 +107,12 @@ const config: Config = {
           to: { height: "0" },
         },
         "fade-up": {
-          from: { opacity: "0", transform: "translateY(12px)" },
-          to: { opacity: "1", transform: "translateY(0)" },
+          from: { opacity: "0", transform: "translate3d(0, 10px, 0)" },
+          to: { opacity: "1", transform: "none" },
+        },
+        "rise-in": {
+          from: { opacity: "0", transform: "translate3d(0, 10px, 0)" },
+          to: { opacity: "1", transform: "none" },
         },
         "soft-pulse": {
           "0%, 100%": { opacity: "1" },
@@ -112,15 +122,12 @@ const config: Config = {
           "0%, 45%": { opacity: "1" },
           "46%, 100%": { opacity: "0" },
         },
-        "draw-line": {
-          from: { width: "0%" },
-          to: { width: "100%" },
-        },
       },
       animation: {
         "accordion-down": "accordion-down 220ms ease-out",
         "accordion-up": "accordion-up 220ms ease-out",
-        "fade-up": "fade-up 500ms cubic-bezier(0.22, 1, 0.36, 1) both",
+        "fade-up": "fade-up 460ms cubic-bezier(0.22, 1, 0.36, 1) both",
+        "rise-in": "rise-in 460ms cubic-bezier(0.22, 1, 0.36, 1) both",
         "soft-pulse": "soft-pulse 2.8s ease-in-out infinite",
         "cursor-blink": "cursor-blink 1s steps(1) infinite",
       },

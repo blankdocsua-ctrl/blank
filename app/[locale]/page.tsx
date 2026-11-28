@@ -82,43 +82,46 @@ export default async function HomePage({ params }: PageProps) {
     { id: "personal" as const, label: tc("personal") },
   ];
 
+  const situations = t.raw("situations.items") as { text: string; href: string }[];
+
   return (
     <>
-      <section className="relative overflow-hidden">
+      {/* ── Герой ─────────────────────────────────────────────────────── */}
+      <section className="relative overflow-hidden border-b border-border/60">
         <div className="hero-mesh pointer-events-none absolute inset-0 -z-10" aria-hidden="true" />
-        <div className="hero-glow pointer-events-none absolute -right-24 top-10 -z-10 size-[520px] rounded-full blur-2xl" aria-hidden="true" />
-        <div className="container-page grid items-center gap-12 pb-16 pt-12 sm:pb-20 sm:pt-16 lg:grid-cols-[1.03fr_0.97fr] lg:gap-10 lg:pb-24 lg:pt-20">
-          <div className="reveal is-visible max-w-[660px]">
+        <div className="container-page grid items-center gap-10 pb-14 pt-10 sm:gap-12 sm:pb-16 sm:pt-14 lg:grid-cols-[1.02fr_0.98fr] lg:gap-14 lg:pb-20 lg:pt-16">
+          <div className="max-w-[640px] motion-safe:animate-rise-in">
             <p className="eyebrow">
               <Sparkles className="size-3.5 text-accent" aria-hidden="true" />
               {t("eyebrow")}
             </p>
-            <h1 className="mt-5 text-[2.15rem] font-extrabold leading-[1.04] tracking-[-0.045em] text-ink sm:text-5xl lg:text-[3.65rem]">
+            <h1 className="display-title mt-4 text-balance">
               {t("title")}
             </h1>
-            <p className="mt-5 max-w-[56ch] text-[14px] leading-7 text-ink-soft sm:text-[16px] sm:leading-8">
-              {t("subtitle")}
-            </p>
-            <p className="mt-5 text-[11px] font-extrabold tracking-[0.04em] text-ink-muted">
-              {t("trustLine")}
-            </p>
-            <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
-              <Button asChild size="lg" className="group h-12 gap-2 rounded-md px-5 text-[13px]">
+            <p className="lede mt-5 max-w-[54ch]">{t("subtitle")}</p>
+
+            <div className="mt-7 flex flex-col gap-3 sm:flex-row sm:items-center">
+              <Button asChild size="lg" className="group h-12 gap-2 px-5 text-[14px]">
                 <a href="#documents">
                   {t("primaryCta")}
                   <ArrowRight className="size-4 transition-transform duration-200 group-hover:translate-x-0.5" aria-hidden="true" />
                 </a>
               </Button>
-              <Button asChild variant="outline" size="lg" className="group h-12 gap-2 rounded-md px-5 text-[13px]">
+              <Button asChild variant="outline" size="lg" className="group h-12 gap-2 px-5 text-[14px]">
                 <Link href="/tools">
                   {t("secondaryCta")}
                   <ArrowUpRight className="size-4 transition-transform duration-200 group-hover:-translate-y-0.5 group-hover:translate-x-0.5" aria-hidden="true" />
                 </Link>
               </Button>
             </div>
+
+            <p className="mt-6 inline-flex items-center gap-2 text-[11.5px] font-bold tracking-[0.01em] text-ink-muted">
+              <span className="size-1.5 rounded-full bg-[color:var(--finance)]" aria-hidden="true" />
+              {t("trustLine")}
+            </p>
           </div>
 
-          <div className="reveal is-visible">
+          <div className="motion-safe:animate-rise-in motion-safe:[animation-delay:120ms]">
             <NextIntlClientProvider messages={clientMessages}>
               <HeroPreview />
             </NextIntlClientProvider>
@@ -126,80 +129,79 @@ export default async function HomePage({ params }: PageProps) {
         </div>
       </section>
 
-      <section id="start" className="scroll-mt-24 border-t border-border/70 py-10 sm:py-12" aria-labelledby="paths-title">
+      {/* ── Два входи + ситуації ──────────────────────────────────────── */}
+      <section id="start" className="scroll-mt-24 py-12 sm:py-14" aria-labelledby="paths-title">
         <div className="container-page">
-          <div className="max-w-2xl">
-            <p className="eyebrow">{t("paths.eyebrow")}</p>
-            <h2 id="paths-title" className="section-title mt-2">{t("paths.title")}</h2>
-            <p className="mt-2 text-[12.5px] leading-6 text-ink-soft">{t("paths.subtitle")}</p>
+          <div className="flex flex-col justify-between gap-2 sm:flex-row sm:items-end">
+            <div className="max-w-2xl">
+              <p className="eyebrow">{t("paths.eyebrow")}</p>
+              <h2 id="paths-title" className="section-title mt-2">{t("paths.title")}</h2>
+            </div>
+            <p className="max-w-md text-[13px] leading-6 text-ink-soft">{t("paths.subtitle")}</p>
           </div>
 
-          <div className="mt-6 grid gap-3 sm:grid-cols-2">
+          <div className="mt-6 grid gap-4 sm:grid-cols-2">
             <Link
               href="/#documents"
-              className="group flex flex-col rounded-xl border border-border bg-card p-5 shadow-soft transition-[border-color,box-shadow] duration-150 ease-out hover:border-[color:var(--finance-border)] hover:shadow-lift"
+              className="group relative flex flex-col overflow-hidden rounded-xl border border-border bg-card p-5 pb-6 shadow-soft transition-[border-color,box-shadow] duration-200 ease-out hover:border-[color:var(--finance-border)] hover:shadow-lift sm:p-6"
             >
               <div className="flex items-start justify-between gap-4">
-                <span className="grid size-11 place-items-center rounded-lg bg-[color:var(--finance-soft)] text-[color:var(--finance)]">
+                <span className="grid size-12 place-items-center rounded-xl bg-[color:var(--finance-soft)] text-[color:var(--finance)]">
                   <FileText className="size-5" aria-hidden="true" />
                 </span>
-                <span className="font-mono text-[11px] font-bold tracking-[0.08em] text-ink-muted" aria-hidden="true">
+                <span className="font-mono text-[12px] font-bold tracking-[0.06em] text-ink-muted" aria-hidden="true">
                   {DOCUMENTS.length.toString().padStart(2, "0")}
                 </span>
               </div>
               <h3 className="mt-5 text-[22px] font-extrabold tracking-[-0.03em] text-ink">{t("paths.documentsTitle")}</h3>
-              <div className="flex-1">
-                <p className="mt-2 max-w-[48ch] text-[12.5px] leading-6 text-ink-soft">{t("paths.documentsText")}</p>
-              </div>
-              <div className="mt-5 flex flex-wrap items-center justify-between gap-3 border-t border-border/70 pt-4">
-                <span className="text-[10px] font-bold text-ink-muted">{t("paths.documentsMeta")}</span>
-                <span className="inline-flex items-center gap-1 text-[11px] font-extrabold text-[color:var(--finance)]">
+              <p className="mt-2 max-w-[46ch] text-[13px] leading-6 text-ink-soft">{t("paths.documentsText")}</p>
+              <div className="mt-auto flex flex-wrap items-center justify-between gap-3 border-t border-border/70 pt-4">
+                <span className="text-[10.5px] font-bold text-ink-muted">{t("paths.documentsMeta")}</span>
+                <span className="inline-flex items-center gap-1 text-[12px] font-extrabold text-[color:var(--finance)]">
                   {t("paths.documentsCta")}
-                  <ArrowRight className="size-3.5 transition-transform group-hover:translate-x-0.5" aria-hidden="true" />
+                  <ArrowRight className="size-3.5 transition-transform duration-200 group-hover:translate-x-0.5" aria-hidden="true" />
                 </span>
               </div>
             </Link>
 
             <Link
               href="/tools"
-              className="group flex flex-col rounded-xl border border-border bg-card p-5 shadow-soft transition-[border-color,box-shadow] duration-150 ease-out hover:border-[color:var(--work-border)] hover:shadow-lift"
+              className="group relative flex flex-col overflow-hidden rounded-xl border border-border bg-card p-5 pb-6 shadow-soft transition-[border-color,box-shadow] duration-200 ease-out hover:border-[color:var(--work-border)] hover:shadow-lift sm:p-6"
             >
               <div className="flex items-start justify-between gap-4">
-                <span className="grid size-11 place-items-center rounded-lg bg-[color:var(--work-soft)] text-[color:var(--work)]">
+                <span className="grid size-12 place-items-center rounded-xl bg-[color:var(--work-soft)] text-[color:var(--work)]">
                   <Calculator className="size-5" aria-hidden="true" />
                 </span>
-                <span className="font-mono text-[11px] font-bold tracking-[0.08em] text-ink-muted" aria-hidden="true">
+                <span className="font-mono text-[12px] font-bold tracking-[0.06em] text-ink-muted" aria-hidden="true">
                   {INDEX_TOOLS.length.toString().padStart(2, "0")}
                 </span>
               </div>
               <h3 className="mt-5 text-[22px] font-extrabold tracking-[-0.03em] text-ink">{t("paths.toolsTitle")}</h3>
-              <div className="flex-1">
-                <p className="mt-2 max-w-[48ch] text-[12.5px] leading-6 text-ink-soft">{t("paths.toolsText")}</p>
-              </div>
-              <div className="mt-5 flex flex-wrap items-center justify-between gap-3 border-t border-border/70 pt-4">
-                <span className="text-[10px] font-bold text-ink-muted">{t("paths.toolsMeta")}</span>
-                <span className="inline-flex items-center gap-1 text-[11px] font-extrabold text-[color:var(--work)]">
+              <p className="mt-2 max-w-[46ch] text-[13px] leading-6 text-ink-soft">{t("paths.toolsText")}</p>
+              <div className="mt-auto flex flex-wrap items-center justify-between gap-3 border-t border-border/70 pt-4">
+                <span className="text-[10.5px] font-bold text-ink-muted">{t("paths.toolsMeta")}</span>
+                <span className="inline-flex items-center gap-1 text-[12px] font-extrabold text-[color:var(--work)]">
                   {t("paths.toolsCta")}
-                  <ArrowRight className="size-3.5 transition-transform group-hover:translate-x-0.5" aria-hidden="true" />
+                  <ArrowRight className="size-3.5 transition-transform duration-200 group-hover:translate-x-0.5" aria-hidden="true" />
                 </span>
               </div>
             </Link>
           </div>
 
-          <div className="mt-5 rounded-xl border border-border/80 bg-surface/40 p-4 sm:p-5">
-            <div className="flex flex-col justify-between gap-2 sm:flex-row sm:items-baseline">
-              <h3 id="situations-title" className="text-[13px] font-extrabold text-ink">{t("situations.title")}</h3>
-              <p className="text-[10px] font-bold text-ink-muted">{t("situations.hint")}</p>
+          <div className="mt-4 rounded-xl border border-border/80 bg-surface/50 p-4 sm:p-5">
+            <div className="flex flex-col justify-between gap-1 sm:flex-row sm:items-baseline">
+              <h3 id="situations-title" className="text-[13.5px] font-extrabold text-ink">{t("situations.title")}</h3>
+              <p className="text-[10.5px] font-bold text-ink-muted">{t("situations.hint")}</p>
             </div>
             <div className="mt-3 grid gap-2 sm:grid-cols-2 lg:grid-cols-4">
-              {(t.raw("situations.items") as { text: string; href: string }[]).map((item) => (
+              {situations.map((item) => (
                 <Link
                   key={item.href}
                   href={item.href}
-                  className="group flex min-h-[64px] items-start justify-between gap-3 rounded-lg border border-border bg-card p-3 text-[11px] font-bold leading-5 text-ink transition-colors hover:border-[color:var(--finance-border)] hover:bg-[color:var(--finance-soft)]/45"
+                  className="group flex min-h-[60px] items-start justify-between gap-3 rounded-lg border border-border bg-card p-3 text-[12px] font-bold leading-5 text-ink transition-colors hover:border-[color:var(--finance-border)] hover:bg-[color:var(--finance-soft)]/50"
                 >
                   <span>{item.text}</span>
-                  <ArrowUpRight className="mt-0.5 size-3.5 shrink-0 text-ink-muted transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-[color:var(--finance)]" aria-hidden="true" />
+                  <ArrowUpRight className="mt-0.5 size-3.5 shrink-0 text-ink-muted transition-colors group-hover:text-[color:var(--finance)]" aria-hidden="true" />
                 </Link>
               ))}
             </div>
@@ -207,15 +209,16 @@ export default async function HomePage({ params }: PageProps) {
         </div>
       </section>
 
-      <section id="home-tools" className="scroll-mt-24 border-t border-border/70 bg-surface/35 py-10 sm:py-12" aria-labelledby="home-tools-title">
+      {/* ── Інструменти ───────────────────────────────────────────────── */}
+      <section id="home-tools" className="scroll-mt-24 border-y border-border/60 bg-surface/40 py-12 sm:py-14" aria-labelledby="home-tools-title">
         <div className="container-page">
           <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
             <div>
               <p className="eyebrow">{t("tools.eyebrow")}</p>
               <h2 id="home-tools-title" className="section-title mt-2">{t("tools.title")}</h2>
-              <p className="mt-2 max-w-xl text-[12.5px] leading-6 text-ink-soft">{t("tools.subtitle")}</p>
+              <p className="mt-2 max-w-xl text-[13px] leading-6 text-ink-soft">{t("tools.subtitle")}</p>
             </div>
-            <Button asChild variant="outline" size="sm" className="h-10 shrink-0 gap-1.5 self-start rounded-md px-3.5 text-[11px] sm:self-auto">
+            <Button asChild variant="outline" size="sm" className="h-10 shrink-0 gap-1.5 self-start px-3.5 text-[12px] sm:self-auto">
               <Link href="/tools">
                 {t("tools.all")}
                 <ArrowRight className="size-3.5" aria-hidden="true" />
@@ -223,7 +226,7 @@ export default async function HomePage({ params }: PageProps) {
             </Button>
           </div>
 
-          <div className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {featuredTools.map((tool) => {
               const accent = TOOL_ACCENTS[tool.category];
               const cardKey = toolCardKey(tool.slug);
@@ -231,20 +234,20 @@ export default async function HomePage({ params }: PageProps) {
                 <Link
                   key={tool.slug}
                   href={`/tools/${tool.slug}`}
-                  className="group flex flex-col rounded-lg border border-border bg-card p-4 shadow-soft transition-[border-color,box-shadow] duration-150 ease-out hover:border-[color:var(--tool-border)] hover:shadow-lift"
+                  className="group flex flex-col rounded-xl border border-border bg-card p-4 shadow-soft transition-[border-color,box-shadow] duration-200 ease-out hover:border-[color:var(--tool-border)] hover:shadow-lift"
                   style={{ "--tool-border": accent.border } as CSSProperties}
                 >
                   <div className="flex items-start justify-between gap-3">
-                    <span className="grid size-10 place-items-center rounded-md" style={{ backgroundColor: accent.soft, color: accent.color }}>
+                    <span className="grid size-10 place-items-center rounded-lg" style={{ backgroundColor: accent.soft, color: accent.color }}>
                       <ToolIcon name={tool.icon} className="size-[18px]" />
                     </span>
-                    <ArrowUpRight className="size-4 text-ink-muted transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" aria-hidden="true" />
+                    <ArrowUpRight className="size-4 text-ink-muted transition-transform duration-200 group-hover:-translate-y-0.5 group-hover:translate-x-0.5" aria-hidden="true" />
                   </div>
                   <p className="mt-4 text-[9.5px] font-extrabold uppercase tracking-[0.14em]" style={{ color: accent.color }}>
                     {tt(`categories.${tool.category}`)}
                   </p>
-                  <h3 className="mt-1 text-[14px] font-extrabold leading-5 text-ink">{tt(`items.${cardKey}.title`)}</h3>
-                  <p className="mt-1.5 line-clamp-2 text-[11px] leading-4 text-ink-muted">{tt(`items.${cardKey}.short`)}</p>
+                  <h3 className="mt-1 text-[14.5px] font-extrabold leading-5 text-ink">{tt(`items.${cardKey}.title`)}</h3>
+                  <p className="mt-1.5 line-clamp-2 text-[11.5px] leading-[1.5] text-ink-muted">{tt(`items.${cardKey}.short`)}</p>
                 </Link>
               );
             })}
@@ -252,7 +255,8 @@ export default async function HomePage({ params }: PageProps) {
         </div>
       </section>
 
-      <section id="documents" className="scroll-mt-24 border-t border-border/70 pb-14 pt-12 sm:pb-16 sm:pt-14">
+      {/* ── Каталог ───────────────────────────────────────────────────── */}
+      <section id="documents" className="scroll-mt-24 pb-14 pt-12 sm:pb-16 sm:pt-14">
         <div className="container-page">
           <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
             <div>
@@ -260,13 +264,13 @@ export default async function HomePage({ params }: PageProps) {
               <h2 className="section-title mt-2">{t("catalog.title")}</h2>
               <p className="mt-2 max-w-xl text-[13px] leading-6 text-ink-soft">{t("catalog.subtitle")}</p>
             </div>
-            <p className="inline-flex shrink-0 items-center gap-1.5 rounded-full border border-[color:var(--finance-border)] bg-[color:var(--finance-soft)] px-3 py-1.5 text-[10px] font-extrabold text-[color:var(--finance)]">
+            <p className="inline-flex shrink-0 items-center gap-1.5 self-start rounded-full border border-[color:var(--finance-border)] bg-[color:var(--finance-soft)] px-3 py-1.5 text-[10.5px] font-extrabold text-[color:var(--finance)] sm:self-auto">
               <span className="size-1.5 rounded-full bg-[color:var(--finance)]" aria-hidden="true" />
               {t("catalog.freeBadge")}
             </p>
           </div>
 
-          <div className="mt-7">
+          <div className="mt-6">
             <DocumentCatalog
               documents={documents}
               categories={categories}
@@ -274,7 +278,7 @@ export default async function HomePage({ params }: PageProps) {
                 searchLabel: t("catalog.searchLabel"),
                 searchPlaceholder: t("catalog.searchPlaceholder"),
                 all: t("catalog.all"),
-                found: t("catalog.found"),
+                found: t("catalog.found", { count: "{count}" }),
                 emptyTitle: t("catalog.emptyTitle"),
                 emptyText: t("catalog.emptyText"),
                 clear: t("catalog.clear"),
@@ -283,7 +287,7 @@ export default async function HomePage({ params }: PageProps) {
             />
           </div>
 
-          <p className="mt-10 max-w-3xl border-t border-border/70 pt-4 text-[10px] leading-5 text-ink-muted">
+          <p className="mt-10 max-w-3xl border-t border-border/70 pt-4 text-[10.5px] leading-5 text-ink-muted">
             {t("disclaimer")}
           </p>
         </div>

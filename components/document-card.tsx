@@ -12,6 +12,11 @@ export type DocumentCardData = {
   categoryLabel: string;
 };
 
+/*
+  Картка документа.
+  Наведення: піднімається лише тінь, колір заголовка стає кольором категорії,
+  знизу виїжджає тонка кольорова лінія. Текст не рухається й не розмивається.
+*/
 export function DocumentCard({
   data,
   createLabel,
@@ -28,32 +33,41 @@ export function DocumentCard({
       aria-label={`${title} — ${createLabel}`}
       data-category={doc.category}
       className={cn(
-        "group relative block h-full rounded-lg outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background",
+        "group relative block h-full rounded-xl outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background",
         className,
       )}
     >
-      <article className="relative flex h-full flex-col rounded-lg border border-border bg-card p-5 shadow-soft transition-[box-shadow,border-color] duration-200 ease-out group-hover:border-[color:var(--cat-border)] group-hover:shadow-lift group-focus-visible:border-[color:var(--cat-border)] sm:p-6">
-        <span className="absolute inset-x-5 top-0 h-[2px] rounded-b-full cat-dot opacity-70 transition-opacity group-hover:opacity-100" />
-        <div className="flex items-start justify-between gap-3">
-          <span className="grid size-10 place-items-center rounded-md border cat-border cat-bg cat-text">
+      <article className="relative flex h-full flex-col overflow-hidden rounded-xl border border-border bg-card p-5 shadow-soft transition-[box-shadow,border-color] duration-200 ease-out group-hover:border-[color:var(--cat-border)] group-hover:shadow-lift group-focus-visible:border-[color:var(--cat-border)] sm:p-5">
+        <div className="flex items-center justify-between gap-3">
+          <span className="grid size-10 place-items-center rounded-lg border cat-border cat-bg cat-text">
             <DocumentIcon icon={doc.icon} />
           </span>
           <CategoryPill category={doc.category} label={categoryLabel} />
         </div>
-        <h3 className="mt-5 text-[17px] font-extrabold leading-[1.3] tracking-[-0.02em] text-ink transition-colors group-hover:text-[color:var(--cat)]">
+
+        <h3 className="mt-4 text-[16.5px] font-extrabold leading-[1.3] tracking-[-0.02em] text-ink transition-colors duration-150 group-hover:text-[color:var(--cat)]">
           {title}
         </h3>
-        <p className="mt-2 line-clamp-3 text-[12.5px] leading-6 text-ink-soft">{short}</p>
+        <p className="mt-1.5 line-clamp-2 text-[12.5px] leading-[1.55] text-ink-soft">{short}</p>
+
         <div className="mt-auto flex items-end justify-between gap-3 pt-5">
           <span className="inline-flex items-center gap-1.5 font-mono text-[9px] uppercase tracking-[0.08em] text-ink-muted">
             <FileText className="size-3" aria-hidden="true" />
             PDF · DOCX
           </span>
-          <span className="inline-flex shrink-0 items-center gap-1 text-[11px] font-extrabold text-[color:var(--cat)]">
+          <span className="inline-flex shrink-0 items-center gap-1 text-[11.5px] font-extrabold text-[color:var(--cat)]">
             {createLabel}
-            <ArrowUpRight className="size-3.5 transition-transform duration-200 group-hover:-translate-y-0.5 group-hover:translate-x-0.5" aria-hidden="true" />
+            <ArrowUpRight
+              className="size-3.5 transition-transform duration-200 group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
+              aria-hidden="true"
+            />
           </span>
         </div>
+
+        <span
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-x-0 bottom-0 h-[3px] origin-left scale-x-0 bg-[color:var(--cat)] transition-transform duration-300 ease-out group-hover:scale-x-100 group-focus-visible:scale-x-100"
+        />
       </article>
     </Link>
   );

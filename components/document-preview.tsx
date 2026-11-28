@@ -16,6 +16,7 @@ import {
   ChevronLeft,
   ChevronRight,
   Copy,
+  Eye,
   FileDown,
   FileText,
   Maximize2,
@@ -338,7 +339,7 @@ const PreviewPane = forwardRef<DocumentPreviewHandle, {
           if (next !== page) setPage(next);
         }}
         className={cn(
-          "doc-preview-scroll overflow-auto bg-secondary/55 p-4",
+          "doc-preview-scroll overflow-auto bg-[color:var(--background-deep)] p-4",
           fullscreen || fill ? "min-h-0 flex-1" : "h-[min(70vh,780px)] min-h-[420px]",
         )}
         tabIndex={0}
@@ -473,15 +474,18 @@ export const DocumentPreview = forwardRef<DocumentPreviewHandle, Props>(function
 
   return (
     <>
-      <div className={cn("paper-panel overflow-hidden lg:sticky lg:top-[88px]", fill && "max-lg:flex max-lg:h-full max-lg:flex-col max-lg:rounded-none max-lg:border-0 max-lg:shadow-none")}>
-        <div className="flex flex-wrap items-center justify-between gap-2 border-b border-border bg-surface/55 px-3 py-2.5">
+      <div className={cn("paper-panel overflow-hidden lg:sticky lg:top-[84px]", fill && "max-lg:flex max-lg:h-full max-lg:flex-col max-lg:rounded-none max-lg:border-0 max-lg:shadow-none")}>
+        <div className="flex flex-wrap items-center justify-between gap-2 border-b border-border bg-surface/60 px-4 py-3">
           <div>
-            <h2 className="flex items-center gap-1.5 text-[13px] font-extrabold text-ink">
-              <FileText className="size-4 text-primary" aria-hidden="true" />
+            <h2 className="flex items-center gap-1.5 text-[13.5px] font-extrabold text-ink">
+              <Eye className="size-4 text-[color:var(--cat)]" aria-hidden="true" />
               {tw("previewTitle")}
             </h2>
-            <p className="mt-0.5 text-[9.5px] text-ink-muted">{t("liveHint")}</p>
+            <p className="mt-0.5 text-[10.5px] text-ink-muted">{t("liveHint")}</p>
           </div>
+          <span className="inline-flex items-center gap-1 rounded-full border border-border bg-card px-2.5 py-1 font-sans text-[9.5px] font-extrabold uppercase tracking-[0.08em] text-ink-muted">
+            A4
+          </span>
         </div>
         <PreviewPane ref={paneRef} pages={pages} pageFields={pageFields} pristine={pristine} fill={fill} onFullscreen={openFullscreen} />
       </div>

@@ -53,7 +53,7 @@ export function DocumentCatalog({ documents, categories, labels }: DocumentCatal
 
   return (
     <div>
-      <div className="paper-panel p-3 sm:p-4">
+      <div className="paper-panel p-3 sm:p-3.5">
         <div className="flex flex-col gap-3 lg:flex-row lg:items-center">
           <div className="relative flex-1">
             <Search
@@ -66,13 +66,13 @@ export function DocumentCatalog({ documents, categories, labels }: DocumentCatal
               onChange={(event) => setQuery(event.target.value)}
               placeholder={labels.searchPlaceholder}
               aria-label={labels.searchLabel}
-              className="h-12 border-transparent bg-secondary/70 pl-10 pr-10 text-[13px] focus-visible:border-ring focus-visible:bg-card"
+              className="h-12 rounded-lg border-[color:var(--input)] bg-paper/60 pl-10 pr-10 text-[14px] focus-visible:border-ring focus-visible:bg-card"
             />
             {query && (
               <button
                 type="button"
                 onClick={() => setQuery("")}
-                className="absolute right-2 top-1/2 grid size-8 -translate-y-1/2 place-items-center rounded-sm text-ink-muted transition-colors hover:bg-secondary hover:text-ink"
+                className="absolute right-2 top-1/2 grid size-8 -translate-y-1/2 place-items-center rounded-md text-ink-muted transition-colors hover:bg-secondary hover:text-ink"
                 aria-label={labels.clear}
               >
                 <X className="size-4" aria-hidden="true" />
@@ -86,7 +86,7 @@ export function DocumentCatalog({ documents, categories, labels }: DocumentCatal
               onClick={() => setCategory("all")}
               aria-pressed={category === "all"}
               className={cn(
-                "inline-flex shrink-0 items-center gap-1.5 rounded-full border px-3 py-2 text-[11px] font-extrabold transition-colors",
+                "inline-flex shrink-0 items-center gap-1.5 rounded-full border px-3.5 py-2 text-[12px] font-extrabold transition-colors",
                 category === "all"
                   ? "border-primary bg-primary text-primary-foreground"
                   : "border-border bg-card text-ink-soft hover:border-[color:var(--input)] hover:text-ink",
@@ -102,10 +102,10 @@ export function DocumentCatalog({ documents, categories, labels }: DocumentCatal
                 onClick={() => setCategory(item.id)}
                 aria-pressed={category === item.id}
                 className={cn(
-                  "inline-flex shrink-0 items-center gap-1.5 rounded-full border px-3 py-2 text-[11px] font-extrabold transition-colors",
+                  "inline-flex shrink-0 items-center gap-1.5 rounded-full border px-3.5 py-2 text-[12px] font-extrabold transition-colors",
                   category === item.id
                     ? "border-[color:var(--cat)] bg-[color:var(--cat)] text-white"
-                    : "border-border bg-card text-ink-soft hover:border-[color:var(--cat-border)]",
+                    : "border-border bg-card text-ink-soft hover:border-[color:var(--cat-border)] hover:text-ink",
                 )}
               >
                 <span
@@ -123,7 +123,7 @@ export function DocumentCatalog({ documents, categories, labels }: DocumentCatal
       </div>
 
       <div className="mt-5 flex items-center justify-between gap-4">
-        <p className="text-[11px] font-bold uppercase tracking-[0.12em] text-ink-muted" aria-live="polite">
+        <p className="text-[11px] font-bold uppercase tracking-[0.11em] text-ink-muted" aria-live="polite">
           {labels.found.replace("{count}", String(filtered.length))}
         </p>
         {(query || category !== "all") && (

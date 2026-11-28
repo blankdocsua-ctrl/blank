@@ -27,8 +27,6 @@ export type DocumentField = {
   maxDate?: "today";
   /** Інше поле, дата якого не може бути пізніше цього (відносне обмеження). */
   notAfter?: readonly string[];
-  /** Поле-джерело: для «ДД.ММ.РРРР» показуємо коротку підказку про строк. */
-  relativeTo?: string;
   /** Підставляти сьогоднішню дату (лише для дати самого документа). */
   autoToday?: boolean;
 };
@@ -94,7 +92,7 @@ export const DOCUMENTS: DocumentDefinition[] = [
       { name: "lenderPassport", type: "text", required: false, group: "parties", span: 2 },
       { name: "lenderAddress", type: "text", required: true, group: "details", span: 2 },
       amount,
-      { name: "dueDate", type: "date", required: true, group: "dates", span: 1, relativeTo: "date" },
+      { name: "dueDate", type: "date", required: true, group: "dates", span: 1 },
     ],
     dateRange: ["date", "dueDate"],
   },
@@ -109,7 +107,7 @@ export const DOCUMENTS: DocumentDefinition[] = [
       { name: "lenderName", type: "text", required: true, group: "parties", span: 2, autoComplete: "name" },
       { name: "debtorName", type: "text", required: true, group: "parties", span: 2 },
       amount,
-      { name: "originalReceiptDate", type: "date", required: true, group: "dates", span: 1, maxDate: "today", notAfter: ["date"] },
+      { name: "originalReceiptDate", type: "date", required: true, group: "dates", span: 1, maxDate: "today" },
       {
         name: "debtDocument",
         type: "select",
@@ -141,7 +139,7 @@ export const DOCUMENTS: DocumentDefinition[] = [
       { name: "applicantPosition", type: "text", required: false, group: "parties", span: 2, hint: true },
       { name: "applicantName", type: "text", required: true, group: "parties", span: 2 },
       { name: "days", type: "number", required: true, group: "dates", span: 1, min: 1, step: 1, hint: true },
-      { name: "startDate", type: "date", required: true, group: "dates", span: 1, relativeTo: "endDate" },
+      { name: "startDate", type: "date", required: true, group: "dates", span: 1 },
       { name: "endDate", type: "date", required: true, group: "dates", span: 1 },
       {
         name: "vacationYear",
@@ -165,7 +163,7 @@ export const DOCUMENTS: DocumentDefinition[] = [
       { name: "applicantPosition", type: "text", required: false, group: "parties", span: 2, hint: true },
       { name: "applicantName", type: "text", required: true, group: "parties", span: 2 },
       { name: "days", type: "number", required: true, group: "dates", span: 1, min: 1, step: 1, hint: true },
-      { name: "startDate", type: "date", required: true, group: "dates", span: 1, relativeTo: "endDate" },
+      { name: "startDate", type: "date", required: true, group: "dates", span: 1 },
       { name: "endDate", type: "date", required: true, group: "dates", span: 1 },
       {
         name: "reason",
@@ -268,7 +266,7 @@ export const DOCUMENTS: DocumentDefinition[] = [
       { name: "buyerPhone", type: "text", required: true, group: "details", span: 1, autoComplete: "tel" },
       { name: "buyerEmail", type: "text", required: false, group: "details", span: 1, autoComplete: "email" },
       { name: "product", type: "textarea", required: true, group: "details", span: 2, rows: 2 },
-      { name: "purchaseDate", type: "date", required: true, group: "dates", span: 1, maxDate: "today", relativeTo: "date", notAfter: ["date"] },
+      { name: "purchaseDate", type: "date", required: true, group: "dates", span: 1, maxDate: "today" },
       {
         name: "purchasedOnline",
         type: "toggle",
@@ -286,7 +284,7 @@ export const DOCUMENTS: DocumentDefinition[] = [
         group: "dates",
         span: 1,
         maxDate: "today",
-        notAfter: ["date"],
+        notAfter: ["purchaseDate"],
         hint: true,
         visibleWhen: { name: "purchasedOnline", equals: "yes" },
       },
@@ -331,7 +329,7 @@ export const DOCUMENTS: DocumentDefinition[] = [
       { name: "buyerPhone", type: "text", required: true, group: "details", span: 1, autoComplete: "tel" },
       { name: "buyerEmail", type: "text", required: false, group: "details", span: 1, autoComplete: "email" },
       { name: "product", type: "text", required: true, group: "details", span: 2 },
-      { name: "purchaseDate", type: "date", required: true, group: "dates", span: 1, maxDate: "today", relativeTo: "date", notAfter: ["date"] },
+      { name: "purchaseDate", type: "date", required: true, group: "dates", span: 1, maxDate: "today" },
       { name: "purchasedOnline", type: "toggle", required: false, group: "details", span: 2, defaultValue: "no", hint: true, options: [{ value: "yes" }, { value: "no" }] },
       {
         name: "receivedDate",
@@ -340,7 +338,7 @@ export const DOCUMENTS: DocumentDefinition[] = [
         group: "dates",
         span: 1,
         maxDate: "today",
-        notAfter: ["date"],
+        notAfter: ["purchaseDate"],
         hint: true,
         visibleWhen: { name: "purchasedOnline", equals: "yes" },
       },

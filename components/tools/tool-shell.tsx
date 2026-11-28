@@ -35,7 +35,7 @@ export function ToolShell({
   } as CSSProperties;
 
   return (
-    <div className="container-page py-7 sm:py-9 lg:py-10" style={style}>
+    <div className="container-page py-6 sm:py-8 lg:py-9" style={style}>
       <nav aria-label={t("breadcrumbs")} className="flex flex-wrap items-center gap-1.5 text-[11px] font-bold text-ink-muted">
         <Link href="/" className="transition-colors hover:text-ink">{t("home")}</Link>
         <ChevronRight className="size-3" aria-hidden="true" />
@@ -44,31 +44,31 @@ export function ToolShell({
         <span aria-current="page" className="text-ink">{title}</span>
       </nav>
 
-      <header className="mt-6 max-w-3xl">
+      <header className="mt-5 max-w-3xl">
         <div className="flex items-center gap-2">
-          <span className="flex size-9 items-center justify-center rounded-md" style={{ backgroundColor: accent.soft, color: accent.color }}>
-            <ToolIcon name={tool.icon} className="size-[18px]" />
+          <span className="flex size-10 items-center justify-center rounded-lg" style={{ backgroundColor: accent.soft, color: accent.color }}>
+            <ToolIcon name={tool.icon} className="size-[19px]" />
           </span>
           <span className="rounded-full border px-2.5 py-1 text-[10px] font-extrabold uppercase tracking-[0.12em]" style={{ borderColor: accent.border, backgroundColor: accent.soft, color: accent.color }}>
             {t(`categories.${tool.category}`)}
           </span>
         </div>
-        <h1 className="mt-3 text-[1.8rem] font-extrabold leading-[1.1] tracking-[-0.03em] text-ink sm:text-4xl">{title}</h1>
-        <p className="mt-2 max-w-2xl text-[13px] leading-5 text-ink-soft sm:text-sm">{t(`items.${tool.slug}.short`)}</p>
+        <h1 className="mt-3 text-[1.75rem] font-extrabold leading-[1.08] tracking-[-0.035em] text-ink sm:text-[2.1rem]">{title}</h1>
+        <p className="mt-2 max-w-2xl text-[13.5px] leading-6 text-ink-soft sm:text-[14.5px]">{t(`items.${tool.slug}.short`)}</p>
       </header>
 
       {switcher ? (
-        <div className="sticky top-[72px] z-30 -mx-1 mt-5 border-y border-border/70 bg-background px-1 py-2 sm:mx-0 sm:rounded-lg sm:border sm:px-2">
+        <div className="sticky top-[68px] z-30 mt-5 border-y border-border/70 bg-background py-2 sm:rounded-lg sm:border sm:px-2">
           {switcher}
         </div>
       ) : null}
 
-      <div className={switcher ? "mt-5 grid items-start gap-5 lg:grid-cols-[minmax(280px,360px)_minmax(0,1fr)] lg:gap-6" : "mt-7 grid items-start gap-5 lg:grid-cols-[minmax(280px,360px)_minmax(0,1fr)] lg:gap-6"}>
-        <aside className={switcher ? "lg:sticky lg:top-[148px]" : "lg:sticky lg:top-[88px]"}>
-          <div className="rounded-lg border border-border bg-card shadow-soft lg:max-h-[calc(100svh-108px)] lg:overflow-y-auto lg:overscroll-contain">
-            <div className="flex items-center gap-2 border-b border-border px-4 py-3">
+      <div className={switcher ? "mt-5 grid items-start gap-5 lg:grid-cols-[minmax(280px,356px)_minmax(0,1fr)] lg:gap-6" : "mt-6 grid items-start gap-5 lg:grid-cols-[minmax(280px,356px)_minmax(0,1fr)] lg:gap-6"}>
+        <aside className={switcher ? "lg:sticky lg:top-[144px]" : "lg:sticky lg:top-[84px]"}>
+          <div className="rounded-xl border border-border bg-card shadow-soft lg:max-h-[calc(100svh-104px)] lg:overflow-y-auto lg:overscroll-contain">
+            <div className="flex items-center gap-2 border-b border-border bg-surface/60 px-4 py-3">
               <SlidersHorizontal className="size-3.5 text-[color:var(--tool-accent)]" aria-hidden="true" />
-              <h2 className="text-[11px] font-extrabold uppercase tracking-[0.12em] text-ink">{t("common.controls")}</h2>
+              <h2 className="text-[10.5px] font-extrabold uppercase tracking-[0.13em] text-ink">{t("common.controls")}</h2>
             </div>
             <div className="space-y-4 p-4">{controls}</div>
           </div>

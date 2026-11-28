@@ -2,83 +2,93 @@
 @tailwind components;
 @tailwind utilities;
 
+/*
+  Палітра «Бланка».
+  Ідея: офіційний папір, але без канцелярської пилюки.
+  Тло — теплий папір із ледь помітним нахилом у синій;
+  картки — білий аркуш; акцент — глибокий чорнильний синій;
+  супровідні кольори категорій — шість спокійних, але різних відтінків.
+*/
 :root {
-  /* Папір та чорнило: теплий фон, холодні поверхні, глибокий navy. */
-  --background: #f4f0e6;
-  --paper: #f7f2e7;
-  --surface: #eef2f3;
-  --card: #fffdf8;
-  --card-foreground: #0b1b33;
-  --popover: #fffdf8;
-  --popover-foreground: #0b1b33;
-  --foreground: #0b1b33;
-  --ink: #0b1b33;
-  --ink-soft: #334155;
-  --ink-muted: #5b6577;
-  --muted: #e9e3d6;
-  --muted-foreground: #5b6577;
-  --primary: #0b1b33;
-  --primary-foreground: #fffdf8;
+  --background: #f1ede3;
+  --background-deep: #e9e3d5;
+  --paper: #f8f4ea;
+  --surface: #f0f2ee;
+  --card: #fffefa;
+  --card-foreground: #0a1a30;
+  --popover: #fffefa;
+  --popover-foreground: #0a1a30;
+
+  --foreground: #0a1a30;
+  --ink: #0a1a30;
+  --ink-soft: #2f3f54;
+  --ink-muted: #55637a;
+
+  --muted: #e6e0d2;
+  --muted-foreground: #55637a;
+  --primary: #0b2647;
+  --primary-foreground: #fffdf7;
   --secondary: #e8e2d4;
-  --secondary-foreground: #0b1b33;
-  --accent: #1d4ed8;
+  --secondary-foreground: #0a1a30;
+  --accent: #1a49c9;
   --accent-foreground: #ffffff;
-  --destructive: #a21b3f;
+  --destructive: #9c1b3c;
   --destructive-foreground: #fff7f8;
-  --border: #d9d2c2;
-  --input: #c5bca9;
-  --ring: #1d4ed8;
-  --ring-soft: rgba(29, 78, 216, 0.18);
+  --border: #d8d1c1;
+  --input: #c4bba7;
+  --ring: #1a49c9;
+  --ring-soft: rgba(26, 73, 201, 0.2);
 
-  --finance: #0f766e;
-  --finance-soft: #dff3ee;
-  --finance-border: #a9d9cf;
-  --work: #1d4ed8;
-  --work-soft: #e4ecff;
-  --work-border: #b7c9f7;
-  --housing: #9a5b13;
-  --housing-soft: #f8ecd8;
-  --housing-border: #e6cda1;
-  --consumer: #a21b3f;
-  --consumer-soft: #f8e2e8;
-  --consumer-border: #e5b5c1;
-  --personal: #6d28d9;
-  --personal-soft: #eee6ff;
-  --personal-border: #cdb9f2;
+  --finance: #0d6e63;
+  --finance-soft: #e0f1ec;
+  --finance-border: #a6d5ca;
+  --work: #1a49c9;
+  --work-soft: #e6ecff;
+  --work-border: #b3c4f7;
+  --housing: #8a5210;
+  --housing-soft: #f7ebd7;
+  --housing-border: #e3c99b;
+  --consumer: #9c1b3c;
+  --consumer-soft: #f8e1e7;
+  --consumer-border: #e4b0be;
+  --personal: #5b21b6;
+  --personal-soft: #ede5ff;
+  --personal-border: #c9b5f2;
 
-  --success: #0f6b4f;
-  --success-soft: #e0f3eb;
-  --warning: #8a5a14;
-  --warning-soft: #f8ecd8;
+  --success: #0c6047;
+  --success-soft: #ddf3ea;
+  --warning: #8a520f;
+  --warning-soft: #f8ecd6;
+  --warning-surface: #fbf3e4;
   --warning-border: #e6cda1;
-  --danger: #a21b3f;
-  --danger-soft: #f8e2e8;
-  --info: #1d4ed8;
-  --info-soft: #e4ecff;
+  --danger: #9c1b3c;
+  --danger-soft: #f8e1e7;
+  --info: #1a49c9;
+  --info-soft: #e6ecff;
 
-  /* Кольори тексту згенерованого документа */
-  --doc-ink: #1b2432;
-  --doc-soft: #3f4a59;
-  --doc-muted: #5b6577;
-  --doc-hint: #5b6577;
+  /* Чорнило згенерованого документа */
+  --doc-ink: #141f2e;
+  --doc-soft: #37455a;
+  --doc-muted: #556680;
+  --doc-hint: #556680;
 
-  /* Радіуси */
-  --radius-sm: 4px;
-  --radius-md: 8px;
-  --radius-lg: 12px;
-  --radius-xl: 18px;
-  --radius-2xl: 26px;
+  --radius-sm: 5px;
+  --radius-md: 9px;
+  --radius-lg: 14px;
+  --radius-xl: 20px;
+  --radius-2xl: 28px;
 
-  /* Тіні */
-  --shadow-soft: 0 1px 2px rgba(11, 27, 51, 0.04), 0 10px 30px -22px rgba(11, 27, 51, 0.18);
-  --shadow-lift: 0 2px 4px rgba(11, 27, 51, 0.05), 0 20px 44px -24px rgba(11, 27, 51, 0.28);
-  --shadow-paper: 0 1px 1px rgba(60, 47, 28, 0.08), 0 24px 60px -30px rgba(60, 47, 28, 0.42);
+  /* Тіні: м'які контурні, без пласкої «коробки» */
+  --shadow-soft: 0 1px 1px rgba(10, 26, 48, 0.04), 0 2px 6px -4px rgba(10, 26, 48, 0.1), 0 12px 28px -22px rgba(10, 26, 48, 0.22);
+  --shadow-lift: 0 2px 3px rgba(10, 26, 48, 0.05), 0 8px 14px -8px rgba(10, 26, 48, 0.13), 0 26px 48px -30px rgba(10, 26, 48, 0.32);
+  --shadow-paper: 0 1px 1px rgba(60, 47, 28, 0.09), 0 2px 3px rgba(60, 47, 28, 0.04), 0 24px 60px -30px rgba(60, 47, 28, 0.4);
 
-  /* Шрифти */
   --font-ui: var(--font-manrope), "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
-  /* Екранний перегляд документа: системний serif. PT Serif вбудовує лише PDF. */
   --font-doc: Georgia, "Times New Roman", serif;
   --font-mono: ui-monospace, "SFMono-Regular", "Cascadia Code", "Roboto Mono", monospace;
+
+  --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
+  --header-h: 68px;
 }
 
 * {
@@ -87,7 +97,7 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 6rem;
+  scroll-padding-top: calc(var(--header-h) + 24px);
   background: var(--background);
 }
 
@@ -96,29 +106,29 @@ body {
   isolation: isolate;
   overflow-x: hidden;
   background:
-    radial-gradient(1100px 600px at 82% -8%, rgba(29, 78, 216, 0.075), transparent 62%),
-    radial-gradient(800px 500px at -8% 18%, rgba(15, 118, 110, 0.065), transparent 60%),
-    var(--background);
+    radial-gradient(1200px 640px at 88% -12%, rgba(26, 73, 201, 0.07), transparent 60%),
+    radial-gradient(900px 520px at -12% 14%, rgba(13, 110, 99, 0.055), transparent 58%),
+    linear-gradient(180deg, #f3efe6 0%, var(--background) 34%, var(--background) 100%);
   color: var(--foreground);
   font-family: var(--font-ui);
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
 }
 
-/* Дуже легке зерно паперу, без помітного шуму. */
+/* Ледь помітне зерно паперу: тільки як атмосфера, ніколи поверх тексту. */
 body::before {
   content: "";
   position: fixed;
   inset: 0;
   z-index: -1;
   pointer-events: none;
-  opacity: 0.16;
+  opacity: 0.13;
   background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.35'/%3E%3C/svg%3E");
   mix-blend-mode: multiply;
 }
 
 ::selection {
-  background: rgba(29, 78, 216, 0.16);
+  background: rgba(26, 73, 201, 0.15);
   color: var(--ink);
 }
 
@@ -132,18 +142,18 @@ body::before {
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #c2b8a4;
+  background: #c1b7a2;
   border: 3px solid var(--background);
   border-radius: 999px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #a39780;
+  background: #a39680;
 }
 
 * {
   scrollbar-width: thin;
-  scrollbar-color: #c2b8a4 var(--background);
+  scrollbar-color: #c1b7a2 var(--background);
 }
 
 :focus-visible:not([class*="focus-visible:ring"]) {
@@ -151,13 +161,14 @@ body::before {
   outline-offset: 2px;
 }
 
-/* Єдиний легкий відгук на натискання: лише тонка внутрішня тінь, без transform/filter/opacity,
-   щоб текст ніколи не розмивався й не «стрибав». */
+/*
+  Відгук на натискання: лише тонка внутрішня тінь.
+  Жодних transform, filter чи opacity — щоб текст ніколи не розмивався.
+*/
 :is(a, button, [role="button"], [role="switch"]):active:not(:disabled) {
-  box-shadow: inset 0 1px 2px rgba(11, 27, 51, 0.14);
+  box-shadow: inset 0 1px 2px rgba(10, 26, 48, 0.16);
 }
 
-/* Поля: помітний, але спокійний hover; error-стан не перекриваємо. */
 :is(input:not([type="checkbox"]):not([type="radio"]), textarea, [role="combobox"]):hover:not(:disabled):not([aria-invalid="true"]) {
   border-color: var(--ink-muted);
 }
@@ -172,27 +183,27 @@ select {
 
 @layer components {
   .container-page {
-    @apply mx-auto w-full max-w-page px-5 sm:px-8 lg:px-10;
+    @apply mx-auto w-full max-w-page px-4 sm:px-7 lg:px-10;
   }
 
   .section-space {
-    @apply py-16 sm:py-20 lg:py-24;
+    @apply py-14 sm:py-18 lg:py-24;
   }
 
   .eyebrow {
-    @apply inline-flex items-center gap-2 text-[10px] font-extrabold uppercase tracking-[0.18em] text-ink-muted;
+    @apply inline-flex items-center gap-2 text-[11px] font-extrabold uppercase tracking-[0.16em] text-ink-muted;
   }
 
   .display-title {
-    @apply text-[2rem] font-extrabold leading-[1.08] tracking-[-0.035em] text-ink sm:text-5xl lg:text-[3.5rem];
+    @apply text-[2.25rem] font-extrabold leading-[1.03] tracking-[-0.04em] text-ink sm:text-[3.1rem] lg:text-[3.85rem];
   }
 
   .section-title {
-    @apply text-3xl font-extrabold leading-[1.12] tracking-[-0.03em] text-ink sm:text-4xl;
+    @apply text-[1.7rem] font-extrabold leading-[1.1] tracking-[-0.035em] text-ink sm:text-[2.15rem];
   }
 
   .lede {
-    @apply text-base leading-7 text-ink-soft sm:text-lg sm:leading-8;
+    @apply text-[15px] leading-7 text-ink-soft sm:text-[17px] sm:leading-8;
   }
 
   .paper-panel {
@@ -209,7 +220,7 @@ select {
 
   .doc-body {
     font-family: var(--font-doc);
-    color: #142033;
+    color: #141f2e;
     font-size: 11.5pt;
     line-height: 1.2;
   }
@@ -248,7 +259,6 @@ select {
     box-shadow: inset 0 0 60px rgba(104, 83, 49, 0.035);
   }
 
-  /* Порожня форма: підкреслення не розтягуються і не «пливуть» по ширині. */
   .a4-paper.is-pristine .doc-body {
     white-space: pre-wrap;
   }
@@ -302,12 +312,15 @@ select {
   background-color: var(--cat);
 }
 
+/* ── Поява при прокручуванні ──────────────────────────────────────────────
+   Рухаємо лише opacity і transform: це композитор, тому без jank.
+   Перехід короткий, щоб довге гортання не «втомлювало». */
 .reveal {
   opacity: 0;
-  transform: translateY(18px);
+  transform: translate3d(0, 14px, 0);
   transition:
-    opacity 500ms cubic-bezier(0.22, 1, 0.36, 1),
-    transform 500ms cubic-bezier(0.22, 1, 0.36, 1);
+    opacity 420ms var(--ease-out-soft),
+    transform 420ms var(--ease-out-soft);
 }
 
 .reveal.is-visible {
@@ -327,20 +340,18 @@ select {
 }
 
 .header-blur {
-  background: rgba(247, 243, 234, 0.96);
-  backdrop-filter: blur(10px) saturate(120%);
-  -webkit-backdrop-filter: blur(10px) saturate(120%);
+  background: rgba(248, 245, 237, 0.94);
+  backdrop-filter: blur(12px) saturate(120%);
+  -webkit-backdrop-filter: blur(12px) saturate(120%);
 }
 
-/* Багатошарова mesh-заливка героя з повільним дрейфом світла. */
+/* Атмосфера героя: теплий папір, що повільно дихає синім. */
 .hero-mesh {
   background:
-    radial-gradient(ellipse 58% 78% at 14% 18%, rgba(29, 78, 216, 0.14), transparent 62%),
-    radial-gradient(ellipse 52% 64% at 82% 8%, rgba(15, 118, 110, 0.12), transparent 62%),
-    radial-gradient(ellipse 60% 62% at 72% 84%, rgba(154, 91, 19, 0.1), transparent 66%),
-    linear-gradient(135deg, rgba(255, 253, 248, 0.68), transparent 62%);
-  background-size: 130% 130%, 120% 120%, 130% 130%, 100% 100%;
-  animation: mesh-drift 24s ease-in-out infinite alternate;
+    radial-gradient(ellipse 55% 70% at 12% 20%, rgba(26, 73, 201, 0.1), transparent 64%),
+    radial-gradient(ellipse 48% 60% at 86% 6%, rgba(13, 110, 99, 0.085), transparent 62%),
+    radial-gradient(ellipse 56% 58% at 74% 92%, rgba(138, 82, 16, 0.07), transparent 66%);
+  animation: mesh-drift 28s ease-in-out infinite alternate;
 }
 
 .hero-mesh::after {
@@ -348,16 +359,11 @@ select {
   position: absolute;
   inset: 0;
   background-image:
-    linear-gradient(rgba(11, 27, 51, 0.035) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(11, 27, 51, 0.035) 1px, transparent 1px);
-  background-size: 34px 34px;
-  mask-image: radial-gradient(ellipse at 50% 45%, black 0%, transparent 72%);
-  -webkit-mask-image: radial-gradient(ellipse at 50% 45%, black 0%, transparent 72%);
-}
-
-.hero-glow {
-  background: radial-gradient(circle, rgba(29, 78, 216, 0.16), transparent 66%);
-  animation: light-drift 15s ease-in-out infinite alternate;
+    linear-gradient(rgba(10, 26, 48, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(10, 26, 48, 0.03) 1px, transparent 1px);
+  background-size: 32px 32px;
+  mask-image: radial-gradient(ellipse at 50% 40%, black 0%, transparent 70%);
+  -webkit-mask-image: radial-gradient(ellipse at 50% 40%, black 0%, transparent 70%);
 }
 
 .paper-lines {
@@ -365,7 +371,7 @@ select {
     to bottom,
     transparent 0,
     transparent 27px,
-    rgba(11, 27, 51, 0.06) 28px
+    rgba(10, 26, 48, 0.05) 28px
   );
 }
 
@@ -374,24 +380,60 @@ select {
   min-width: 2.5rem;
 }
 
+/*
+  Лінія, що «діється» під заголовком: псевдоелемент росте у ширину.
+  Використовується на картках, де акцент має бути видимим, але стриманим.
+*/
+.ruling-line {
+  position: relative;
+}
+
+.ruling-line::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2px;
+  background: var(--cat, var(--accent));
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 320ms var(--ease-out-soft);
+}
+
+.group:hover .ruling-line::after,
+.group:focus-visible .ruling-line::after {
+  transform: scaleX(1);
+}
+
 @keyframes mesh-drift {
   from {
-    background-position: 0% 0%, 100% 0%, 60% 100%, 0 0;
+    background-position: 0% 0%, 100% 0%, 60% 100%;
   }
   to {
-    background-position: 12% 8%, 88% 12%, 52% 92%, 0 0;
+    background-position: 6% 4%, 92% 8%, 54% 96%;
   }
 }
 
-@keyframes light-drift {
+@keyframes cursor-blink {
+  0%, 45% { opacity: 1; }
+  46%, 100% { opacity: 0; }
+}
+
+@keyframes rise-in {
   from {
-    transform: translate3d(0, 0, 0) scale(1);
-    opacity: 0.8;
+    opacity: 0;
+    transform: translate3d(0, 10px, 0);
   }
   to {
-    transform: translate3d(-26px, 20px, 0) scale(1.06);
     opacity: 1;
+    transform: none;
   }
+}
+
+@keyframes soft-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.55; }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -402,16 +444,23 @@ select {
   *::before,
   *::after {
     animation-duration: 0.001ms !important;
+    animation-delay: 0ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.001ms !important;
+    transition-delay: 0ms !important;
   }
   .reveal {
     opacity: 1;
     transform: none;
   }
-  .hero-mesh,
-  .hero-glow {
+  .hero-mesh {
     animation: none;
+  }
+  .ruling-line::after {
+    transform: scaleX(1);
+  }
+  .typing-cursor::after {
+    display: none;
   }
 }
 
@@ -484,7 +533,6 @@ select {
     text-align: justify !important;
   }
 
-  /* Підпис не відривається від останнього абзацу й не висітиме сам. */
   .print-root .doc-signatures {
     break-inside: avoid !important;
     break-before: avoid !important;
@@ -494,7 +542,6 @@ select {
     break-after: avoid !important;
   }
 
-  /* Порожній бланк друкується з фіксованими підкресленнями. */
   .print-root .a4-paper.is-pristine .doc-body {
     white-space: pre-wrap !important;
   }
@@ -509,7 +556,7 @@ select {
   }
 }
 
-/* Прев'ю документа: внутрішній скрол і підсвітка зміненого фрагмента. */
+/* Прев'ю документа: внутрішній скрол і м'яка підсвітка зміненого фрагмента. */
 .doc-measure {
   position: fixed;
   left: -10000px;
@@ -522,13 +569,13 @@ select {
 
 .preview-control {
   display: inline-flex;
-  height: 28px;
-  min-width: 28px;
+  height: 30px;
+  min-width: 30px;
   flex: none;
   align-items: center;
   justify-content: center;
   gap: 4px;
-  border-radius: 6px;
+  border-radius: 7px;
   border: 1px solid transparent;
   color: var(--ink-soft);
   transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease;
@@ -548,7 +595,7 @@ select {
 
 .doc-preview-scroll {
   overscroll-behavior: contain;
-  scrollbar-color: #c2b8a4 var(--background);
+  scrollbar-color: #c1b7a2 var(--secondary);
 }
 
 .doc-preview-scroll::-webkit-scrollbar-track {
@@ -556,7 +603,7 @@ select {
 }
 
 .doc-preview-scroll::-webkit-scrollbar-thumb {
-  background: #c2b8a4;
+  background: #c1b7a2;
   border-color: var(--secondary);
 }
 
@@ -566,16 +613,21 @@ select {
 }
 
 @keyframes doc-flash {
-  0%, 45% { background-color: color-mix(in srgb, var(--warning) 34%, transparent); box-shadow: 0 0 0 3px color-mix(in srgb, var(--warning) 26%, transparent); }
-  100% { background-color: transparent; box-shadow: none; }
+  0%, 45% {
+    background-color: color-mix(in srgb, var(--warning) 30%, transparent);
+    box-shadow: 0 0 0 3px color-mix(in srgb, var(--warning) 22%, transparent);
+  }
+  100% {
+    background-color: transparent;
+    box-shadow: none;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
   .doc-fragment-flash { animation: none; }
-  .doc-preview-scroll { scroll-behavior: auto; }
 }
 
-/* Повзунки інструментів: колір береться з акценту категорії. */
+/* Повзунки інструментів: колір береться з акценту інструмента. */
 .tool-range {
   -webkit-appearance: none;
   appearance: none;
