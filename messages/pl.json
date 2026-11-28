@@ -1,0 +1,1871 @@
+{
+  "Meta": {
+    "siteName": "Blank",
+    "title": "Blank — bezpłatne dokumenty prawne i narzędzia",
+    "description": "Bezpłatne szablony dokumentów prawnych w języku ukraińskim i praktyczne kalkulatory. Wypełnij formularz i pobierz PDF lub Word — bez rejestracji i przesyłania danych.",
+    "ogAlt": "Blank — bezpłatne dokumenty prawne"
+  },
+  "Nav": {
+    "home": "Strona główna",
+    "documents": "Dokumenty",
+    "cta": "Wybierz dokument",
+    "menu": "Menu",
+    "close": "Zamknij",
+    "tools": "Narzędzia",
+    "drafts": "Wersje robocze",
+    "brand": "Dokumenty i narzędzia"
+  },
+  "Language": {
+    "label": "Język",
+    "switch": "Zmień język",
+    "uk": "Українська",
+    "en": "English",
+    "pl": "Polski"
+  },
+  "Common": {
+    "home": "Strona główna",
+    "documents": "Dokumenty",
+    "allDocuments": "Wszystkie dokumenty",
+    "downloadPdf": "Pobierz PDF",
+    "downloadWord": "Pobierz Word",
+    "print": "Drukuj",
+    "reset": "Wyczyść",
+    "form": "Formularz",
+    "preview": "Podgląd",
+    "related": "Podobne dokumenty",
+    "create": "Utwórz",
+    "back": "Wstecz",
+    "free": "Bezpłatnie",
+    "noRegistration": "Bez rejestracji",
+    "local": "Dane w przeglądarce",
+    "required": "Wymagane"
+  },
+  "Home": {
+    "eyebrow": "Dokumenty i narzędzia · bezpłatnie",
+    "title": "Dokumenty i narzędzia w jednym miejscu",
+    "subtitle": "Gotowe szablony do sytuacji prawnych i praktyczne kalkulatory. Wypełnij formularz albo wykonaj obliczenie — wszystko w przeglądarce, bez rejestracji i opłat.",
+    "primaryCta": "Wybierz dokument",
+    "secondaryCta": "Otwórz narzędzia",
+    "privacyPill": "Dane pozostają w przeglądarce",
+    "preview": {
+      "badge": "Dokument na żywo",
+      "title": "РОЗПИСКА",
+      "city": "м. Київ, 26 листопада 2026 р.",
+      "fieldName": "Pożyczkobiorca",
+      "name": "Олена Коваленко",
+      "amount": "25 000,00 грн",
+      "amountWords": "двадцять п’ять тисяч гривень 00 копійок",
+      "due": "Повернути до 20 грудня 2026 р.",
+      "signature": "Podpis",
+      "secure": "Generowanie w przeglądarce",
+      "servers": "0 serwerów",
+      "formats": "PDF · DOCX"
+    },
+    "catalog": {
+      "eyebrow": "Katalog",
+      "title": "Wybierz potrzebny dokument",
+      "subtitle": "Dwanaście szablonów na typowe sytuacje. Wyszukiwanie i filtry działają od razu.",
+      "searchLabel": "Szukaj dokumentów",
+      "searchPlaceholder": "Na przykład pokwitowanie, reklamacja, zgoda…",
+      "all": "Wszystkie",
+      "found": "Znaleziono: {count}",
+      "emptyTitle": "Nic nie znaleziono",
+      "emptyText": "Spróbuj innej nazwy lub wyczyść filtr.",
+      "clear": "Wyczyść wyszukiwanie",
+      "create": "Utwórz",
+      "freeBadge": "12 szablonów · 3 języki"
+    },
+    "trustLine": "bezpłatnie • bez rejestracji • dane pozostają w przeglądarce",
+    "disclaimer": "Szablony są udostępniane w celach informacyjnych i nie stanowią porady prawnej.",
+    "situations": {
+      "eyebrow": "Szybki start",
+      "title": "Albo wybierz sytuację",
+      "subtitle": "Wybierz zdanie najbliższe Twojej sprawie — otworzy się właściwy szablon.",
+      "hint": "8 typowych sytuacji",
+      "items": [
+        {
+          "text": "Pożyczyłem pieniądze — potrzebuję pokwitowania",
+          "href": "/documents/rozpyska-otrymannya-koshtiv"
+        },
+        {
+          "text": "Spłacam dług — chcę potwierdzenia",
+          "href": "/documents/rozpyska-povernennya-borgu"
+        },
+        {
+          "text": "Chcę się zwolnić",
+          "href": "/documents/zayava-pro-zvilnennya"
+        },
+        {
+          "text": "Nie chcą dać mi urlopu",
+          "href": "/documents/zayava-na-vidpustku"
+        },
+        {
+          "text": "Wynajmuję mieszkanie",
+          "href": "/documents/akt-pryjomu-peredachi-kvartyry"
+        },
+        {
+          "text": "Sklep nie przyjmuje towaru",
+          "href": "/documents/pretenziya-tovar-nalezhnoi-yakosti"
+        },
+        {
+          "text": "Kupiłem wadliwy towar",
+          "href": "/documents/pretenziya-tovar-nenalezhnoi-yakosti"
+        },
+        {
+          "text": "Potrzebuję zgody na przetwarzanie danych",
+          "href": "/documents/zgoda-na-obrobku-personalnyh-danyh"
+        }
+      ]
+    },
+    "paths": {
+      "eyebrow": "Nawigacja",
+      "title": "Od czego zacząć?",
+      "subtitle": "Dwa działy: gotowe dokumenty do sytuacji prawnych i praktyczne narzędzia do codziennych obliczeń.",
+      "documentsTitle": "Dokumenty",
+      "documentsText": "12 szablonów: pokwitowania, wnioski, reklamacje, protokoły i zgody. Wypełnij formularz i pobierz PDF lub Word.",
+      "documentsMeta": "12 szablonów · PDF i Word",
+      "documentsCta": "Przejdź do dokumentów",
+      "toolsTitle": "Narzędzia",
+      "toolsText": "8 kalkulatorów i generatorów: daty, urlop, kod QR, hasło, IBAN, karta, CV i faktura.",
+      "toolsMeta": "8 narzędzi · bez rejestracji",
+      "toolsCta": "Przejdź do narzędzi"
+    },
+    "tools": {
+      "eyebrow": "Praktyczni pomocnicy",
+      "title": "Narzędzia pod ręką",
+      "subtitle": "Kalkulatory i generatory do codziennych zadań. Działają w przeglądarce — bez rejestracji i wysyłania danych.",
+      "all": "Wszystkie 8 narzędzi"
+    }
+  },
+  "Categories": {
+    "all": "Wszystkie",
+    "finance": "Finanse",
+    "work": "Praca",
+    "housing": "Mieszkanie",
+    "consumer": "Prawa konsumenta",
+    "personal": "Dane osobowe"
+  },
+  "Form": {
+    "required": "To pole jest wymagane",
+    "amountInvalid": "Wpisz kwotę w formacie 1234,56",
+    "amountPositive": "Kwota musi być większa niż 0",
+    "amountTooLarge": "Kwota jest zbyt duża",
+    "positiveInteger": "Wpisz liczbę całkowitą większą niż 0",
+    "invalidDate": "Wpisz poprawną datę",
+    "dateOrder": "Data końcowa nie może być wcześniejsza niż data początkowa",
+    "selectPlaceholder": "Wybierz opcję",
+    "amountPlaceholder": "0,00",
+    "textPlaceholder": "Wpisz wartość",
+    "datePlaceholder": "dd.mm.rrrr",
+    "groups": {
+      "parties": "Strony",
+      "amount": "Kwota",
+      "dates": "Daty",
+      "details": "Szczegóły"
+    },
+    "futureDate": "Data nie może być w przyszłości",
+    "daysTooLarge": "Liczba dni nie może przekraczać zakresu kalendarzowego między datami. Sprawdź daty lub liczbę dni; dni świąteczne nie są wliczane.",
+    "nameCaseHint": "Imiona i nazwiska nie odmieniają się automatycznie. Wpisz wymaganą formę ręcznie: „Do: Iwanenko I. I.”, „Od: Iwanenki I. I.”.",
+    "qualityWindowWarning": "Od daty odniesienia minęło ponad 14 dni. To ostrzeżenie, a nie błąd: PDF i DOCX nadal można wygenerować. Sprawdź, czy sprzedawca nie ustalił dłuższego terminu."
+  },
+  "Workspace": {
+    "formTitle": "Wypełnij formularz",
+    "formSubtitle": "Pola wymagane oznaczono *.",
+    "previewTitle": "Podgląd dokumentu",
+    "previewSubtitle": "Aktualizuje się podczas wpisywania",
+    "previewCaption": "A4 · dokładna kopia przyszłego pliku",
+    "saved": "Wersja robocza zapisana lokalnie",
+    "saving": "Zapisuję wersję roboczą…",
+    "restored": "Wersję roboczą przywrócono lokalnie",
+    "draftHint": "Zmiany są zapisywane tylko na tym urządzeniu.",
+    "reset": "Wyczyść",
+    "resetConfirm": "Wyczyścić wszystkie pola i usunąć wersję roboczą?",
+    "resetDone": "Wersja robocza usunięta",
+    "downloadPdf": "Pobierz PDF",
+    "downloadWord": "Pobierz Word",
+    "print": "Drukuj",
+    "generatingPdf": "Generuję PDF…",
+    "generatingWord": "Generuję Word…",
+    "error": "Nie udało się wygenerować pliku. Spróbuj ponownie.",
+    "validHint": "Pozostało obowiązkowych pól: {count}",
+    "invalidHint": "Popraw zaznaczone pola, aby pobrać plik.",
+    "ready": "Formularz wypełniony — można pobierać.",
+    "mobileForm": "Formularz",
+    "mobilePreview": "Podgląd",
+    "privacyStrong": "100% lokalnie",
+    "pdfMeta": "A4 · 20 mm · PT Serif 11,5 pt",
+    "docxMeta": "A4 · 20 mm · Times New Roman 12 pt",
+    "amountHint": "Kwota słownie aktualizuje się automatycznie",
+    "printHint": "Druk pokaże tylko dokument",
+    "noData": "Dane nie opuszczają przeglądarki",
+    "fillExample": "Wypełnij przykładem",
+    "copyText": "Kopiuj tekst",
+    "copied": "Tekst skopiowany",
+    "exportMeta": "PDF · A4 · ~40 KB · szablon zaktualizowany {date}",
+    "caveatsTitle": "Kiedy ten szablon nie pasuje",
+    "caveatsSubtitle": "Sprawdź swoją sytuację — być może potrzebujesz innego dokumentu.",
+    "nextStepsTitle": "Co zrobić dalej",
+    "dateSpan": "{count, plural, one {Przedział kalendarzowy: # dzień} few {Przedział kalendarzowy: # dni} many {Przedział kalendarzowy: # dni} other {Przedział kalendarzowy: # dnia}}"
+  },
+  "DocumentPage": {
+    "breadcrumbLabel": "Ścieżka nawigacji",
+    "breadcrumbHome": "Strona główna",
+    "breadcrumbDocuments": "Dokumenty",
+    "introBadge": "Bezpłatny szablon",
+    "helpEyebrow": "Krótko",
+    "helpTitle": "Pomoc",
+    "helpSubtitle": "Odpowiedzi na najczęstsze pytania o ten dokument.",
+    "relatedTitle": "Podobne dokumenty",
+    "relatedText": "Inne szablony na typowe sytuacje.",
+    "disclaimer": "Szablony są udostępniane w celach informacyjnych i nie stanowią porady prawnej. Sprawdź aktualne wymagania i w razie potrzeby skonsultuj się z prawnikiem.",
+    "mistakesTitle": "Typowe błędy",
+    "mistakesSubtitle": "Najczęstsze błędy, przez które dokument trzeba przerabiać."
+  },
+  "TemplateNotice": {
+    "title": "Tekst prawny jest w języku ukraińskim",
+    "text": "Dokument jest przeznaczony dla ukraińskich instytucji, dlatego szablon i linki do ustaw pozostają w języku ukraińskim. Interfejs jest przetłumaczony na Twój język."
+  },
+  "Footer": {
+    "tagline": "Dokumenty i narzędzia bez rejestracji. Wszystko działa w Twojej przeglądarce.",
+    "documents": "Dokumenty",
+    "info": "Nawigacja",
+    "home": "Strona główna",
+    "allDocuments": "Wszystkie dokumenty",
+    "local": "Dane nie opuszczają przeglądarki",
+    "analytics": "Dokumenty i wprowadzone dane nie opuszczają przeglądarki. Do statystyk odwiedzin używamy anonimowej analityki bez plików cookie.",
+    "disclaimer": "Szablony są udostępniane w celach informacyjnych i nie stanowią porady prawnej.",
+    "copyright": "© 2026 Бланк"
+  },
+  "NotFound": {
+    "code": "404",
+    "title": "Nie znaleziono strony",
+    "text": "Adres mógł się zmienić lub dokument już nie istnieje. Spróbuj przejść do katalogu.",
+    "home": "Strona główna",
+    "documents": "Do katalogu"
+  },
+  "Docs": {
+    "rozpyska-otrymannya-koshtiv": {
+      "title": "Pokwitowanie pożyczki",
+      "short": "Potwierdza pożyczkę między osobami fizycznymi: kwotę, strony i termin zwrotu.",
+      "intro": "Potwierdź pożyczkę między osobami fizycznymi: strony, kwotę i termin zwrotu.",
+      "metaTitle": "Pokwitowanie pożyczki — bezpłatny szablon",
+      "metaDescription": "Utwórz pokwitowanie pożyczki online: kwota słownie, bezpłatny PDF i Word, bez rejestracji.",
+      "fields": {
+        "city": "Miejscowość",
+        "date": "Data pokwitowania",
+        "debtorName": "Imię i nazwisko dłużnika",
+        "debtorAddress": "Adres zameldowania dłużnika",
+        "lenderName": "Imię i nazwisko pożyczkodawcy (dopełniacz)",
+        "lenderAddress": "Adres zameldowania pożyczkodawcy",
+        "amount": "Kwota pożyczki, UAH",
+        "dueDate": "Termin zwrotu",
+        "debtorPassport": "Paszport dłużnika (zalecane)",
+        "lenderPassport": "Paszport pożyczkodawcy (zalecane)"
+      },
+      "help": [
+        {
+          "q": "Kiedy potrzebne jest pisemne pokwitowanie?",
+          "a": "Forma pisemna jest wymagana, gdy pożyczka wynosi 170 UAH lub więcej. Mniejsze kwoty można udowodnić inaczej, ale pokwitowanie jest bezpieczniejsze."
+        },
+        {
+          "q": "Kiedy trzeba zwrócić pieniądze?",
+          "a": "Jeśli termin nie został określony, pożyczkobiorca zwraca kwotę w ciągu 30 dni od pisemnego wezwania pożyczkodawcy."
+        },
+        {
+          "q": "Czy naliczane są odsetki?",
+          "a": "Aby pożyczka była bezodsetkowa, trzeba to wyraźnie zaznaczyć w pokwitowaniu. Jeśli potrzebne są odsetki, ustal je na piśmie."
+        },
+        {
+          "q": "Kto podpisuje?",
+          "a": "Pożyczkobiorca podpisuje pokwitowanie własnoręcznie. Podpis musi być prawdziwy, nie faksymile."
+        }
+      ],
+      "caveats": [
+        {
+          "text": "Jeśli to nie pożyczka, lecz zadatek, zaliczka lub zapłata za towar, potrzebna jest inna umowa."
+        },
+        {
+          "text": "Jeśli dług został już częściowo spłacony, sporządź pokwitowanie spłaty długu.",
+          "linkText": "Pokwitowanie spłaty",
+          "href": "/documents/rozpyska-povernennya-borgu"
+        },
+        {
+          "text": "Jeśli pożyczka jest oprocentowana lub zabezpieczona, warunki trzeba ustalić osobno na piśmie."
+        }
+      ],
+      "mistakes": [
+        "Pomijanie danych paszportowych i adresów — pożyczkobiorcę trudniej zidentyfikować w sądzie.",
+        "Zapisywanie kwoty tylko cyframi — cyfry łatwiej zmienić.",
+        "Brak terminu spłaty — termin będzie liczony dopiero od pisemnego wezwania.",
+        "Podpisywanie faksymile lub bez daty."
+      ],
+      "nextSteps": [
+        "Wydrukuj dwa egzemplarze.",
+        "Podpisz odręcznie; pożyczkobiorca podpisuje oba egzemplarze.",
+        "Przekaż pieniądze dopiero po podpisaniu i zachowaj jeden egzemplarz.",
+        "Zachowaj kopię i dowód przelewu, jeśli pieniądze trafiły na kartę."
+      ]
+    },
+    "rozpyska-povernennya-borgu": {
+      "title": "Pokwitowanie zwrotu długu",
+      "short": "Rejestruje pełną spłatę pożyczki i brak roszczeń pożyczkodawcy.",
+      "intro": "Zarejestruj pełną spłatę długu i brak roszczeń.",
+      "metaTitle": "Pokwitowanie zwrotu długu — bezpłatny szablon",
+      "metaDescription": "Bezpłatne pokwitowanie spłaty długu: kwota słownie, PDF i Word, dane w przeglądarce.",
+      "fields": {
+        "city": "Miejscowość",
+        "date": "Data pokwitowania",
+        "lenderName": "Imię i nazwisko pożyczkodawcy",
+        "debtorName": "Imię i nazwisko dłużnika (dopełniacz)",
+        "amount": "Kwota zwrotu, UAH",
+        "originalReceiptDate": "Data pierwotnego pokwitowania",
+        "debtDocument": "Dokument długu",
+        "reason": "Powód, dla którego nie można go zwrócić"
+      },
+      "help": [
+        {
+          "q": "Co potwierdza to pokwitowanie?",
+          "a": "Potwierdza, że pożyczkodawca otrzymał od pożyczkobiorcy całą kwotę na podstawie wcześniejszego pokwitowania."
+        },
+        {
+          "q": "Co zrobić z poprzednim pokwitowaniem?",
+          "a": "Zwróć oryginał dłużnikowi. Jeśli to niemożliwe, wybierz odpowiednią opcję w formularzu i podaj powód."
+        },
+        {
+          "q": "Kiedy zwraca się dokument długu?",
+          "a": "Razem z pełną spłatą. Dłużnik powinien otrzymać oryginał wcześniejszego pokwitowania albo pisemne wyjaśnienie, dlaczego jest to niemożliwe."
+        },
+        {
+          "q": "Kto podpisuje?",
+          "a": "Pokwitowanie podpisuje pożyczkodawca — osoba, która otrzymała pieniądze."
+        }
+      ],
+      "options": {
+        "debtDocument": {
+          "returned": "Zwrócono dłużnikowi",
+          "impossible": "Nie można zwrócić"
+        }
+      },
+      "caveats": [
+        {
+          "text": "Jeśli dług spłacono tylko częściowo, zaznacz to wprost lub wystaw pokwitowanie na pozostałą kwotę.",
+          "linkText": "Pokwitowanie pożyczki",
+          "href": "/documents/rozpyska-otrymannya-koshtiv"
+        },
+        {
+          "text": "Jeśli oryginał poprzedniego pokwitowania zaginął, podaj przyczynę i dołącz dowody."
+        },
+        {
+          "text": "Jeśli dług jest dochodzony w sądzie, to pokwitowanie nie zastępuje ugody."
+        }
+      ],
+      "mistakes": [
+        "Brak daty pierwotnego pokwitowania.",
+        "Brak informacji, czy zwrócono oryginał dokumentu długu.",
+        "Podpisanie dokumentu za pożyczkodawcę przez inną osobę."
+      ],
+      "nextSteps": [
+        "Przygotuj dwa egzemplarze.",
+        "Pożyczkodawca podpisuje odręcznie.",
+        "Zwróć pożyczkobiorcy oryginał poprzedniego pokwitowania lub opisz przyczynę.",
+        "Zachowaj kopię i potwierdzenie przelewu."
+      ]
+    },
+    "zayava-na-vidpustku": {
+      "title": "Wniosek o urlop wypoczynkowy",
+      "short": "Standardowe podanie o urlop wypoczynkowy z datami, liczbą dni i kierownikiem.",
+      "intro": "Uzgodnij terminy z kierownikiem i podaj liczbę dni.",
+      "metaTitle": "Wniosek o urlop wypoczynkowy — bezpłatny szablon",
+      "metaDescription": "Podanie o urlop wypoczynkowy online: daty, liczba dni, bezpłatny PDF i Word.",
+      "fields": {
+        "company": "Nazwa firmy",
+        "managerName": "Imię i nazwisko kierownika (celownik)",
+        "applicantName": "Imię i nazwisko wnioskodawcy (dopełniacz)",
+        "days": "Liczba dni",
+        "startDate": "Data początku",
+        "endDate": "Data końca",
+        "vacationYear": "Rok pracy (opcjonalnie)",
+        "applicantPosition": "Stanowisko wnioskodawcy (dopełniacz, opcjonalnie)"
+      },
+      "help": [
+        {
+          "q": "Ile dni trwa urlop wypoczynkowy?",
+          "a": "Co najmniej 24 dni kalendarzowe za przepracowany rok. Układ zbiorowy lub umowa o pracę może przewidywać dłuższy urlop."
+        },
+        {
+          "q": "Jak uzgodnić terminy?",
+          "a": "Terminy urlopu uzgadnia się z kierownikiem z wyprzedzeniem. W podaniu wskaż pierwszy i ostatni dzień."
+        },
+        {
+          "q": "Czy święta się liczą?",
+          "a": "Dni świąteczne i wolne od pracy nie wliczają się do kalendarzowych dni urlopu."
+        }
+      ],
+      "caveats": [
+        {
+          "text": "W przypadku urlopu bezpłatnego użyj osobnego wniosku.",
+          "linkText": "Wniosek o urlop bezpłatny",
+          "href": "/documents/zayava-vidpustka-za-vlasnyi-rakhunok"
+        },
+        {
+          "text": "Jeśli urlop wypada poza harmonogramem, potrzebna jest zgoda kierownika."
+        },
+        {
+          "text": "Jeśli urlop dzieli się na części, terminy każdej części ustala się na piśmie."
+        }
+      ],
+      "mistakes": [
+        "Błędne liczenie dni: święta nie wliczają się do urlopu wypoczynkowego.",
+        "Brak pełnego imienia i nazwiska oraz liczby dni.",
+        "Złożenie wniosku po rozpoczęciu urlopu.",
+        "Brak sprawdzenia harmonogramu urlopów i niewykorzystanych dni."
+      ],
+      "nextSteps": [
+        "Złóż wniosek z wyprzedzeniem, jeśli harmonogram nie stanowi inaczej.",
+        "Uzyskaj akceptację kierownika lub oznaczenie przyjęcia.",
+        "Zachowaj kopię z numerem wpływu.",
+        "Sprawdź zarządzenie urlopowe i grafik."
+      ],
+      "hints": {
+        "days": "Liczba dni kalendarzowych urlopu. Dni świąteczne przypadające w tym okresie nie są wliczane.",
+        "vacationYear": "Na przykład: 2026–2027 albo od 01.04.2026 do 31.03.2027.",
+        "applicantPosition": "Opcjonalnie. Na przykład: menedżer sprzedaży. Stanowisko pojawi się w nagłówku po „Od”."
+      }
+    },
+    "zayava-vidpustka-za-vlasnyi-rakhunok": {
+      "title": "Wniosek o urlop bezpłatny",
+      "short": "Urlop bezpłatny z przyczyn rodzinnych lub innych ważnych powodów, za zgodą pracodawcy.",
+      "intro": "Zorganizuj urlop bezpłatny za zgodą kierownika.",
+      "metaTitle": "Urlop bezpłatny — bezpłatny wniosek",
+      "metaDescription": "Podanie o urlop bezpłatny: przyczyna, daty, bezpłatny PDF i Word.",
+      "fields": {
+        "company": "Nazwa firmy",
+        "managerName": "Imię i nazwisko kierownika (celownik)",
+        "applicantName": "Imię i nazwisko wnioskodawcy (dopełniacz)",
+        "days": "Liczba dni",
+        "startDate": "Data początku",
+        "endDate": "Data końca",
+        "reason": "Przyczyna",
+        "applicantPosition": "Stanowisko wnioskodawcy (dopełniacz, opcjonalnie)"
+      },
+      "options": {
+        "reason": {
+          "family": "Sprawy rodzinne",
+          "other": "Inna ważna przyczyna"
+        }
+      },
+      "help": [
+        {
+          "q": "Czy wypłacana jest pensja?",
+          "a": "Nie. Podczas takiego urlopu wynagrodzenie nie jest naliczane."
+        },
+        {
+          "q": "Na jak długo można go wziąć?",
+          "a": "Za zgodą stron zwykle do 15 dni kalendarzowych w roku. Konkretny okres określa porozumienie."
+        },
+        {
+          "q": "Czy potrzebna jest zgoda pracodawcy?",
+          "a": "Tak. Urlop bezpłatny udzielany jest za zgodą kierownika, poza odrębnymi przypadkami przewidzianymi w prawie."
+        }
+      ],
+      "caveats": [
+        {
+          "text": "Ponad 15 dni kalendarzowych w roku wymaga odrębnych podstaw lub zgody stron."
+        },
+        {
+          "text": "Jeśli potrzebujesz płatnego urlopu, użyj innego wniosku.",
+          "linkText": "Wniosek o urlop",
+          "href": "/documents/zayava-na-vidpustku"
+        },
+        {
+          "text": "Podczas urlopu bezpłatnego wynagrodzenie nie jest naliczane."
+        }
+      ],
+      "mistakes": [
+        "Brak podania przyczyny.",
+        "Wniosek o więcej dni, niż pozwala prawo bez odrębnych podstaw.",
+        "Brak uzgodnienia terminów z kierownikiem."
+      ],
+      "nextSteps": [
+        "Uzgodnij terminy z kierownikiem z wyprzedzeniem.",
+        "Złóż wniosek z podaniem przyczyny.",
+        "Uzyskaj oznaczenie przyjęcia i zachowaj kopię.",
+        "Sprawdź zarządzenie i grafik."
+      ],
+      "hints": {
+        "days": "Liczba dni kalendarzowych urlopu. Dni świąteczne przypadające w tym okresie nie są wliczane.",
+        "applicantPosition": "Opcjonalnie. Na przykład: menedżer sprzedaży. Stanowisko pojawi się w nagłówku po „Od”."
+      }
+    },
+    "zayava-pro-zvilnennya": {
+      "title": "Wniosek o rozwiązanie umowy o pracę",
+      "short": "Pisemne wypowiedzenie umowy na własną prośbę pracownika.",
+      "intro": "Poinformuj pracodawcę o rozwiązaniu umowy z dwutygodniowym wyprzedzeniem.",
+      "metaTitle": "Wniosek o rozwiązanie umowy o pracę — szablon",
+      "metaDescription": "Wypowiedzenie umowy na własną prośbę: bezpłatny PDF i Word, bez rejestracji.",
+      "fields": {
+        "company": "Nazwa firmy",
+        "managerName": "Imię i nazwisko kierownika (celownik)",
+        "applicantPosition": "Stanowisko wnioskodawcy (dopełniacz)",
+        "applicantName": "Imię i nazwisko wnioskodawcy (dopełniacz)",
+        "dismissalDate": "Pożądana data rozwiązania umowy"
+      },
+      "help": [
+        {
+          "q": "Ile wynosi okres wypowiedzenia?",
+          "a": "Złóż pisemne wypowiedzenie z dwutygodniowym wyprzedzeniem. Liczenie zaczyna się następnego dnia po złożeniu podania."
+        },
+        {
+          "q": "Czy można wybrać wcześniejszą datę?",
+          "a": "Tak, za zgodą pracodawcy lub w przypadkach przewidzianych prawem można odejść wcześniej."
+        },
+        {
+          "q": "Co zawrzeć w podaniu?",
+          "a": "Stanowisko, imię i nazwisko, żądaną datę zwolnienia oraz prośbę o rozwiązanie umowy na własną prośbę."
+        }
+      ],
+      "caveats": [
+        {
+          "text": "Rezygnacja bez dwutygodniowego okresu wypowiedzenia jest możliwa tylko z ważnego powodu lub za zgodą pracodawcy."
+        },
+        {
+          "text": "W okresie próbnym okres wypowiedzenia może być inny."
+        },
+        {
+          "text": "Rozwiązanie za porozumieniem stron wymaga odrębnego ustalenia."
+        }
+      ],
+      "mistakes": [
+        "Brak daty rozwiązania umowy.",
+        "Złożenie wniosku w ostatnim dniu bez ważnego powodu.",
+        "Nieoddanie mienia firmowego i nieprzejście obiegu dokumentów.",
+        "Brak sprawdzenia niewykorzystanego urlopu."
+      ],
+      "nextSteps": [
+        "Złóż wniosek dwa tygodnie wcześniej, jeśli nie ma ważnego powodu.",
+        "Uzyskaj oznaczenie przyjęcia.",
+        "Zachowaj kopię wniosku.",
+        "W ostatnim dniu odbierz zarządzenie, dokumenty stażowe i pełne rozliczenie."
+      ]
+    },
+    "poyasnyuvalna-zapyska": {
+      "title": "Wyjaśnienie pisemne",
+      "short": "Pisemne wyjaśnienie okoliczności zdarzenia dla pracodawcy.",
+      "intro": "Opisz fakty i przyczyny zdarzenia jasno, bez emocji.",
+      "metaTitle": "Wyjaśnienie pisemne — bezpłatny szablon",
+      "metaDescription": "Wyjaśnienie online: opisz fakty i przyczyny, pobierz PDF lub Word.",
+      "fields": {
+        "company": "Nazwa firmy",
+        "managerName": "Imię i nazwisko kierownika (celownik)",
+        "applicantName": "Imię i nazwisko wnioskodawcy (dopełniacz)",
+        "eventDate": "Data zdarzenia",
+        "eventDescription": "Co się stało",
+        "explanation": "Treść wyjaśnienia",
+        "applicantPosition": "Stanowisko wnioskodawcy (dopełniacz, opcjonalnie)"
+      },
+      "help": [
+        {
+          "q": "Kiedy się go wymaga?",
+          "a": "Zwykle przed nałożeniem kary dyscyplinarnej, gdy pracodawca chce wyjaśnić okoliczności."
+        },
+        {
+          "q": "Co napisać?",
+          "a": "Fakty, przyczyny i wyjaśnienia zdarzenia. Bez emocji i oskarżeń; zachowaj chronologię."
+        },
+        {
+          "q": "Kto podpisuje?",
+          "a": "Pracownik, którego dotyczy wyjaśnienie. Podaj datę i podpis."
+        }
+      ],
+      "caveats": [
+        {
+          "text": "Jeśli nie dopuściłeś się naruszenia, nie przyznawaj się — napisz, że fakt nie został potwierdzony."
+        },
+        {
+          "text": "Wyjaśnienia w sprawie karnej wymagają innego dokumentu procesowego."
+        },
+        {
+          "text": "Wyjaśnienie dotyczące zwolnienia podlega innej procedurze."
+        }
+      ],
+      "mistakes": [
+        "Oskarżycielski lub emocjonalny ton.",
+        "Brak daty, godziny i miejsca zdarzenia.",
+        "Pisanie bez konkretnych faktów i dowodów.",
+        "Podpisywanie pustego formularza."
+      ],
+      "nextSteps": [
+        "Opisz zdarzenie chronologicznie.",
+        "Dołącz dowody: korespondencję, zaświadczenia, zdjęcia.",
+        "Podpisz i zachowaj kopię z oznaczeniem.",
+        "Nie podpisuj dokumentu, którego nie przeczytałeś."
+      ],
+      "hints": {
+        "applicantPosition": "Opcjonalnie. Na przykład: menedżer sprzedaży. Stanowisko pojawi się w nagłówku po „Od”."
+      }
+    },
+    "zayava-na-pryjom-na-robotu": {
+      "title": "Wniosek o zatrudnienie",
+      "short": "Prośba o zatrudnienie na stanowisku z podaniem daty rozpoczęcia pracy.",
+      "intro": "Przygotuj wniosek o zatrudnienie: stanowisko, data i kierownik.",
+      "metaTitle": "Wniosek o zatrudnienie — bezpłatny szablon",
+      "metaDescription": "Wniosek o zatrudnienie ze stanowiskiem i datą rozpoczęcia pracy: bezpłatny PDF i Word.",
+      "fields": {
+        "company": "Nazwa firmy",
+        "managerName": "Imię i nazwisko kierownika (celownik)",
+        "applicantName": "Imię i nazwisko wnioskodawcy (dopełniacz)",
+        "position": "Stanowisko (dopełniacz)",
+        "startDate": "Data rozpoczęcia pracy"
+      },
+      "help": [
+        {
+          "q": "Czy wniosek jest obowiązkowy?",
+          "a": "Prawo nie wymaga pisemnego wniosku o zatrudnienie, ale pracodawcy często proszą o niego w celach formalnych."
+        },
+        {
+          "q": "Co należy podać?",
+          "a": "Stanowisko, datę rozpoczęcia pracy oraz kierownika, do którego kierowany jest wniosek."
+        },
+        {
+          "q": "Kiedy zawiera się umowę o pracę?",
+          "a": "Pracodawca i pracownik zawierają umowę o pracę przed rozpoczęciem pracy; polecenie zatrudnienia wydaje się na podstawie wniosku."
+        }
+      ],
+      "caveats": [
+        {
+          "text": "To wniosek o zatrudnienie, a nie umowa o pracę."
+        },
+        {
+          "text": "Jeśli przechodzisz z innego stanowiska, użyj wniosku o przeniesienie.",
+          "linkText": "Wniosek o przeniesienie",
+          "href": "/documents/zayava-pro-perevedennya"
+        },
+        {
+          "text": "Praca w niepełnym wymiarze lub dodatkowa praca wymaga dodatkowych warunków."
+        }
+      ],
+      "mistakes": [
+        "Brak stanowiska i daty rozpoczęcia pracy.",
+        "Brak przygotowania paszportu, numeru podatkowego i dokumentu o wykształceniu.",
+        "Złożenie wniosku bez wcześniejszej zgody pracodawcy."
+      ],
+      "nextSteps": [
+        "Uzgodnij stanowisko, wynagrodzenie i datę rozpoczęcia.",
+        "Złóż wniosek kierownikowi.",
+        "Podpisz umowę o pracę i zapoznaj się z zarządzeniem.",
+        "Zachowaj kopię wniosku."
+      ]
+    },
+    "zayava-pro-perevedennya": {
+      "title": "Wniosek o przeniesienie",
+      "short": "Prośba o przeniesienie na inne stanowisko z podaniem daty.",
+      "intro": "Przygotuj wniosek o przeniesienie: obecne i nowe stanowisko, data.",
+      "metaTitle": "Wniosek o przeniesienie — bezpłatny szablon",
+      "metaDescription": "Wniosek o przeniesienie na inne stanowisko: obecne i nowe stanowisko, bezpłatny PDF i Word.",
+      "fields": {
+        "company": "Nazwa firmy",
+        "managerName": "Imię i nazwisko kierownika (celownik)",
+        "applicantName": "Imię i nazwisko pracownika (dopełniacz)",
+        "currentPosition": "Obecne stanowisko (dopełniacz)",
+        "newPosition": "Nowe stanowisko (dopełniacz)",
+        "date": "Data przeniesienia"
+      },
+      "help": [
+        {
+          "q": "Czy potrzebna jest zgoda?",
+          "a": "Przeniesienie na inne stanowisko zwykle wymaga zgody pracownika. Wniosek potwierdza tę wolę."
+        },
+        {
+          "q": "Kto zatwierdza?",
+          "a": "Wniosek zatwierdza kierownik; przeniesienie formalizuje się poleceniem."
+        },
+        {
+          "q": "Co należy podać?",
+          "a": "Obecne i nowe stanowisko oraz datę, od której przeniesienie obowiązuje."
+        }
+      ],
+      "caveats": [
+        {
+          "text": "Przeniesienie jest możliwe tylko za zgodą pracownika i pracodawcy."
+        },
+        {
+          "text": "Przeniesienie czasowe wymaga odrębnych podstaw lub zarządzenia."
+        },
+        {
+          "text": "Jeśli to awans, sprawdź nowe warunki wynagrodzenia."
+        }
+      ],
+      "mistakes": [
+        "Brak obecnego i nowego stanowiska.",
+        "Brak daty przeniesienia.",
+        "Brak zgody kierowników obu działów."
+      ],
+      "nextSteps": [
+        "Uzgodnij przeniesienie z oboma kierownikami.",
+        "Złóż wniosek do kierownika.",
+        "Poczekaj na zarządzenie i zapoznaj się z nim.",
+        "Zachowaj kopię wniosku."
+      ]
+    },
+    "akt-pryjomu-peredachi-kvartyry": {
+      "title": "Protokół przekazania mieszkania",
+      "short": "Rejestruje stan mieszkania, odczyty liczników, mienie i wady przy przekazaniu.",
+      "intro": "Zapisz stan mieszkania, odczyty liczników, mienie i wady.",
+      "metaTitle": "Protokół przekazania mieszkania — bezpłatny szablon",
+      "metaDescription": "Protokół przekazania mieszkania: liczniki, stan, mienie i wady. PDF i Word.",
+      "fields": {
+        "city": "Miejscowość",
+        "date": "Data protokołu",
+        "landlordName": "Imię i nazwisko wynajmującego",
+        "tenantName": "Imię i nazwisko najemcy",
+        "apartmentAddress": "Adres mieszkania",
+        "condition": "Ogólny stan mieszkania",
+        "electricityReading": "Wskazanie licznika energii",
+        "waterReading": "Wskazanie licznika wody",
+        "gasReading": "Wskazanie licznika gazu",
+        "property": "Wyposażenie i meble",
+        "defects": "Wykryte wady"
+      },
+      "help": [
+        {
+          "q": "Co należy zapisać?",
+          "a": "Odczyty liczników, stan mieszkania, meble i sprzęt oraz wykryte wady."
+        },
+        {
+          "q": "Kto podpisuje?",
+          "a": "Obie strony — wynajmujący i najemca. Podpisy potwierdzają uzgodnienie stanu."
+        },
+        {
+          "q": "Po co jest protokół?",
+          "a": "Jest załącznikiem do umowy najmu i pomaga uniknąć sporów przy wyprowadzce."
+        }
+      ],
+      "caveats": [
+        {
+          "text": "Protokół dokumentuje stan mieszkania, ale nie zastępuje umowy najmu."
+        },
+        {
+          "text": "Jeśli są uszkodzenia, sfotografuj je i dołącz zdjęcia do protokołu."
+        },
+        {
+          "text": "Odczyty liczników najlepiej zapisać z przedstawicielem wynajmującego."
+        }
+      ],
+      "mistakes": [
+        "Brak odczytów liczników.",
+        "Brak opisu mienia i istniejących usterek.",
+        "Podpisanie protokołu bez faktycznego obejrzenia mieszkania."
+      ],
+      "nextSteps": [
+        "Obejrzyj mieszkanie razem z wynajmującym.",
+        "Sfotografuj liczniki i usterki.",
+        "Podpisz dwa egzemplarze.",
+        "Zachowaj kopię protokołu i zdjęcia."
+      ]
+    },
+    "pretenziya-tovar-nalezhnoi-yakosti": {
+      "title": "Wniosek o wymianę towaru pełnowartościowego",
+      "short": "Żądanie wymiany towaru pełnowartościowego, a w razie braku odpowiednika — zwrotu pieniędzy.",
+      "intro": "Wymień towar pełnowartościowy albo zażądaj zwrotu pieniędzy, gdy nie ma odpowiednika.",
+      "metaTitle": "Wniosek o wymianę towaru pełnowartościowego — bezpłatny szablon",
+      "metaDescription": "Wniosek do sprzedawcy o wymianę towaru pełnowartościowego lub zwrot pieniędzy: bezpłatny PDF i Word.",
+      "fields": {
+        "sellerName": "Nazwa sprzedawcy",
+        "sellerCode": "Identyfikator sprzedawcy (ЄДРПОУ/РНОКПП, jeśli znany)",
+        "sellerAddress": "Adres sprzedawcy",
+        "buyerName": "Imię i nazwisko kupującego (dopełniacz)",
+        "buyerAddress": "Adres kupującego",
+        "buyerPhone": "Telefon kupującego",
+        "buyerEmail": "E-mail kupującego (opcjonalnie)",
+        "product": "Nazwa towaru, model, SKU, rozmiar, kolor",
+        "purchaseDate": "Data zakupu",
+        "amount": "Kwota, UAH",
+        "receiptDetails": "Dane paragonu (opcjonalnie)",
+        "reason": "Co nie odpowiadało",
+        "exchangeFor": "Preferowana wymiana",
+        "refundMethod": "Sposób zwrotu pieniędzy",
+        "purchasedOnline": "Kupiono online",
+        "receivedDate": "Data otrzymania towaru"
+      },
+      "options": {
+        "reason": {
+          "size": "Rozmiar",
+          "color": "Kolor",
+          "style": "Krój",
+          "dimensions": "Wymiary",
+          "other": "Inne"
+        },
+        "refundMethod": {
+          "cash": "Gotówka",
+          "card": "Karta",
+          "iban": "IBAN"
+        },
+        "purchasedOnline": {
+          "yes": "Tak, online",
+          "no": "Nie, w sklepie"
+        }
+      },
+      "help": [
+        {
+          "q": "Kiedy można wymienić towar pełnowartościowy?",
+          "a": "W ciągu 14 dni, nie licząc dnia zakupu, jeśli towar nie był używany, a jego wygląd, plomby, metki i paragon są zachowane."
+        },
+        {
+          "q": "Kiedy możliwy jest zwrot pieniędzy?",
+          "a": "Jeśli w sprzedaży nie ma odpowiedniego towaru, kupujący może żądać rozwiązania umowy i zwrotu pieniędzy. Pieniądze zwraca się w dniu rozwiązania umowy, ale nie później niż w ciągu 7 dni."
+        },
+        {
+          "q": "Których towarów nie można wymienić?",
+          "a": "Na przykład bielizny, perfum i biżuterii odpowiedniej jakości. Wykaz zatwierdza uchwała Rady Ministrów Ukrainy nr 172 z 19.03.1994."
+        },
+        {
+          "q": "Jak złożyć wniosek?",
+          "a": "Złóż dwa egzemplarze: jeden dla sprzedawcy, drugi dla siebie. Na swoim egzemplarzu poproś o potwierdzenie otrzymania."
+        },
+        {
+          "q": "Jak zwrócić zakup online?",
+          "a": "W ciągu 14 dni od otrzymania towaru, jeśli zachowano jego wygląd i właściwości konsumenckie."
+        }
+      ],
+      "caveats": [
+        {
+          "text": "Jeśli towar się zepsuł lub ma wadę, potrzebna jest reklamacja z tytułu wad.",
+          "linkText": "Reklamacja wadliwego towaru",
+          "href": "/documents/pretenziya-tovar-nenalezhnoi-yakosti"
+        },
+        {
+          "text": "Przy zakupie online 14 dni liczy się od dostawy, a nie od zamówienia."
+        },
+        {
+          "text": "Po 14 dniach prawo do wymiany z tej podstawy nie przysługuje."
+        },
+        {
+          "text": "Bielizna, perfumy i biżuteria nie podlegają wymianie."
+        }
+      ],
+      "mistakes": [
+        "Przekroczenie 14-dniowego terminu.",
+        "Brak paragonu lub innego dowodu zapłaty.",
+        "Opis towaru bez rozmiaru, koloru i numeru artykułu.",
+        "Żądanie wymiany towaru z listy wyłączonej z wymiany."
+      ],
+      "nextSteps": [
+        "Przygotuj paragon i towar w nieuszkodzonym opakowaniu.",
+        "Złóż reklamację w sklepie za podpisem.",
+        "Uzyskaj potwierdzenie lub wyślij listem poleconym z opisem.",
+        "Zachowaj kopię reklamacji i odpowiedź."
+      ],
+      "hints": {
+        "receiptDetails": "Jeśli nie masz paragonu, pozostaw pole puste — wzmianka nie pojawi się w dokumencie.",
+        "purchasedOnline": "Włącz, jeśli towar zamówiono online. Wtedy 14 dni liczymy od daty otrzymania, a nie od daty zakupu.",
+        "receivedDate": "Data faktycznego otrzymania towaru. Przy zakupie online rozpoczyna liczenie 14 dni."
+      }
+    },
+    "pretenziya-tovar-nenalezhnoi-yakosti": {
+      "title": "Reklamacja dotycząca towaru wadliwego",
+      "short": "Reklamacja wad towaru: naprawa, obniżenie ceny, wymiana lub zwrot pieniędzy.",
+      "intro": "Zgłoś sprzedawcy wady towaru i wybierz żądanie.",
+      "metaTitle": "Reklamacja dotycząca towaru wadliwego — bezpłatny szablon",
+      "metaDescription": "Reklamacja do sprzedawcy z powodu wad towaru: naprawa, wymiana lub zwrot pieniędzy. Bezpłatny PDF i Word.",
+      "fields": {
+        "sellerName": "Nazwa sprzedawcy",
+        "sellerCode": "Identyfikator sprzedawcy (ЄДРПОУ/РНОКПП, jeśli znany)",
+        "sellerAddress": "Adres sprzedawcy",
+        "buyerName": "Imię i nazwisko kupującego (dopełniacz)",
+        "buyerAddress": "Adres kupującego",
+        "buyerPhone": "Telefon kupującego",
+        "product": "Nazwa towaru, model, SKU, rozmiar, kolor",
+        "purchaseDate": "Data zakupu",
+        "amount": "Kwota, UAH",
+        "defectDescription": "Opis wad",
+        "demand": "Żądanie",
+        "warrantyTerm": "Okres gwarancji (jeśli jest)",
+        "buyerEmail": "E-mail kupującego (opcjonalnie)",
+        "receiptDetails": "Dane paragonu (opcjonalnie)"
+      },
+      "options": {
+        "demand": {
+          "repair": "Bezpłatna naprawa",
+          "price": "Proporcjonalne obniżenie ceny",
+          "exchange": "Wymiana na podobny",
+          "refund": "Rozwiązanie umowy i zwrot pieniędzy"
+        }
+      },
+      "hints": {
+        "demand": "Wymiana lub zwrot pieniędzy są możliwe przy istotnej wadzie.",
+        "receiptDetails": "Jeśli nie masz paragonu, pozostaw pole puste — wzmianka nie pojawi się w dokumencie.",
+        "warrantyTerm": "Jeśli gwarancja nie została ustalona, pozostaw pole puste — wiersz nie pojawi się w dokumencie."
+      },
+      "help": [
+        {
+          "q": "O co można się ubiegać?",
+          "a": "W zależności od sytuacji można żądać bezpłatnej naprawy, proporcjonalnego obniżenia ceny, wymiany towaru albo rozwiązania umowy i zwrotu pieniędzy."
+        },
+        {
+          "q": "Kiedy możliwa jest wymiana lub zwrot pieniędzy?",
+          "a": "Wymiana lub zwrot pieniędzy są możliwe, gdy wada jest istotna. Istotność ocenia się według charakteru wady i jej skutków."
+        },
+        {
+          "q": "Jak złożyć reklamację?",
+          "a": "Złóż dwa egzemplarze: jeden dla sprzedawcy, drugi dla siebie. Na swoim poproś o potwierdzenie otrzymania i dołącz kopię paragonu."
+        },
+        {
+          "q": "Czy obowiązuje gwarancja?",
+          "a": "Okres gwarancji jest wskazany w dokumentach towaru. Jeśli go nie ma, stosuje się terminy określone w prawie."
+        }
+      ],
+      "caveats": [
+        {
+          "text": "Minął okres gwarancji — skontaktuj się z serwisem lub producentem; reklamacja u sprzedawcy może nie przynieść efektu."
+        },
+        {
+          "text": "Towar jest dobrej jakości, ale po prostu nie pasuje — użyj reklamacji jakościowej.",
+          "linkText": "Reklamacja wymiany",
+          "href": "/documents/pretenziya-tovar-nalezhnoi-yakosti"
+        },
+        {
+          "text": "W przypadku złożonych urządzeń technicznych może być potrzebna ekspertyza."
+        }
+      ],
+      "mistakes": [
+        "Brak konkretnego opisu wady.",
+        "Brak numeru seryjnego.",
+        "Brak paragonu i karty gwarancyjnej.",
+        "Jednoczesne żądanie naprawy i zwrotu pieniędzy."
+      ],
+      "nextSteps": [
+        "Sfotografuj wadę i zachowaj opakowanie.",
+        "Złóż reklamację za podpisem.",
+        "Zażądaj pisemnej odpowiedzi.",
+        "W razie odmowy zwróć się do inspekcji handlowej lub do sądu."
+      ]
+    },
+    "zgoda-na-obrobku-personalnyh-danyh": {
+      "title": "Zgoda na przetwarzanie danych osobowych",
+      "short": "Zgoda na przetwarzanie konkretnych danych osobowych w określonym celu i okresie.",
+      "intro": "Wyraź konkretną i świadomą zgodę na przetwarzanie danych osobowych.",
+      "metaTitle": "Zgoda na przetwarzanie danych osobowych — bezpłatny szablon",
+      "metaDescription": "Zgoda na przetwarzanie danych osobowych: wykaz danych, cel i okres. Bezpłatny PDF i Word.",
+      "fields": {
+        "subjectName": "Imię i nazwisko osoby, której dane dotyczą",
+        "owner": "Administrator danych (JDG/spółka)",
+        "dataList": "Wykaz danych osobowych",
+        "purpose": "Cel przetwarzania",
+        "term": "Okres przetwarzania",
+        "ownerAddress": "Adres administratora danych"
+      },
+      "help": [
+        {
+          "q": "Dlaczego zgoda musi być konkretna?",
+          "a": "W zgodzie trzeba wskazać, jakie dane, w jakim celu i przez jaki okres będą przetwarzane. Sformułowanie „wszystkie dane w dowolnym celu” nie jest prawidłową zgodą."
+        },
+        {
+          "q": "Czy można wycofać zgodę?",
+          "a": "Tak. Wycofanie składa się administratorowi danych na piśmie; przetwarzanie trzeba wstrzymać, jeśli nie ma innej podstawy prawnej."
+        },
+        {
+          "q": "Kto odpowiada za przetwarzanie?",
+          "a": "Administrator danych określa cel i okres przetwarzania oraz odpowiada za jego zgodność z prawem."
+        }
+      ],
+      "caveats": [
+        {
+          "text": "Zgoda nie jest potrzebna do danych przetwarzanych na podstawie prawa, np. księgowości."
+        },
+        {
+          "text": "Dane medyczne lub dane dzieci wymagają odrębnych podstaw."
+        },
+        {
+          "text": "Zgodę można wycofać na piśmie."
+        }
+      ],
+      "mistakes": [
+        "Brak wykazu danych i celu przetwarzania.",
+        "Bezterminowa zgoda bez warunków.",
+        "Podpisywanie za inną osobę."
+      ],
+      "nextSteps": [
+        "Sprawdź, kto jest administratorem danych.",
+        "Ustal wykaz danych i cel.",
+        "Podpisz dwa egzemplarze.",
+        "Zachowaj kopię z potwierdzeniem odbioru."
+      ]
+    }
+  },
+  "A11y": {
+    "skip": "Przejdź do treści"
+  },
+  "Share": {
+    "button": "Udostępnij",
+    "copied": "Link skopiowany",
+    "error": "Nie udało się skopiować linku"
+  },
+  "Tools": {
+    "metaTitle": "Narzędzia — kalkulatory i generatory | Blank",
+    "metaDescription": "Bezpłatne narzędzia online: daty, urlop, dni robocze, kod QR, hasła, IBAN, karty i kalendarz Ukrainy.",
+    "title": "Narzędzia",
+    "subtitle": "Kalkulatory i generatory do codziennych zadań. Wszystko działa w przeglądarce — bez rejestracji i wysyłania danych.",
+    "eyebrow": "Praktyczni pomocnicy",
+    "home": "Strona główna",
+    "breadcrumbs": "Ścieżka nawigacji",
+    "categories": {
+      "dates": "Daty i urlopy",
+      "finance": "Finanse",
+      "generators": "Generatory",
+      "calendar": "Kalendarz",
+      "all": "Wszystkie",
+      "career": "Praca"
+    },
+    "catalog": {
+      "filterLabel": "Filtruj według kategorii",
+      "found": "{count, plural, one {Znaleziono # narzędzie} few {Znaleziono # narzędzia} many {Znaleziono # narzędzi} other {Znaleziono # narzędzia}}",
+      "documentsTitle": "Potrzebujesz gotowego dokumentu?",
+      "documentsText": "Wnioski, umowy i reklamacje z eksportem PDF i Word — w katalogu dokumentów.",
+      "documentsCta": "Przejdź do dokumentów"
+    },
+    "common": {
+      "controls": "Ustawienia",
+      "help": "Pomoc",
+      "related": "Podobne narzędzia",
+      "local": "Obliczenia w przeglądarce",
+      "disclaimer": "Wyniki mają charakter informacyjny. Przed decyzjami prawnymi sprawdź oficjalne źródła.",
+      "startDate": "Data początkowa",
+      "endDate": "Data końcowa",
+      "result": "Wynik",
+      "copy": "Kopiuj",
+      "copied": "Skopiowano",
+      "copyText": "Kopiuj tekst",
+      "copyAll": "Kopiuj wszystko",
+      "reset": "Resetuj",
+      "download": "Pobierz",
+      "generate": "Generuj",
+      "clear": "Wyczyść",
+      "holidays": "Święta",
+      "workingDays": "Dni robocze",
+      "weekends": "Weekendy",
+      "totalDays": "Razem dni",
+      "month": "Miesiąc",
+      "year": "Rok",
+      "today": "Dzisiaj",
+      "none": "Brak",
+      "invalidDate": "Wpisz poprawną datę.",
+      "yes": "Tak",
+      "no": "Nie",
+      "calendarYearNote": "Święta uwzględniono dla roku {year}.",
+      "editor": "Edytor",
+      "preview": "Podgląd",
+      "exportMeta": "PDF · A4 · ~{size} KB · szablon zaktualizowano {date}",
+      "exportError": "Nie udało się utworzyć pliku. Spróbuj ponownie."
+    },
+    "units": {
+      "days": "dni",
+      "weeks": "tygodni",
+      "months": "miesięcy",
+      "years": "lat"
+    },
+    "unitsShort": {
+      "years": "l.",
+      "months": "mies.",
+      "days": "dni"
+    },
+    "items": {
+      "days-between": {
+        "title": "Ile dni między datami",
+        "short": "Policz dni, tygodnie i miesiące między datami — z dniami roboczymi i świętami.",
+        "metaTitle": "Kalkulator dni między datami — online | Blank",
+        "metaDescription": "Policz dni, tygodnie i miesiące między dwiema datami. Dni robocze, święta Ukrainy 2026 i uwzględnienie dnia początkowego.",
+        "days": "Dni kalendarzowe",
+        "weeks": "Tygodnie",
+        "months": "Miesiące",
+        "calendarDays": "Dni kalendarzowych",
+        "includeStart": "Uwzględnij dzień początkowy",
+        "workdaysOnly": "Pokaż tylko dni robocze",
+        "considerHolidays": "Uwzględnij święta Ukrainy",
+        "invalidOrder": "Data końcowa nie może być wcześniejsza niż początkowa.",
+        "hint": "Dni kalendarzowe obejmują weekendy i święta. Dni robocze to tylko dni powszednie bez świąt 2026.",
+        "help": [
+          {
+            "q": "Czym różnią się dni kalendarzowe od roboczych?",
+            "a": "Dni kalendarzowe obejmują każdy dzień, a robocze tylko dni powszednie bez świąt. Włącz odpowiedni tryb, aby zobaczyć oba wyniki."
+          },
+          {
+            "q": "Czy liczyć dzień początkowy?",
+            "a": "Włącz „Uwzględnij dzień początkowy”, jeśli pierwszy dzień też ma się liczyć. Domyślnie liczymy od następnego dnia."
+          },
+          {
+            "q": "Jak uwzględniane są święta?",
+            "a": "Święta Ukrainy 2026 są wyłączone z dni roboczych. Przeniesione dni mogą się różnić — sprawdź oficjalny kalendarz."
+          },
+          {
+            "q": "Dlaczego miesiące pokazano jako „2 + 5”?",
+            "a": "To dwa pełne miesiące i pięć dni. Taki zapis jest dokładniejszy niż dzielenie liczby dni przez 30."
+          }
+        ]
+      },
+      "date-plus": {
+        "title": "Dodaj dni do daty",
+        "short": "Dodaj lub odejmij dni, tygodnie, miesiące albo lata i otrzymaj dokładną datę.",
+        "metaTitle": "Dodaj dni do daty — kalkulator | Blank",
+        "metaDescription": "Dodawaj lub odejmuj dni, tygodnie, miesiące i lata od daty. Tryb dni roboczych ze świętami Ukrainy 2026.",
+        "amount": "Liczba",
+        "unit": "Jednostka",
+        "direction": "Kierunek",
+        "forward": "Do przodu",
+        "back": "Do tyłu",
+        "workingOnly": "Tylko dni robocze",
+        "resultDate": "Otrzymana data",
+        "weekday": "Dzień tygodnia",
+        "start": "Data początkowa",
+        "operation": "Operacja",
+        "workingHint": "Święta 2026 zostały pominięte, a wynik w razie potrzeby przeniesiono na dzień roboczy.",
+        "hint": "Miesiące są dopasowywane do ostatniego dnia, jeśli docelowy miesiąc jest krótszy.",
+        "help": [
+          {
+            "q": "Jak dodać miesiąc, gdy jest krótszy?",
+            "a": "Data jest dopasowywana do ostatniego dnia. Na przykład 31 stycznia + 1 miesiąc = 28 lutego."
+          },
+          {
+            "q": "Co oznacza „tylko dni robocze”?",
+            "a": "W trybie dni roboczych przy dodawaniu dni pomijane są weekendy i święta. Dla tygodni, miesięcy i lat data końcowa jest przenoszona z weekendu lub święta na najbliższy dzień roboczy."
+          },
+          {
+            "q": "Czy można odejmować daty?",
+            "a": "Tak, wybierz kierunek „Do tyłu”. Dni, tygodnie, miesiące i lata są odejmowane od daty początkowej."
+          },
+          {
+            "q": "Dlaczego data się przesunęła?",
+            "a": "W trybie dni roboczych wynik jest korygowany do dnia powszedniego. Wyłącz tryb, aby otrzymać datę kalendarzową."
+          }
+        ],
+        "unitsOne": {
+          "days": "dzień",
+          "weeks": "tydzień",
+          "months": "miesiąc",
+          "years": "rok"
+        }
+      },
+      "age": {
+        "title": "Kalkulator wieku",
+        "short": "Oblicz wiek według daty urodzenia: pełne lata, miesiące, dni i następne urodziny.",
+        "metaTitle": "Kalkulator wieku według daty urodzenia | Blank",
+        "metaDescription": "Oblicz dokładny wiek na dowolną datę: lata, miesiące, dni, łączna liczba dni i następne urodziny.",
+        "birthDate": "Data urodzenia",
+        "atDate": "Wiek na dzień",
+        "age": "Wiek",
+        "totalDays": "Razem dni",
+        "nextBirthday": "Następne urodziny",
+        "daysToNext": "Dni do nich",
+        "invalid": "Data urodzenia nie może być późniejsza niż data obliczania wieku.",
+        "hint": "Wiek liczymy w pełnych latach, miesiącach i dniach, a nie przez dzielenie liczby dni przez 365.",
+        "help": [
+          {
+            "q": "Jak liczony jest wiek?",
+            "a": "Najpierw pełne lata, potem pełne miesiące i pozostałe dni. To wiek na wybraną datę, a nie liczba dni podzielona przez 365."
+          },
+          {
+            "q": "Co to są następne urodziny?",
+            "a": "Najbliższa data urodzin po wybranej dacie. Jeśli dziś są urodziny, pokazujemy dzisiejszą datę."
+          },
+          {
+            "q": "Co z 29 lutego?",
+            "a": "Dla osób urodzonych 29 lutego w roku nieprzestępnym jako urodziny przyjmujemy 28 lutego."
+          },
+          {
+            "q": "Po co data „na dzień”?",
+            "a": "Pozwala obliczyć wiek w dowolnym momencie: w przeszłości, dziś lub w przyszłości."
+          }
+        ]
+      },
+      "vacation-calc": {
+        "title": "Kalkulator urlopu",
+        "short": "Oblicz ostatni dzień urlopu i powrót do pracy z pominięciem świąt.",
+        "metaTitle": "Kalkulator urlopu — ostatni dzień i powrót do pracy | Blank",
+        "metaDescription": "Oblicz daty urlopu według dni kalendarzowych. Święta Ukrainy 2026 nie są liczone jako dni urlopu. Tryb odwrotny od daty powrotu.",
+        "mode": "Tryb",
+        "modeDays": "Znam liczbę dni",
+        "modeReturn": "Znam datę powrotu",
+        "calendarDays": "Dni kalendarzowych urlopu",
+        "returnDate": "Data powrotu do pracy",
+        "returnHint": "Ostatni dzień odpoczynku to dzień przed tą datą.",
+        "lastDay": "Ostatni dzień urlopu",
+        "lastDayHint": "Ostatni dzień wliczony do urlopu",
+        "returnDay": "Powrót do pracy",
+        "returnDayHint": "Pierwszy dzień roboczy po urlopie",
+        "vacationDays": "Dni urlopu",
+        "invalid": "Sprawdź daty: powrót musi być po początku urlopu.",
+        "hint": "Święta w okresie nie są liczone jako dni urlopu, dlatego ostatni dzień się przesuwa.",
+        "help": [
+          {
+            "q": "Czy święta wliczają się do urlopu?",
+            "a": "Nie. Dni świąteczne i wolne nie są wliczane do kalendarzowych dni urlopu, więc ostatni dzień może się przesunąć."
+          },
+          {
+            "q": "Jak działa tryb odwrotny?",
+            "a": "Wpisz datę powrotu do pracy, a kalkulator pokaże, ile dni urlopu zmieści się przed nią."
+          },
+          {
+            "q": "Czy weekendy są liczone?",
+            "a": "Tak, sobota i niedziela to kalendarzowe dni urlopu. Nie przedłużają urlopu, ale są wliczane."
+          },
+          {
+            "q": "Czy urlop może zacząć się w weekend?",
+            "a": "Tak. Odliczanie idzie od wybranej daty, a święta w okresie nie są wliczane."
+          }
+        ]
+      },
+      "workdays": {
+        "title": "Dni robocze w miesiącu",
+        "short": "Policz dni robocze, weekendy i święta w dowolnym miesiącu 2026 roku.",
+        "metaTitle": "Liczba dni roboczych w miesiącu 2026 | Blank",
+        "metaDescription": "Policz dni robocze, weekendy i święta w dowolnym miesiącu 2026. Lista świąt Ukrainy.",
+        "holidayList": "Święta w miesiącu",
+        "hint": "Obliczenia według kalendarza ogólnego. Grafiki firmowe lub przeniesienia mogą zmienić liczbę dni roboczych.",
+        "help": [
+          {
+            "q": "Ile dni roboczych jest w miesiącu?",
+            "a": "Kalkulator pokazuje dni powszednie bez świąt w wybranym miesiącu 2026. Weekendy i święta liczone są osobno."
+          },
+          {
+            "q": "Czy uwzględniono przeniesione weekendy?",
+            "a": "Użyto oficjalnych dat świąt 2026. Rząd może zmieniać przeniesienia — sprawdź oficjalne rozporządzenia."
+          },
+          {
+            "q": "Dlaczego wynik różni się od kalendarza kadr?",
+            "a": "Powodem mogą być przeniesienia, skrócone dni lub grafik firmy. To obliczenie bazowe."
+          },
+          {
+            "q": "Czy można wybrać inny rok?",
+            "a": "Źródło świąt obejmuje obecnie 2026 rok. Inne lata wymagają aktualizacji kalendarza."
+          }
+        ]
+      },
+      "qr-code": {
+        "title": "Generator kodów QR",
+        "short": "Utwórz kod QR dla linku lub tekstu, zmień kolory i pobierz PNG albo SVG.",
+        "metaTitle": "Generator kodów QR — PNG i SVG online | Blank",
+        "metaDescription": "Utwórz kod QR z własnym rozmiarem, kolorami, marginesem i poziomem korekcji. Pobierz PNG lub SVG bez rejestracji.",
+        "content": "Tekst lub link",
+        "placeholder": "https://example.com",
+        "size": "Rozmiar",
+        "margin": "Szerokość strefy ciszy",
+        "ecc": "Poziom korekcji",
+        "eccL": "L — niski",
+        "eccM": "M — średni",
+        "eccQ": "Q — wysoki",
+        "eccH": "H — maksymalny",
+        "foreground": "Kolor kodu",
+        "background": "Kolor tła",
+        "format": "Format",
+        "png": "PNG",
+        "svg": "SVG",
+        "quiet": "Strefa ciszy wokół kodu",
+        "modules": "moduły",
+        "empty": "Wpisz tekst lub link do kodu QR.",
+        "error": "Nie udało się utworzyć kodu QR. Spróbuj krótszego tekstu.",
+        "preview": "Podgląd kodu QR",
+        "hint": "Zeskanuj kod telefonem przed drukiem. Do małego druku wybierz większy rozmiar.",
+        "help": [
+          {
+            "q": "Jaki poziom korekcji wybrać?",
+            "a": "Wyższy poziom (H) pozwala odczytać kod mimo uszkodzenia, ale zagęszcza wzór. Do druku zwykle wystarczy M lub Q."
+          },
+          {
+            "q": "Po co jest strefa ciszy?",
+            "a": "To jasna ramka wokół kodu, zwykle co najmniej 4 moduły. Bez niej skaner może nie znaleźć krawędzi, więc jej nie obcinaj."
+          },
+          {
+            "q": "Jaki rozmiar do druku?",
+            "a": "Co najmniej 2 cm do skanowania z bliska, więcej do plakatów. Sprawdź wydruk telefonem."
+          },
+          {
+            "q": "Czy tekst jest zapisywany?",
+            "a": "Nie. Kod QR powstaje w przeglądarce, a dane nie są nigdzie wysyłane."
+          }
+        ]
+      },
+      "password": {
+        "title": "Generator haseł",
+        "short": "Generuj silne hasła w przeglądarce: długość, znaki, siła i kopiowanie.",
+        "metaTitle": "Generator haseł — silne hasło online | Blank",
+        "metaDescription": "Wygeneruj silne hasło w przeglądarce: długość 8–64, wielkie i małe litery, cyfry, symbole i ocena siły.",
+        "length": "Długość",
+        "uppercase": "Wielkie litery A–Z",
+        "lowercase": "Małe litery a–z",
+        "digits": "Cyfry 0–9",
+        "symbols": "Symbole !@#$…",
+        "excludeAmbiguous": "Wyklucz podobne znaki (0, O, l, 1)",
+        "count": "Liczba haseł",
+        "offline": "Hasła powstają lokalnie i nie są wysyłane.",
+        "strength": "Siła",
+        "bits": "bitów",
+        "entropyHint": "Ocena według długości i zestawu znaków. Dłuższe hasło jest lepsze od krótszego i „bardziej złożonego”.",
+        "pool": "Znaków w zestawie",
+        "empty": "Naciśnij „Generuj”, aby utworzyć hasło.",
+        "history": "Historia",
+        "clearHistory": "Wyczyść historię",
+        "historyEmpty": "Historia jest pusta.",
+        "historyNote": "Historia jest tylko w pamięci karty i znika po odświeżeniu.",
+        "noClasses": "Wybierz co najmniej jeden zestaw znaków.",
+        "strong": "Silne",
+        "medium": "Średnie",
+        "weak": "Słabe",
+        "help": [
+          {
+            "q": "Co ważniejsze: długość czy złożoność?",
+            "a": "Długość. Każdy dodatkowy znak daje więcej kombinacji niż zamiana litery na symbol."
+          },
+          {
+            "q": "Jaka jest minimalna długość?",
+            "a": "Do ważnych kont 16 znaków i więcej. Do mniej istotnych wystarczy 12, ale lepiej nie oszczędzać."
+          },
+          {
+            "q": "Czy można używać hasła ponownie?",
+            "a": "Nie. Jedno hasło do jednej usługi. Ponowne użycie naraża wszystkie konta po jednym wycieku."
+          },
+          {
+            "q": "Gdzie powstają hasła?",
+            "a": "W przeglądarce przez crypto.getRandomValues. Historia żyje tylko w pamięci karty i znika po odświeżeniu."
+          }
+        ]
+      },
+      "iban-check": {
+        "title": "Sprawdzanie IBAN",
+        "short": "Sprawdź ukraiński IBAN: format, długość i cyfry kontrolne.",
+        "metaTitle": "Sprawdzanie IBAN Ukrainy online | Blank",
+        "metaDescription": "Sprawdź ukraiński IBAN: 29 znaków, prefiks UA, format i cyfry kontrolne mod-97. Dane nie są zapisywane.",
+        "input": "IBAN",
+        "inputHint": "Wpisz numer ze spacjami lub bez — format ustawi się automatycznie.",
+        "mask": "Zamaskuj numer",
+        "privacy": "IBAN nie jest zapisywany ani wysyłany na serwer.",
+        "issueEmpty": "Wpisz IBAN, aby rozpocząć.",
+        "issueChars": "IBAN może zawierać tylko litery łacińskie i cyfry.",
+        "issueCountry": "Ukraiński IBAN musi zaczynać się od UA.",
+        "issueLength": "Ukraina używa {expected} znaków.",
+        "issueChecksum": "Cyfry kontrolne się nie zgadzają. Sprawdź numer.",
+        "valid": "IBAN poprawny",
+        "invalid": "IBAN niepoprawny",
+        "country": "Kraj",
+        "length": "Długość",
+        "checksum": "Suma kontrolna",
+        "validHint": "Format i cyfry kontrolne się zgadzają, ale istnienie konta potwierdza tylko bank.",
+        "help": [
+          {
+            "q": "Ile znaków ma ukraiński IBAN?",
+            "a": "29 znaków: UA, dwie cyfry kontrolne, kod banku i numer konta. Spacje się nie liczą."
+          },
+          {
+            "q": "Co sprawdza kalkulator?",
+            "a": "Format, długość, kod kraju i cyfry kontrolne algorytmem mod-97."
+          },
+          {
+            "q": "Czy poprawny IBAN oznacza istniejące konto?",
+            "a": "Nie. Poprawny IBAN może należeć do zamkniętego konta. Ostatecznej weryfikacji dokonuje bank."
+          },
+          {
+            "q": "Czy dane są wysyłane?",
+            "a": "Nie. Sprawdzanie odbywa się lokalnie w przeglądarce, numer nie jest zapisywany."
+          }
+        ]
+      },
+      "card-check": {
+        "title": "Sprawdzanie numeru karty",
+        "short": "Sprawdź numer karty algorytmem Luhna i rozpoznaj system płatniczy.",
+        "metaTitle": "Sprawdzanie numeru karty — algorytm Luhna | Blank",
+        "metaDescription": "Sprawdź numer karty algorytmem Luhna i rozpoznaj Visa, Mastercard, Amex, Discover lub JCB. Dane nie są zapisywane.",
+        "input": "Numer karty",
+        "inputHint": "Wpisz 15–19 cyfr. Spacje dodadzą się automatycznie.",
+        "mask": "Zamaskuj numer",
+        "privacy": "Numer nie jest zapisywany ani wysyłany na serwer.",
+        "empty": "Wpisz numer karty.",
+        "valid": "Numer przechodzi sprawdzenie",
+        "invalid": "Numer nie przechodzi sprawdzenia",
+        "system": "System płatniczy",
+        "luhn": "Algorytm Luhna",
+        "length": "Cyfr",
+        "validHint": "Suma kontrolna jest poprawna. To nie oznacza, że karta istnieje lub jest aktywna.",
+        "invalidHint": "Sprawdź cyfry: możliwa literówka lub zamienione znaki.",
+        "hint": "Luhn wykrywa tylko błędy wpisywania. Nie potwierdza istnienia karty, salda ani właściciela.",
+        "help": [
+          {
+            "q": "Co sprawdza algorytm Luhna?",
+            "a": "Tylko sumę kontrolną. Wykrywa literówkę lub zamienione cyfry, ale nie sprawdza, czy karta istnieje."
+          },
+          {
+            "q": "Jakie systemy są rozpoznawane?",
+            "a": "Visa, Mastercard, American Express, Discover i JCB. Nieznany system nie oznacza, że numer jest błędny."
+          },
+          {
+            "q": "Czy numer karty jest zapisywany?",
+            "a": "Nie. Dane są tylko w polu tej karty i nie trafiają na serwer."
+          },
+          {
+            "q": "Czy można tak sprawdzić saldo?",
+            "a": "Nie. Narzędzie nie kontaktuje się z bankiem i nie potwierdza dostępnych środków."
+          }
+        ]
+      },
+      "ua-calendar": {
+        "title": "Kalendarz Ukrainy 2026",
+        "short": "Kalendarz 2026: dni robocze, weekendy i święta z listą świąt.",
+        "metaTitle": "Kalendarz Ukrainy 2026 — dni robocze i święta | Blank",
+        "metaDescription": "Kalendarz Ukrainy 2026: dni robocze, weekendy i święta, liczba dni w miesiącu i lista świąt.",
+        "previous": "Wstecz",
+        "next": "Dalej",
+        "holidayList": "Święta w miesiącu",
+        "hint": "Pokazano podstawowe daty świąt. Rząd może przenosić dni wolne — sprawdź oficjalne rozporządzenia.",
+        "help": [
+          {
+            "q": "Które dni są oznaczone jako święta?",
+            "a": "Jedenaście świąt w 2026 roku. To dni wolne od pracy, nawet gdy wypadają w dzień powszedni."
+          },
+          {
+            "q": "Czy uwzględniono przeniesienia?",
+            "a": "Nie, pokazano podstawowe daty. Rada Ministrów może przenosić dni wolne — sprawdź oficjalne rozporządzenia."
+          },
+          {
+            "q": "Jak policzyć dni robocze w miesiącu?",
+            "a": "Wybierz miesiąc — pod kalendarzem pojawią się liczby dni roboczych, weekendów i świąt."
+          },
+          {
+            "q": "Dlaczego sobota bywa dniem roboczym?",
+            "a": "Z powodu przeniesienia. Kalendarz pokazuje standardowe weekendy, więc sprawdź oficjalne zarządzenie."
+          }
+        ]
+      },
+      "resume": {
+        "title": "CV",
+        "short": "Zbuduj CV i list motywacyjny na jednej stronie z podglądem, PDF i Word.",
+        "metaTitle": "Darmowy kreator CV online | Blank",
+        "metaDescription": "Utwórz CV po ukraińsku, angielsku lub polsku: szablony, kolor akcentu, zdjęcie, podgląd A4, eksport PDF i DOCX. Dane pozostają w przeglądarce.",
+        "help": [
+          {
+            "q": "Czy można zmienić kolejność sekcji?",
+            "a": "Tak. Przeciągnij sekcję za uchwyt lub użyj strzałek. Alt+↑/↓ działa z klawiatury."
+          },
+          {
+            "q": "Czy CV jest zapisywane?",
+            "a": "Tak. Wersja robocza zapisuje się automatycznie tylko w tej przeglądarce i pojawia się w sekcji „Wersje robocze”."
+          },
+          {
+            "q": "Czy PDF odpowiada podglądowi?",
+            "a": "Tak. Podgląd i PDF używają tej samej czcionki PT Serif lub PT Sans, z wybranymi marginesami, interlinią i rozmiarem."
+          },
+          {
+            "q": "Czy można dodać zdjęcie?",
+            "a": "Tak. Włącz „Pokaż zdjęcie” i wgraj JPG lub PNG. Obraz jest zmniejszany do 360 px i nie jest wysyłany na serwer."
+          },
+          {
+            "q": "Czy można edytować list motywacyjny?",
+            "a": "Tak, otwórz kartę „List motywacyjny” i zmień treść, adresata oraz firmę. List jest zapisywany jako osobna wersja robocza."
+          }
+        ]
+      },
+      "invoice": {
+        "title": "Faktura",
+        "short": "Wystaw fakturę z danymi stron, VAT, rabatem i kwotą słownie — PDF i Word.",
+        "metaTitle": "Darmowy generator faktur online | Blank",
+        "metaDescription": "Utwórz fakturę dla firmy lub jednoosobowej działalności: dane, IBAN, pozycje, VAT, rabat, kwota słownie. Eksport PDF i DOCX; dane w przeglądarce.",
+        "help": [
+          {
+            "q": "Które dane są wymagane?",
+            "a": "Sprzedawca potrzebuje nazwy, NIP i IBAN. Nabywca potrzebuje co najmniej nazwy; resztę dodaj w razie potrzeby."
+          },
+          {
+            "q": "Jak liczone są VAT i rabat?",
+            "a": "Najpierw sumowane są pozycje, potem stosowany jest rabat, a VAT naliczany jest od kwoty po rabacie. Podsumowanie i kwota słownie aktualizują się od razu."
+          },
+          {
+            "q": "Czy IBAN jest sprawdzany?",
+            "a": "Tak. Format, długość i cyfry kontrolne są sprawdzane lokalnie. Istnienie rachunku potwierdza tylko bank."
+          },
+          {
+            "q": "Czy można wystawić fakturę w innej walucie?",
+            "a": "Tak, dostępne są UAH, USD i EUR. Kwota słownie używa wybranej waluty."
+          },
+          {
+            "q": "Czy to faktura podatkowa?",
+            "a": "Nie. To faktura do zapłaty, a nie dokument podatkowy."
+          }
+        ]
+      },
+      "date-calculator": {
+        "title": "Kalkulator dat",
+        "short": "Różnica dat, dodawanie dni, urlop i wiek — w jednym kalkulatorze."
+      }
+    }
+  },
+  "Search": {
+    "open": "Szukaj na stronie",
+    "placeholderShort": "Szukaj",
+    "title": "Szukaj dokumentów i narzędzi",
+    "placeholder": "Zacznij wpisywać nazwę lub temat…",
+    "close": "Zamknij wyszukiwanie",
+    "emptyQuery": "Czego szukasz?",
+    "emptyHint": "Wpisz nazwę dokumentu, narzędzia lub temat.",
+    "noResults": "Nic nie znaleziono",
+    "noResultsHint": "Spróbuj krótszego zapytania lub innego słowa.",
+    "hint": "↑↓ wybór · Enter otwórz",
+    "documents": "Dokumenty",
+    "tools": "Narzędzia"
+  },
+  "Resume": {
+    "draftTitle": "CV — {name}",
+    "letterDraftTitle": "List motywacyjny — {name}",
+    "untitled": "bez imienia",
+    "saving": "Zapisywanie…",
+    "saved": "Zapisano lokalnie",
+    "localOnly": "Tylko w tej przeglądarce",
+    "design": "Wygląd",
+    "template": "Szablon",
+    "templates": {
+      "classic": "Klasyczny",
+      "modern": "Nowoczesny",
+      "compact": "Kompaktowy"
+    },
+    "accent": "Kolor akcentu",
+    "font": "Czcionka",
+    "fonts": {
+      "serif": "PT Serif · szeryfowa",
+      "sans": "PT Sans · bezszeryfowa"
+    },
+    "fontSize": "Rozmiar czcionki",
+    "lineHeight": "Interlinia",
+    "density": "Gęstość sekcji",
+    "densities": {
+      "compact": "Ciasno",
+      "normal": "Normalna",
+      "airy": "Luźno"
+    },
+    "margins": "Marginesy strony",
+    "photo": "Zdjęcie",
+    "showPhoto": "Pokaż zdjęcie",
+    "uploadPhoto": "Wgraj zdjęcie",
+    "removePhoto": "Usuń",
+    "photoHint": "Zdjęcie jest zmniejszane do 360 px i zapisywane tylko w tej przeglądarce.",
+    "photoError": "Nie udało się odczytać obrazu. Wybierz JPG lub PNG.",
+    "photoTooLarge": "Plik jest za duży. Maksimum 6 MB.",
+    "language": "Język CV",
+    "languages": {
+      "uk": "Українська",
+      "en": "English",
+      "pl": "Polski"
+    },
+    "languageHint": "Język nagłówków CV. Wpisane dane nie są tłumaczone automatycznie.",
+    "sections": "Sekcje",
+    "orderHint": "Przeciągnij uchwyt lub użyj strzałek. Alt+↑/↓ działa z klawiatury.",
+    "moveUp": "Przenieś {name} wyżej",
+    "moveDown": "Przenieś {name} niżej",
+    "add": "Dodaj",
+    "itemNumber": "Pozycja {number}",
+    "delete": "Usuń",
+    "deleted": "Pozycja usunięta",
+    "undo": "Cofnij",
+    "contact": "Kontakt",
+    "profile": "Profil",
+    "experience": "Doświadczenie",
+    "education": "Wykształcenie",
+    "skills": "Umiejętności",
+    "languagesTitle": "Języki",
+    "certificates": "Certyfikaty",
+    "projects": "Projekty",
+    "fields": {
+      "fullName": "Imię i nazwisko",
+      "headline": "Stanowisko",
+      "city": "Miasto",
+      "phone": "Telefon",
+      "email": "E-mail",
+      "website": "Portfolio / LinkedIn",
+      "role": "Stanowisko",
+      "company": "Firma",
+      "start": "Początek",
+      "end": "Koniec",
+      "description": "Krótki opis",
+      "achievements": "Osiągnięcia",
+      "achievementsPlaceholder": "Każde osiągnięcie w nowej linii",
+      "currentJob": "Obecna praca",
+      "institution": "Uczelnia",
+      "degree": "Kierunek, stopień",
+      "skill": "Umiejętność",
+      "level": "Poziom",
+      "language": "Język",
+      "certificate": "Certyfikat",
+      "issuer": "Wydawca",
+      "year": "Rok",
+      "project": "Projekt"
+    },
+    "reset": "Wyczyść",
+    "resetConfirm": "Wyczyścić wszystkie dane CV? Tej operacji nie można cofnąć.",
+    "resetYes": "Tak, wyczyść",
+    "cancel": "Anuluj",
+    "fillExample": "Wypełnij przykładem",
+    "modes": "Sekcje",
+    "resumeTab": "CV",
+    "letterTab": "List motywacyjny",
+    "downloadPdf": "Pobierz PDF",
+    "downloadDocx": "Pobierz Word",
+    "preview": "Podgląd CV",
+    "letterPreview": "Podgląd listu",
+    "letterHint": "List powstaje z danych CV. Dostosuj go do konkretnej oferty.",
+    "letterCompany": "Firma",
+    "letterPosition": "Stanowisko",
+    "letterRecipient": "Adresat",
+    "letterDate": "Data",
+    "letterBody": "Treść listu",
+    "letterGenerate": "Wygeneruj z CV",
+    "currentJob": "Obecna praca",
+    "sectionNames": {
+      "contacts": "Kontakty",
+      "profile": "Profil",
+      "experience": "Doświadczenie",
+      "education": "Wykształcenie",
+      "skills": "Umiejętności",
+      "languages": "Języki",
+      "certificates": "Certyfikaty",
+      "projects": "Projekty"
+    }
+  },
+  "Invoice": {
+    "draftTitle": "Faktura nr {number}",
+    "untitled": "bez numeru",
+    "saving": "Zapisywanie…",
+    "saved": "Zapisano lokalnie",
+    "localOnly": "Tylko w tej przeglądarce",
+    "subtitle": "Uzupełnij dane i pozycje — faktura zaktualizuje się od razu.",
+    "requisites": "Dane stron",
+    "sellerTitle": "Sprzedawca",
+    "buyerTitle": "Nabywca",
+    "kinds": {
+      "fop": "Jednoosobowa działalność",
+      "tov": "Spółka"
+    },
+    "fields": {
+      "name": "Nazwa",
+      "code": "NIP / ID",
+      "address": "Adres",
+      "iban": "IBAN",
+      "bank": "Bank",
+      "number": "Numer",
+      "date": "Data",
+      "dueDate": "Termin płatności",
+      "purpose": "Tytuł płatności",
+      "itemName": "Usługa lub towar",
+      "unit": "Jednostka",
+      "quantity": "Ilość",
+      "price": "Cena"
+    },
+    "design": "Wygląd",
+    "template": "Szablon",
+    "templates": {
+      "classic": "Klasyczny",
+      "modern": "Nowoczesny"
+    },
+    "accent": "Kolor akcentu",
+    "currency": "Waluta",
+    "taxes": "Podatki i rabat",
+    "vatToggle": "Dodaj VAT",
+    "vatRate": "Stawka VAT",
+    "discountType": "Typ rabatu",
+    "discountPercent": "Procent",
+    "discountAmount": "Stała kwota",
+    "discountValuePercent": "Rabat, %",
+    "discountValueAmount": "Rabat, kwota",
+    "items": "Pozycje",
+    "addItem": "Dodaj pozycję",
+    "itemsHint": "Przeciągnij pozycję lub użyj strzałek, aby zmienić kolejność.",
+    "itemNumber": "Pozycja {number}",
+    "moveUp": "Przenieś pozycję wyżej",
+    "moveDown": "Przenieś pozycję niżej",
+    "delete": "Usuń",
+    "deleted": "Pozycja usunięta",
+    "undo": "Cofnij",
+    "total": "Do zapłaty",
+    "subtotal": "Bez rabatu",
+    "discount": "Rabat",
+    "vat": "VAT",
+    "amount": "Kwota",
+    "reset": "Wyczyść",
+    "resetConfirm": "Wyczyścić wszystkie dane faktury? Tej operacji nie można cofnąć.",
+    "resetYes": "Tak, wyczyść",
+    "cancel": "Anuluj",
+    "fillExample": "Wypełnij przykładem",
+    "localHint": "Dane pozostają w tej przeglądarce. IBAN nie jest wysyłany na serwer.",
+    "downloadPdf": "Pobierz PDF",
+    "downloadDocx": "Pobierz Word",
+    "preview": "Podgląd faktury",
+    "previewHint": "Tabela i podsumowanie pozostają razem w PDF i Word.",
+    "ibanValid": "IBAN jest poprawny",
+    "ibanIssues": {
+      "empty": "Wpisz IBAN.",
+      "chars": "IBAN może zawierać tylko litery łacińskie i cyfry.",
+      "country": "IBAN musi zaczynać się od kodu kraju.",
+      "length": "Sprawdź długość IBAN.",
+      "checksum": "Cyfry kontrolne się nie zgadzają."
+    },
+    "validation": {
+      "seller": "Uzupełnij nazwę, NIP i IBAN sprzedawcy.",
+      "iban": "Popraw IBAN sprzedawcy przed eksportem.",
+      "buyerIban": "Popraw IBAN nabywcy przed eksportem.",
+      "buyer": "Wpisz nazwę nabywcy.",
+      "items": "Dodaj co najmniej jedną nazwaną pozycję."
+    },
+    "units": {
+      "service": "usługa"
+    },
+    "details": "Szczegóły faktury"
+  },
+  "Drafts": {
+    "title": "Moje wersje robocze",
+    "eyebrow": "Pamięć lokalna",
+    "intro": "Dokumenty, CV, listy i faktury edytowane w tej przeglądarce.",
+    "emptyTitle": "Brak wersji roboczych",
+    "emptyText": "Otwórz dowolny dokument lub narzędzie i zacznij wypełniać — wersja robocza pojawi się tutaj automatycznie.",
+    "noResults": "Nic nie znaleziono",
+    "noResultsText": "Zmień zapytanie lub wyczyść filtr.",
+    "searchPlaceholder": "Szukaj po nazwie…",
+    "searchLabel": "Szukaj wersji roboczych",
+    "filterLabel": "Filtruj według typu",
+    "sortLabel": "Sortuj",
+    "filterAll": "Wszystkie",
+    "filterDocument": "Dokumenty",
+    "filterResume": "CV",
+    "filterLetter": "Listy motywacyjne",
+    "filterInvoice": "Faktury",
+    "sortUpdated": "Ostatnio zmienione",
+    "sortCreated": "Ostatnio utworzone",
+    "sortTitle": "Według nazwy",
+    "open": "Otwórz",
+    "rename": "Zmień nazwę",
+    "delete": "Usuń",
+    "renameLabel": "Nowa nazwa",
+    "save": "Zapisz",
+    "cancel": "Anuluj",
+    "deleted": "Usunięto wersję roboczą",
+    "undo": "Cofnij",
+    "storageUsed": "Wykorzystano {size}",
+    "storageHint": "Dane są przechowywane tylko w tej przeglądarce i nigdzie nie są wysyłane. Wyczyszczenie danych przeglądarki je usunie.",
+    "clearAll": "Wyczyść wszystko",
+    "clearConfirm": "Usunąć wszystkie wersje robocze?",
+    "clearText": "To usunie {count, plural, one {# pozycję} few {# pozycje} many {# pozycji} other {# pozycji}} z tej przeglądarki. Operację można cofnąć w ciągu 5 sekund.",
+    "clearYes": "Tak, wyczyść",
+    "localTitle": "Domyślnie prywatnie",
+    "localText": "Wersje robocze nie synchronizują się między urządzeniami. Ważne pliki zachowaj osobno.",
+    "updated": "Zmieniono {date}",
+    "typeDocument": "Dokument",
+    "typeResume": "CV",
+    "typeLetter": "List motywacyjny",
+    "typeInvoice": "Faktura",
+    "noName": "Bez nazwy",
+    "metaTitle": "Moje wersje robocze — dokumenty i CV w przeglądarce | Blank",
+    "metaDescription": "Wszystkie wersje robocze dokumentów, CV, listów i faktur w jednym miejscu. Szukaj, zmieniaj nazwy i usuwaj. Dane tylko w przeglądarce.",
+    "deletedMany": "{count, plural, one {Usunięto wersję} few {Usunięto # wersje} many {Usunięto # wersji} other {Usunięto # wersji}}",
+    "help": [
+      {
+        "q": "Gdzie są przechowywane wersje robocze?",
+        "a": "W pamięci lokalnej tej przeglądarki. Dane nie są wysyłane na serwer i nie synchronizują się między urządzeniami."
+      },
+      {
+        "q": "Czy mogę otworzyć wersję roboczą później?",
+        "a": "Tak, wybierz jej nazwę lub ikonę otwierania. Dokument otworzy się z ostatnio zapisanymi polami."
+      },
+      {
+        "q": "Co robi „Wyczyść wszystko”?",
+        "a": "Usuwa wszystkie wersje robocze z tej przeglądarki. Przez 5 sekund można cofnąć tę operację."
+      },
+      {
+        "q": "Dlaczego wersje zniknęły po wyczyszczeniu przeglądarki?",
+        "a": "Wersje robocze są przechowywane lokalnie. Wyczyszczenie danych witryny, tryb prywatny lub inna przeglądarka nie będą miały tych zapisów."
+      }
+    ],
+    "helpTitle": "Pytania o wersje robocze"
+  },
+  "DateCalc": {
+    "modeLabel": "Tryb kalkulatora",
+    "modes": {
+      "difference": "Różnica",
+      "add": "Dodaj/odejmij",
+      "vacation": "Urlop",
+      "age": "Wiek"
+    },
+    "examples": {
+      "difference": "15 stycznia – 10 marca 2026: 54 dni kalendarzowe.",
+      "add": "31 stycznia 2026 + 1 miesiąc: 28 lutego 2026.",
+      "vacation": "Urlop od 24 sierpnia 2026 na 14 dni: 24 sierpnia to święto, więc ostatni dzień to 7 września.",
+      "age": "17 maja 1990 na 26 listopada 2026: 36 lat 6 miesięcy 9 dni."
+    },
+    "exampleLabel": "Przykład kontrolny",
+    "fillExample": "Wypełnij przykładem",
+    "startDate": "Data początkowa",
+    "endDate": "Data końcowa",
+    "includeStart": "Uwzględnij dzień początkowy",
+    "workdaysOnly": "Tylko dni robocze",
+    "considerHolidays": "Uwzględnij święta Ukrainy",
+    "amount": "Ilość",
+    "unit": "Jednostka",
+    "direction": "Kierunek",
+    "forward": "Do przodu",
+    "back": "Do tyłu",
+    "vacationStart": "Pierwszy dzień urlopu",
+    "vacationDays": "Dni kalendarzowe urlopu",
+    "birthDate": "Data urodzenia",
+    "ageDate": "Wiek na datę",
+    "units": {
+      "days": "dni",
+      "weeks": "tygodnie",
+      "months": "miesiące",
+      "years": "lata"
+    },
+    "result": "Wynik",
+    "invalidRange": "Data końcowa nie może być wcześniejsza niż początkowa.",
+    "workdays": "Dni robocze",
+    "calendarDays": "Dni kalendarzowe",
+    "dayShort": "dni",
+    "breakdown": "{months} mies. {days} dn.",
+    "copyDays": "Kopiuj dni",
+    "weeks": "Tygodnie",
+    "months": "Miesiące",
+    "workingDays": "Dni robocze",
+    "differenceHint": "Dni kalendarzowe obejmują weekendy i święta. Dni robocze to tylko dni powszednie bez świąt, jeśli są włączone.",
+    "resultDate": "Otrzymana data",
+    "invalidAmount": "Podaj ilość większą od zera.",
+    "operation": "Operacja",
+    "weekday": "Dzień tygodnia",
+    "workingHint": "Wynik przesunięto na najbliższy dzień roboczy; święta są uwzględnione.",
+    "addHint": "Miesiące są ograniczane do ostatniego dnia miesiąca, gdy dany dzień nie istnieje.",
+    "vacationResult": "Daty urlopu",
+    "invalidStart": "Podaj prawidłową datę początkową.",
+    "vacationLast": "Ostatni dzień urlopu",
+    "vacationReturn": "Powrót do pracy",
+    "vacationWorkUntil": "Pracuję do",
+    "vacationCounted": "Zaliczone dni",
+    "vacationHint": "Święta nie wliczają się do dni urlopu, więc ostatni dzień się przesuwa. Weekendy się wliczają.",
+    "vacationNoHolidaysHint": "Święta są teraz wliczane do urlopu — włącz je, aby uzyskać dokładny wynik.",
+    "ageResult": "Wiek na datę",
+    "invalidBirth": "Data urodzenia nie może być późniejsza niż data obliczenia.",
+    "age": "Wiek",
+    "yearsShort": "lat",
+    "ageBreakdown": "{months} mies. {days} dn.",
+    "ageMonths": "Miesiące",
+    "ageDays": "Dni",
+    "totalDays": "Łącznie dni",
+    "nextBirthday": "Następne urodziny",
+    "daysUntil": "Dni do nich: {days}",
+    "ageHint": "Wiek liczymy w pełnych latach, miesiącach i dniach, a nie dzieląc łączną liczbę dni przez 365."
+  },
+  "Preview": {
+    "toolbar": "Skala i strony dokumentu",
+    "zoomOut": "Pomniejsz",
+    "zoomIn": "Powiększ",
+    "fitWidth": "Dopasuj szerokość",
+    "fitPage": "Cała strona",
+    "pageOf": "Strona {current} z {total}",
+    "previousPage": "Poprzednia strona",
+    "nextPage": "Następna strona",
+    "fullscreen": "Pełny ekran",
+    "close": "Zamknij",
+    "liveHint": "Arkusz A4 · aktualizuje się podczas wpisywania",
+    "dialogTitle": "Podgląd dokumentu",
+    "pageLabel": "Strona {current} z {total}",
+    "copyText": "Kopiuj tekst",
+    "print": "Drukuj"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "name": "blank",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build && node scripts/postbuild.mjs",
+    "start": "serve out",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "deploy": "npm run verify:urls && wrangler pages deploy out --project-name=blank-ua",
+    "dev:admin": "wrangler pages dev out",
+    "build:prod": "node scripts/build-prod.mjs",
+    "verify:urls": "node scripts/verify-urls.mjs"
+  },
+  "dependencies": {
+    "@radix-ui/react-accordion": "^1.2.12",
+    "@radix-ui/react-dropdown-menu": "^2.1.16",
+    "@radix-ui/react-select": "^2.2.6",
+    "@radix-ui/react-slot": "^1.2.3",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "docx": "9.16.0",
+    "lucide-react": "^1.80.0",
+    "next": "16.4.6",
+    "next-intl": "4.16.2",
+    "pdfmake": "0.3.15",
+    "qrcode": "^1.5.4",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "tailwind-merge": "^3.3.1",
+    "tailwindcss-animate": "^1.0.7"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "@types/qrcode": "^1.5.5",
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "autoprefixer": "^10.4.22",
+    "eslint": "^9.39.1",
+    "eslint-config-next": "16.4.6",
+    "postcss": "^8.5.6",
+    "serve": "^14.2.6",
+    "tailwindcss": "3.4.19",
+    "typescript": "^5.9.3",
+    "wrangler": "^4.168.0"
+  }
+}

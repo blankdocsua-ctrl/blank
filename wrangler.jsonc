@@ -1,0 +1,6 @@
+// Конфігурація Cloudflare Pages: статичний out/ плюс Functions з functions/.
+{
+  "name": "blank-ua",
+  "compatibility_date": "2026-11-23",
+  "pages_build_output_dir": "./out"
+}

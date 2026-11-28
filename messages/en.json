@@ -1,0 +1,1871 @@
+{
+  "Meta": {
+    "siteName": "Blank",
+    "title": "Blank — free legal documents and tools",
+    "description": "Free legal document templates in Ukrainian plus practical calculators. Fill in a form and download PDF or Word — no sign-up or data transfer.",
+    "ogAlt": "Blank — free legal documents"
+  },
+  "Nav": {
+    "home": "Home",
+    "documents": "Documents",
+    "cta": "Choose a document",
+    "menu": "Menu",
+    "close": "Close",
+    "tools": "Tools",
+    "drafts": "Drafts",
+    "brand": "Documents and tools"
+  },
+  "Language": {
+    "label": "Language",
+    "switch": "Change language",
+    "uk": "Українська",
+    "en": "English",
+    "pl": "Polski"
+  },
+  "Common": {
+    "home": "Home",
+    "documents": "Documents",
+    "allDocuments": "All documents",
+    "downloadPdf": "Download PDF",
+    "downloadWord": "Download Word",
+    "print": "Print",
+    "reset": "Reset",
+    "form": "Form",
+    "preview": "Preview",
+    "related": "Similar documents",
+    "create": "Create",
+    "back": "Back",
+    "free": "Free",
+    "noRegistration": "No registration",
+    "local": "Data in the browser",
+    "required": "Required"
+  },
+  "Home": {
+    "eyebrow": "Documents and tools · free",
+    "title": "Documents and tools in one place",
+    "subtitle": "Ready-made templates for legal situations and practical calculators. Fill in a form or run a calculation — all in your browser, with no sign-up or fees.",
+    "primaryCta": "Choose a document",
+    "secondaryCta": "Open tools",
+    "privacyPill": "Your data stays in the browser",
+    "preview": {
+      "badge": "Live document",
+      "title": "РОЗПИСКА",
+      "city": "м. Київ, 26 листопада 2026 р.",
+      "fieldName": "Borrower",
+      "name": "Олена Коваленко",
+      "amount": "25 000,00 грн",
+      "amountWords": "двадцять п'ять тисяч гривень 00 копійок",
+      "due": "Повернути до 20 грудня 2026 р.",
+      "signature": "Підпис",
+      "secure": "Generated in your browser",
+      "servers": "0 servers",
+      "formats": "PDF · DOCX"
+    },
+    "catalog": {
+      "eyebrow": "Catalogue",
+      "title": "Choose the document you need",
+      "subtitle": "Twelve templates for common situations. Search and filters work instantly.",
+      "searchLabel": "Search documents",
+      "searchPlaceholder": "For example, receipt, claim, consent…",
+      "all": "All",
+      "found": "Found: {count}",
+      "emptyTitle": "Nothing found",
+      "emptyText": "Try another name or clear the filter.",
+      "clear": "Clear search",
+      "create": "Create",
+      "freeBadge": "12 templates · 3 languages"
+    },
+    "trustLine": "free • no registration • data stays in your browser",
+    "disclaimer": "Templates are provided for information only and are not legal advice.",
+    "situations": {
+      "eyebrow": "Quick start",
+      "title": "Or pick a situation",
+      "subtitle": "Choose the phrase closest to your case — the right template will open.",
+      "hint": "8 common situations",
+      "items": [
+        {
+          "text": "I lent money — I need a receipt",
+          "href": "/documents/rozpyska-otrymannya-koshtiv"
+        },
+        {
+          "text": "I am repaying a debt — I need proof",
+          "href": "/documents/rozpyska-povernennya-borgu"
+        },
+        {
+          "text": "I want to resign",
+          "href": "/documents/zayava-pro-zvilnennya"
+        },
+        {
+          "text": "My leave request is refused",
+          "href": "/documents/zayava-na-vidpustku"
+        },
+        {
+          "text": "I am renting a flat",
+          "href": "/documents/akt-pryjomu-peredachi-kvartyry"
+        },
+        {
+          "text": "The shop will not take goods back",
+          "href": "/documents/pretenziya-tovar-nalezhnoi-yakosti"
+        },
+        {
+          "text": "I bought defective goods",
+          "href": "/documents/pretenziya-tovar-nenalezhnoi-yakosti"
+        },
+        {
+          "text": "I need data processing consent",
+          "href": "/documents/zgoda-na-obrobku-personalnyh-danyh"
+        }
+      ]
+    },
+    "paths": {
+      "eyebrow": "Navigation",
+      "title": "Where to start?",
+      "subtitle": "Two sections: ready documents for legal situations and practical tools for everyday calculations.",
+      "documentsTitle": "Documents",
+      "documentsText": "12 templates: receipts, applications, claims, handover acts and consents. Fill in the form and download PDF or Word.",
+      "documentsMeta": "12 templates · PDF and Word",
+      "documentsCta": "Browse documents",
+      "toolsTitle": "Tools",
+      "toolsText": "8 calculators and generators: dates, leave, QR code, password, IBAN, card, CV and invoice.",
+      "toolsMeta": "8 tools · no sign-up",
+      "toolsCta": "Browse tools"
+    },
+    "tools": {
+      "eyebrow": "Practical helpers",
+      "title": "Tools at hand",
+      "subtitle": "Calculators and generators for everyday tasks. They run in your browser — no sign-up and no data sent.",
+      "all": "All 8 tools"
+    }
+  },
+  "Categories": {
+    "all": "All",
+    "finance": "Finance",
+    "work": "Work",
+    "housing": "Housing",
+    "consumer": "Consumer rights",
+    "personal": "Personal data"
+  },
+  "Form": {
+    "required": "This field is required",
+    "amountInvalid": "Enter an amount such as 1234.56",
+    "amountPositive": "The amount must be greater than 0",
+    "amountTooLarge": "The amount is too large",
+    "positiveInteger": "Enter a whole number greater than 0",
+    "invalidDate": "Enter a valid date",
+    "dateOrder": "The end date cannot be earlier than the start date",
+    "selectPlaceholder": "Select an option",
+    "amountPlaceholder": "0.00",
+    "textPlaceholder": "Enter a value",
+    "datePlaceholder": "dd.mm.yyyy",
+    "groups": {
+      "parties": "Parties",
+      "amount": "Amount",
+      "dates": "Dates",
+      "details": "Details"
+    },
+    "futureDate": "The date cannot be in the future",
+    "daysTooLarge": "The number of days cannot exceed the calendar span between the dates. Check the dates or the day count; public holidays are not counted.",
+    "nameCaseHint": "Names are not inflected automatically. Enter the required form manually: “To: Ivanenko I. I.”, “From: Ivanenka I. I.”.",
+    "qualityWindowWarning": "More than 14 days since the reference date. This is a warning, not an error: PDF and DOCX can still be generated. Check whether the seller offers a longer period."
+  },
+  "Workspace": {
+    "formTitle": "Fill in the form",
+    "formSubtitle": "Required fields are marked *.",
+    "previewTitle": "Document preview",
+    "previewSubtitle": "Updates as you type",
+    "previewCaption": "A4 · exact copy of the upcoming file",
+    "saved": "Draft saved locally",
+    "saving": "Saving draft…",
+    "restored": "Draft restored locally",
+    "draftHint": "Changes are saved only on this device.",
+    "reset": "Reset",
+    "resetConfirm": "Reset all fields and delete the draft?",
+    "resetDone": "Draft deleted",
+    "downloadPdf": "Download PDF",
+    "downloadWord": "Download Word",
+    "print": "Print",
+    "generatingPdf": "Generating PDF…",
+    "generatingWord": "Generating Word…",
+    "error": "Could not generate the file. Please try again.",
+    "validHint": "Still required: {count}",
+    "invalidHint": "Fix the highlighted fields to download the file.",
+    "ready": "Form complete — ready to download.",
+    "mobileForm": "Form",
+    "mobilePreview": "Preview",
+    "privacyStrong": "100% local",
+    "pdfMeta": "A4 · 20 mm · PT Serif 11.5 pt",
+    "docxMeta": "A4 · 20 mm · Times New Roman 12 pt",
+    "amountHint": "The amount in words updates automatically",
+    "printHint": "Printing will show only the document",
+    "noData": "Data never leaves your browser",
+    "fillExample": "Fill with example",
+    "copyText": "Copy text",
+    "copied": "Text copied",
+    "exportMeta": "PDF · A4 · ~40 KB · template updated {date}",
+    "caveatsTitle": "When this template is not suitable",
+    "caveatsSubtitle": "Check your situation — you may need a different document.",
+    "nextStepsTitle": "What to do next",
+    "dateSpan": "{count, plural, one {Calendar span between the dates: # day} other {Calendar span between the dates: # days}}"
+  },
+  "DocumentPage": {
+    "breadcrumbLabel": "Breadcrumb",
+    "breadcrumbHome": "Home",
+    "breadcrumbDocuments": "Documents",
+    "introBadge": "Free template",
+    "helpEyebrow": "Quick guide",
+    "helpTitle": "Help",
+    "helpSubtitle": "Answers to common questions about this document.",
+    "relatedTitle": "Similar documents",
+    "relatedText": "Other templates for common situations.",
+    "disclaimer": "Templates are provided for information only and are not legal advice. Check current requirements and consult a lawyer if needed.",
+    "mistakesTitle": "Common mistakes",
+    "mistakesSubtitle": "The mistakes that most often force people to redo the document."
+  },
+  "TemplateNotice": {
+    "title": "The legal text is in Ukrainian",
+    "text": "This document is intended for Ukrainian authorities, so the template and links to laws remain in Ukrainian. The interface is translated into your language."
+  },
+  "Footer": {
+    "tagline": "Documents and tools without registration. Everything runs in your browser.",
+    "documents": "Documents",
+    "info": "Navigation",
+    "home": "Home",
+    "allDocuments": "All documents",
+    "local": "Data never leaves the browser",
+    "analytics": "Documents and entered data never leave your browser. Visits are measured with privacy-friendly analytics without cookies.",
+    "disclaimer": "Templates are provided for information only and are not legal advice.",
+    "copyright": "© 2026 Бланк"
+  },
+  "NotFound": {
+    "code": "404",
+    "title": "Page not found",
+    "text": "The address may have changed or the document no longer exists. Try the catalog.",
+    "home": "Go home",
+    "documents": "Browse documents"
+  },
+  "Docs": {
+    "rozpyska-otrymannya-koshtiv": {
+      "title": "Loan receipt",
+      "short": "Confirms a loan between individuals: amount, parties and repayment date.",
+      "intro": "Confirm a loan between individuals: parties, amount and repayment date.",
+      "metaTitle": "Loan receipt — free template",
+      "metaDescription": "Create a loan receipt online: amount in words, free PDF and Word, no registration.",
+      "fields": {
+        "city": "City",
+        "date": "Receipt date",
+        "debtorName": "Borrower’s full name",
+        "debtorAddress": "Borrower’s registered address",
+        "lenderName": "Lender’s full name (genitive case)",
+        "lenderAddress": "Lender’s registered address",
+        "amount": "Loan amount, UAH",
+        "dueDate": "Repayment date",
+        "debtorPassport": "Borrower’s passport (recommended)",
+        "lenderPassport": "Lender’s passport (recommended)"
+      },
+      "help": [
+        {
+          "q": "When is a written receipt required?",
+          "a": "A written form is required for a loan of UAH 170 or more. Smaller amounts can be proven by other evidence, but a receipt is still safer."
+        },
+        {
+          "q": "When must the money be repaid?",
+          "a": "If no repayment date is set, the borrower must repay within 30 days after the lender's written demand."
+        },
+        {
+          "q": "Is interest charged?",
+          "a": "For a loan to be interest-free, this must be expressly stated in the receipt. If you need interest, agree it in writing."
+        },
+        {
+          "q": "Who signs it?",
+          "a": "The borrower signs the receipt by hand. The signature must be genuine, not a facsimile."
+        }
+      ],
+      "caveats": [
+        {
+          "text": "If this is a deposit, advance or payment for goods rather than a loan, you need a different agreement."
+        },
+        {
+          "text": "If the debt has already been partly repaid, use a debt repayment receipt.",
+          "linkText": "Repayment receipt",
+          "href": "/documents/rozpyska-povernennya-borgu"
+        },
+        {
+          "text": "If the loan carries interest or security, agree those terms separately in writing."
+        }
+      ],
+      "mistakes": [
+        "Leaving out passport details and addresses — the borrower is harder to identify in court.",
+        "Writing the amount only in figures — figures are easier to alter.",
+        "Not setting a repayment date — the term will run only after a written demand.",
+        "Signing with a facsimile or without a date."
+      ],
+      "nextSteps": [
+        "Print two copies.",
+        "Sign by hand; the borrower signs both copies.",
+        "Hand over the money only after signing and keep one copy.",
+        "Keep a copy and proof of transfer if the money was sent to a card."
+      ]
+    },
+    "rozpyska-povernennya-borgu": {
+      "title": "Debt repayment receipt",
+      "short": "Records full repayment of a loan and confirms that the lender has no claims.",
+      "intro": "Record full repayment of a debt and the absence of claims.",
+      "metaTitle": "Debt repayment receipt — free template",
+      "metaDescription": "Free debt repayment receipt: amount in words, PDF and Word, data stays in the browser.",
+      "fields": {
+        "city": "City",
+        "date": "Receipt date",
+        "lenderName": "Lender’s full name",
+        "debtorName": "Borrower’s full name (genitive case)",
+        "amount": "Repayment amount, UAH",
+        "originalReceiptDate": "Date of the original receipt",
+        "debtDocument": "Debt document",
+        "reason": "Reason it cannot be returned"
+      },
+      "help": [
+        {
+          "q": "What does this receipt confirm?",
+          "a": "It confirms that the lender received the full amount from the borrower under the earlier receipt."
+        },
+        {
+          "q": "What should happen to the previous receipt?",
+          "a": "Return the original to the borrower. If that is impossible, select the relevant option in the form and state the reason."
+        },
+        {
+          "q": "When is the debt document returned?",
+          "a": "At the same time as full repayment. The borrower should receive the original earlier receipt or a written explanation of why this is impossible."
+        },
+        {
+          "q": "Who signs it?",
+          "a": "The lender — the person who received the money — signs the receipt."
+        }
+      ],
+      "options": {
+        "debtDocument": {
+          "returned": "Returned to the borrower",
+          "impossible": "Cannot be returned"
+        }
+      },
+      "caveats": [
+        {
+          "text": "If the debt was only partly repaid, say so expressly or issue a receipt for the remaining amount.",
+          "linkText": "Loan receipt",
+          "href": "/documents/rozpyska-otrymannya-koshtiv"
+        },
+        {
+          "text": "If the original receipt is lost, state the reason and attach evidence."
+        },
+        {
+          "text": "If the debt is being recovered in court, this receipt does not replace a settlement agreement."
+        }
+      ],
+      "mistakes": [
+        "Not stating the date of the original receipt.",
+        "Not saying whether the original debt document was returned.",
+        "Having someone else sign for the lender."
+      ],
+      "nextSteps": [
+        "Prepare two copies.",
+        "The lender signs by hand.",
+        "Return the original receipt to the borrower or record why that is impossible.",
+        "Keep a copy and proof of transfer."
+      ]
+    },
+    "zayava-na-vidpustku": {
+      "title": "Annual leave application",
+      "short": "A standard annual leave application with dates, number of days and manager.",
+      "intro": "Agree the dates with your manager and state the number of days.",
+      "metaTitle": "Annual leave application — free template",
+      "metaDescription": "Annual leave application online: dates, number of days, free PDF and Word.",
+      "fields": {
+        "company": "Company name",
+        "managerName": "Manager’s full name (dative case)",
+        "applicantName": "Applicant’s full name (genitive case)",
+        "days": "Number of days",
+        "startDate": "Start date",
+        "endDate": "End date",
+        "vacationYear": "Working year (optional)",
+        "applicantPosition": "Applicant’s position (genitive case, optional)"
+      },
+      "help": [
+        {
+          "q": "How many days is annual leave?",
+          "a": "At least 24 calendar days per worked year. A collective or employment agreement may provide a longer leave."
+        },
+        {
+          "q": "How are the dates agreed?",
+          "a": "Leave dates are agreed with the manager in advance. State the first and last day in the application."
+        },
+        {
+          "q": "Are public holidays counted?",
+          "a": "Public holidays and non-working days are not included in the calendar days of leave."
+        }
+      ],
+      "caveats": [
+        {
+          "text": "For unpaid leave, use a separate application.",
+          "linkText": "Unpaid leave application",
+          "href": "/documents/zayava-vidpustka-za-vlasnyi-rakhunok"
+        },
+        {
+          "text": "If the leave is outside the schedule, the manager’s consent is required."
+        },
+        {
+          "text": "If leave is split into parts, agree the dates of each part in writing."
+        }
+      ],
+      "mistakes": [
+        "Counting the days incorrectly: public holidays are not included in annual leave.",
+        "Not stating the full name and number of days.",
+        "Applying after the leave has already started.",
+        "Not checking the leave schedule and unused days."
+      ],
+      "nextSteps": [
+        "Apply in advance unless the schedule says otherwise.",
+        "Get the manager’s approval or an acceptance mark.",
+        "Keep a copy with an incoming number.",
+        "Check the leave order and the timesheet."
+      ],
+      "hints": {
+        "days": "Number of calendar days of leave. Public holidays falling within the period are not counted.",
+        "vacationYear": "For example: 2026–2027 or 01.04.2026–31.03.2027.",
+        "applicantPosition": "Optional. For example: sales manager. The position will appear in the header after “From”."
+      }
+    },
+    "zayava-vidpustka-za-vlasnyi-rakhunok": {
+      "title": "Unpaid leave application",
+      "short": "Unpaid leave for family or other valid reasons, agreed with the employer.",
+      "intro": "Arrange unpaid leave with your manager's consent.",
+      "metaTitle": "Unpaid leave application — free template",
+      "metaDescription": "Unpaid leave application: reason, dates, free PDF and Word.",
+      "fields": {
+        "company": "Company name",
+        "managerName": "Manager’s full name (dative case)",
+        "applicantName": "Applicant’s full name (genitive case)",
+        "days": "Number of days",
+        "startDate": "Start date",
+        "endDate": "End date",
+        "reason": "Reason",
+        "applicantPosition": "Applicant’s position (genitive case, optional)"
+      },
+      "options": {
+        "reason": {
+          "family": "Family circumstances",
+          "other": "Other valid reason"
+        }
+      },
+      "help": [
+        {
+          "q": "Is salary paid?",
+          "a": "No. Salary is not accrued during this leave."
+        },
+        {
+          "q": "How long can it be?",
+          "a": "By agreement, usually up to 15 calendar days per year. The exact period is set by the agreement."
+        },
+        {
+          "q": "Is the employer's consent required?",
+          "a": "Yes. Leave without pay is granted with the manager's consent, except for separate cases provided by law."
+        }
+      ],
+      "caveats": [
+        {
+          "text": "More than 15 calendar days a year requires separate grounds or the parties’ agreement."
+        },
+        {
+          "text": "If you need paid leave, use a different application.",
+          "linkText": "Annual leave application",
+          "href": "/documents/zayava-na-vidpustku"
+        },
+        {
+          "text": "No salary is paid during unpaid leave."
+        }
+      ],
+      "mistakes": [
+        "Not stating the reason.",
+        "Requesting more days than the law allows without separate grounds.",
+        "Not agreeing the dates with the manager."
+      ],
+      "nextSteps": [
+        "Agree the dates with the manager in advance.",
+        "Submit the application with a reason.",
+        "Get an acceptance mark and keep a copy.",
+        "Check the order and the timesheet."
+      ],
+      "hints": {
+        "days": "Number of calendar days of leave. Public holidays falling within the period are not counted.",
+        "applicantPosition": "Optional. For example: sales manager. The position will appear in the header after “From”."
+      }
+    },
+    "zayava-pro-zvilnennya": {
+      "title": "Resignation application",
+      "short": "Written notice of resignation at the employee's own request.",
+      "intro": "Give your employer two weeks' written notice of resignation.",
+      "metaTitle": "Resignation application — free template",
+      "metaDescription": "Resignation letter at your own request: free PDF and Word, no registration.",
+      "fields": {
+        "company": "Company name",
+        "managerName": "Manager’s full name (dative case)",
+        "applicantPosition": "Applicant’s position (genitive case)",
+        "applicantName": "Applicant’s full name (genitive case)",
+        "dismissalDate": "Desired dismissal date"
+      },
+      "help": [
+        {
+          "q": "How much notice must I give?",
+          "a": "Give two weeks' written notice. The count starts on the day after the application is submitted."
+        },
+        {
+          "q": "Can I choose an earlier date?",
+          "a": "Yes, with the employer's consent or in cases provided by law, you may leave earlier."
+        },
+        {
+          "q": "What should the application include?",
+          "a": "Your position, full name, requested dismissal date and a request to resign at your own request."
+        }
+      ],
+      "caveats": [
+        {
+          "text": "Resignation without two weeks’ notice is possible only for a valid reason or with the employer’s consent."
+        },
+        {
+          "text": "During a probation period the notice period may differ."
+        },
+        {
+          "text": "Termination by mutual agreement requires a separate arrangement."
+        }
+      ],
+      "mistakes": [
+        "Not stating the dismissal date.",
+        "Applying on the last day without a valid reason.",
+        "Not returning company property or completing the clearance form.",
+        "Not checking unused annual leave."
+      ],
+      "nextSteps": [
+        "Submit the application two weeks ahead unless a valid reason applies.",
+        "Get an acceptance mark.",
+        "Keep a copy of the application.",
+        "On the last day collect the order, service record and full payment."
+      ]
+    },
+    "poyasnyuvalna-zapyska": {
+      "title": "Written explanation",
+      "short": "A written explanation of the circumstances of an event for the employer.",
+      "intro": "Describe the facts and reasons for the event clearly and without emotion.",
+      "metaTitle": "Written explanation — free template",
+      "metaDescription": "Explanatory note online: state the facts and reasons, download PDF or Word.",
+      "fields": {
+        "company": "Company name",
+        "managerName": "Manager’s full name (dative case)",
+        "applicantName": "Applicant’s full name (genitive case)",
+        "eventDate": "Date of the event",
+        "eventDescription": "What happened",
+        "explanation": "Your explanation",
+        "applicantPosition": "Applicant’s position (genitive case, optional)"
+      },
+      "help": [
+        {
+          "q": "When is an explanation requested?",
+          "a": "Usually before a disciplinary sanction is applied, when the employer needs to clarify the circumstances."
+        },
+        {
+          "q": "What should I write?",
+          "a": "Facts, reasons and explanations of the event. Avoid emotion and accusations; keep chronological order."
+        },
+        {
+          "q": "Who signs it?",
+          "a": "The employee concerned. Include the date and signature."
+        }
+      ],
+      "caveats": [
+        {
+          "text": "If you did not commit the violation, do not admit it — state that the fact is not confirmed."
+        },
+        {
+          "text": "Explanations in a criminal case require a different procedural document."
+        },
+        {
+          "text": "An explanation about dismissal follows a different procedure."
+        }
+      ],
+      "mistakes": [
+        "Using an accusing or emotional tone.",
+        "Not giving the date, time and place of the event.",
+        "Writing without specific facts and evidence.",
+        "Signing a blank form."
+      ],
+      "nextSteps": [
+        "Describe the event in chronological order.",
+        "Attach evidence: correspondence, certificates, photos.",
+        "Sign and keep a copy with a receipt mark.",
+        "Do not sign a document you have not read."
+      ],
+      "hints": {
+        "applicantPosition": "Optional. For example: sales manager. The position will appear in the header after “From”."
+      }
+    },
+    "zayava-na-pryjom-na-robotu": {
+      "title": "Job application",
+      "short": "A request to be hired for a position, stating the start date.",
+      "intro": "Prepare a job application: position, start date and manager.",
+      "metaTitle": "Job application — free template",
+      "metaDescription": "Job application with position and start date: free PDF and Word.",
+      "fields": {
+        "company": "Company name",
+        "managerName": "Manager’s full name (dative case)",
+        "applicantName": "Applicant’s full name (genitive case)",
+        "position": "Position (genitive case)",
+        "startDate": "Start date"
+      },
+      "help": [
+        {
+          "q": "Is a written application required?",
+          "a": "The law does not require a written application for hiring, but employers often ask for one for formalities."
+        },
+        {
+          "q": "What should I include?",
+          "a": "The position, start date and the manager to whom the application is addressed."
+        },
+        {
+          "q": "When is the employment contract concluded?",
+          "a": "The employer and employee conclude the employment contract before work begins; the hiring order is issued on the basis of the application."
+        }
+      ],
+      "caveats": [
+        {
+          "text": "This is an application for employment, not an employment contract."
+        },
+        {
+          "text": "If you are moving from another position, use a transfer application.",
+          "linkText": "Transfer application",
+          "href": "/documents/zayava-pro-perevedennya"
+        },
+        {
+          "text": "Part-time work or a secondary job requires additional terms."
+        }
+      ],
+      "mistakes": [
+        "Not stating the position and start date.",
+        "Not preparing a passport, tax number and education document.",
+        "Applying without the employer’s prior consent."
+      ],
+      "nextSteps": [
+        "Agree the position, salary and start date.",
+        "Submit the application to the manager.",
+        "Sign the employment contract and read the order.",
+        "Keep a copy of the application."
+      ]
+    },
+    "zayava-pro-perevedennya": {
+      "title": "Application for transfer",
+      "short": "A request to transfer to another position, stating the date.",
+      "intro": "Prepare a transfer application: current and new position, date.",
+      "metaTitle": "Application for transfer — free template",
+      "metaDescription": "Application for transfer to another position: current and new position, free PDF and Word.",
+      "fields": {
+        "company": "Company name",
+        "managerName": "Manager’s full name (dative case)",
+        "applicantName": "Employee’s full name (genitive case)",
+        "currentPosition": "Current position (genitive case)",
+        "newPosition": "New position (genitive case)",
+        "date": "Transfer date"
+      },
+      "help": [
+        {
+          "q": "Is consent required?",
+          "a": "A transfer to another position usually requires the employee’s consent. The application records that consent."
+        },
+        {
+          "q": "Who approves it?",
+          "a": "The manager approves the application; the transfer is formalised by an order."
+        },
+        {
+          "q": "What should I include?",
+          "a": "The current and new position and the date from which the transfer takes effect."
+        }
+      ],
+      "caveats": [
+        {
+          "text": "A transfer requires the consent of both the employee and the employer."
+        },
+        {
+          "text": "A temporary transfer requires separate grounds or an order."
+        },
+        {
+          "text": "If this is a promotion, check the new pay terms."
+        }
+      ],
+      "mistakes": [
+        "Not stating the current and new position.",
+        "Not giving the transfer date.",
+        "Not obtaining consent from both department heads."
+      ],
+      "nextSteps": [
+        "Agree the transfer with both managers.",
+        "Submit the application to the manager.",
+        "Wait for the order and read it.",
+        "Keep a copy of the application."
+      ]
+    },
+    "akt-pryjomu-peredachi-kvartyry": {
+      "title": "Apartment handover protocol",
+      "short": "Records the apartment's condition, meter readings, property and defects on handover.",
+      "intro": "Record the apartment's condition, meter readings, property and defects.",
+      "metaTitle": "Apartment handover protocol — free template",
+      "metaDescription": "Apartment handover act: meter readings, condition, property and defects. PDF and Word.",
+      "fields": {
+        "city": "City",
+        "date": "Protocol date",
+        "landlordName": "Landlord’s full name",
+        "tenantName": "Tenant’s full name",
+        "apartmentAddress": "Apartment address",
+        "condition": "General condition of the apartment",
+        "electricityReading": "Electricity meter reading",
+        "waterReading": "Water meter reading",
+        "gasReading": "Gas meter reading",
+        "property": "Property and furniture",
+        "defects": "Defects found"
+      },
+      "help": [
+        {
+          "q": "What should the act record?",
+          "a": "Meter readings, the condition of the apartment, furniture and appliances, and any defects found."
+        },
+        {
+          "q": "Who signs it?",
+          "a": "Both parties — the landlord and the tenant. Their signatures confirm that the condition is agreed."
+        },
+        {
+          "q": "Why is the act needed?",
+          "a": "It is an annex to the lease and helps avoid disputes when the tenant moves out."
+        }
+      ],
+      "caveats": [
+        {
+          "text": "The act records the flat’s condition but does not replace the lease agreement."
+        },
+        {
+          "text": "If there is damage, photograph it and attach the photos to the act."
+        },
+        {
+          "text": "Meter readings are best recorded together with the landlord’s representative."
+        }
+      ],
+      "mistakes": [
+        "Not recording meter readings.",
+        "Not describing the property and existing defects.",
+        "Signing the act without actually inspecting the flat."
+      ],
+      "nextSteps": [
+        "Inspect the flat together with the landlord.",
+        "Photograph the meters and defects.",
+        "Sign two copies.",
+        "Keep a copy of the act and the photos."
+      ]
+    },
+    "pretenziya-tovar-nalezhnoi-yakosti": {
+      "title": "Application to exchange goods of proper quality",
+      "short": "A request to exchange goods of proper quality or, if no equivalent is available, to refund the money.",
+      "intro": "Exchange goods of proper quality or request a refund when no equivalent is available.",
+      "metaTitle": "Application to exchange goods of proper quality — free template",
+      "metaDescription": "Application to a seller to exchange goods of proper quality or get a refund: free PDF and Word.",
+      "fields": {
+        "sellerName": "Seller name",
+        "sellerCode": "Seller tax ID (ЄДРПОУ/РНОКПП, if known)",
+        "sellerAddress": "Seller’s address",
+        "buyerName": "Buyer’s full name (genitive case)",
+        "buyerAddress": "Buyer’s address",
+        "buyerPhone": "Buyer’s phone",
+        "buyerEmail": "Buyer’s email (optional)",
+        "product": "Product name, model, SKU, size, colour",
+        "purchaseDate": "Purchase date",
+        "amount": "Amount, UAH",
+        "receiptDetails": "Receipt details (optional)",
+        "reason": "What did not suit you",
+        "exchangeFor": "Preferred exchange item",
+        "refundMethod": "Refund method",
+        "purchasedOnline": "Purchased online",
+        "receivedDate": "Date received"
+      },
+      "options": {
+        "reason": {
+          "size": "Size",
+          "color": "Colour",
+          "style": "Style",
+          "dimensions": "Dimensions",
+          "other": "Other"
+        },
+        "refundMethod": {
+          "cash": "Cash",
+          "card": "Card",
+          "iban": "IBAN"
+        },
+        "purchasedOnline": {
+          "yes": "Yes, online",
+          "no": "No, in store"
+        }
+      },
+      "help": [
+        {
+          "q": "When can goods of proper quality be exchanged?",
+          "a": "Within 14 days, not counting the purchase day, if the goods were not used and their appearance, seals, labels and receipt are preserved."
+        },
+        {
+          "q": "When is a refund available?",
+          "a": "If no equivalent goods are on sale, the buyer may request termination of the contract and a refund. The money is returned on the day of termination, but no later than 7 days."
+        },
+        {
+          "q": "Which goods cannot be exchanged?",
+          "a": "For example, underwear, perfume and jewellery of proper quality. The list is approved by Resolution No. 172 of the Cabinet of Ministers of Ukraine dated 19.03.1994."
+        },
+        {
+          "q": "How should I submit the application?",
+          "a": "Submit two copies: one to the seller and one for yourself. Ask for a receipt mark on your copy."
+        },
+        {
+          "q": "How do I return an online purchase?",
+          "a": "Within 14 days of receiving the goods, provided their appearance and consumer properties are preserved."
+        }
+      ],
+      "caveats": [
+        {
+          "text": "If the goods broke or have a defect, use a defective goods claim.",
+          "linkText": "Defective goods claim",
+          "href": "/documents/pretenziya-tovar-nenalezhnoi-yakosti"
+        },
+        {
+          "text": "For online purchases, count 14 days from delivery, not from the order."
+        },
+        {
+          "text": "After 14 days the right to exchange on this ground no longer applies."
+        },
+        {
+          "text": "Underwear, perfume and jewellery are not exchangeable."
+        }
+      ],
+      "mistakes": [
+        "Missing the 14-day period.",
+        "Not keeping the receipt or another proof of payment.",
+        "Describing the goods without size, colour and item number.",
+        "Demanding an exchange of goods that are not exchangeable."
+      ],
+      "nextSteps": [
+        "Prepare the receipt and the goods in undamaged packaging.",
+        "Submit the claim to the shop against a signature.",
+        "Get a receipt mark or send it by registered mail with an inventory.",
+        "Keep a copy of the claim and the reply."
+      ],
+      "hints": {
+        "receiptDetails": "If you do not have a receipt, leave this blank — the document will not mention it.",
+        "purchasedOnline": "Turn on if the goods were ordered online. The 14-day count then starts from the delivery date, not the purchase date.",
+        "receivedDate": "The date you actually received the goods. For an online purchase, this starts the 14-day count."
+      }
+    },
+    "pretenziya-tovar-nenalezhnoi-yakosti": {
+      "title": "Claim regarding goods of improper quality",
+      "short": "A claim about defective goods: repair, price reduction, replacement or refund.",
+      "intro": "Tell the seller about the defect and choose your demand.",
+      "metaTitle": "Claim regarding goods of improper quality — free template",
+      "metaDescription": "Claim to a seller about defective goods: repair, replacement or refund. Free PDF and Word.",
+      "fields": {
+        "sellerName": "Seller name",
+        "sellerCode": "Seller tax ID (ЄДРПОУ/РНОКПП, if known)",
+        "sellerAddress": "Seller’s address",
+        "buyerName": "Buyer’s full name (genitive case)",
+        "buyerAddress": "Buyer’s address",
+        "buyerPhone": "Buyer’s phone",
+        "product": "Product name, model, SKU, size, colour",
+        "purchaseDate": "Purchase date",
+        "amount": "Amount, UAH",
+        "defectDescription": "Description of defects",
+        "demand": "Demand",
+        "warrantyTerm": "Warranty period (if any)",
+        "buyerEmail": "Buyer’s email (optional)",
+        "receiptDetails": "Receipt details (optional)"
+      },
+      "options": {
+        "demand": {
+          "repair": "Free repair",
+          "price": "Proportional price reduction",
+          "exchange": "Replacement with a similar item",
+          "refund": "Termination of contract and refund"
+        }
+      },
+      "hints": {
+        "demand": "Replacement or a refund is available for a significant defect.",
+        "receiptDetails": "If you do not have a receipt, leave this blank — the document will not mention it.",
+        "warrantyTerm": "If no warranty period applies, leave this blank — the line will be omitted from the document."
+      },
+      "help": [
+        {
+          "q": "What can I request?",
+          "a": "Depending on the situation, you may request a free repair, a proportional price reduction, replacement of the goods, or termination of the contract and a refund."
+        },
+        {
+          "q": "When are replacement or refund available?",
+          "a": "Replacement or a refund is available if the defect is significant. Significance is determined by the nature of the defect and its consequences."
+        },
+        {
+          "q": "How should I submit the claim?",
+          "a": "Submit two copies: one to the seller and one for yourself. Ask for a receipt mark on your copy and attach a copy of the receipt."
+        },
+        {
+          "q": "Does the warranty apply?",
+          "a": "The warranty period is stated in the documents for the goods. If there is none, the periods established by law apply."
+        }
+      ],
+      "caveats": [
+        {
+          "text": "If the warranty has expired, contact a service centre or the manufacturer; a claim to the seller may not succeed."
+        },
+        {
+          "text": "If the goods are of good quality but simply unsuitable, use a quality goods claim.",
+          "linkText": "Exchange claim",
+          "href": "/documents/pretenziya-tovar-nalezhnoi-yakosti"
+        },
+        {
+          "text": "Complex technical goods may require an expert examination."
+        }
+      ],
+      "mistakes": [
+        "Not describing the defect specifically.",
+        "Not stating the serial number.",
+        "Not keeping the receipt and warranty card.",
+        "Demanding repair and a refund at the same time."
+      ],
+      "nextSteps": [
+        "Photograph the defect and keep the packaging.",
+        "Submit the claim against a signature.",
+        "Ask for a written reply.",
+        "If refused, contact the consumer protection service or a court."
+      ]
+    },
+    "zgoda-na-obrobku-personalnyh-danyh": {
+      "title": "Consent to personal data processing",
+      "short": "Permission to process specific personal data for a stated purpose and period.",
+      "intro": "Give specific and informed consent to the processing of personal data.",
+      "metaTitle": "Consent to personal data processing — free template",
+      "metaDescription": "Consent to personal data processing: data list, purpose and period. Free PDF and Word.",
+      "fields": {
+        "subjectName": "Data subject’s full name",
+        "owner": "Data controller (sole trader/company)",
+        "dataList": "List of personal data",
+        "purpose": "Purpose of processing",
+        "term": "Processing period",
+        "ownerAddress": "Data controller’s address"
+      },
+      "help": [
+        {
+          "q": "Why must consent be specific?",
+          "a": "Consent must state which data will be processed, for what purpose and for how long. Wording such as “all data for any purpose” is not valid consent."
+        },
+        {
+          "q": "Can consent be withdrawn?",
+          "a": "Yes. Withdrawal is submitted to the data controller in writing; processing must stop unless another lawful basis exists."
+        },
+        {
+          "q": "Who is responsible for processing?",
+          "a": "The data controller determines the purpose and period of processing and is responsible for its lawfulness."
+        }
+      ],
+      "caveats": [
+        {
+          "text": "Consent is not required for data processed by law, for example accounting records."
+        },
+        {
+          "text": "Medical data or children’s data requires separate grounds."
+        },
+        {
+          "text": "Consent can be withdrawn in writing."
+        }
+      ],
+      "mistakes": [
+        "Not listing the data and the purpose of processing.",
+        "Making consent open-ended without conditions.",
+        "Signing on behalf of another person."
+      ],
+      "nextSteps": [
+        "Check who controls the data.",
+        "Confirm the list of data and the purpose.",
+        "Sign two copies.",
+        "Keep a copy with a receipt mark."
+      ]
+    }
+  },
+  "A11y": {
+    "skip": "Skip to content"
+  },
+  "Share": {
+    "button": "Share",
+    "copied": "Link copied",
+    "error": "Could not copy the link"
+  },
+  "Tools": {
+    "metaTitle": "Tools — calculators and generators | Blank",
+    "metaDescription": "Free online tools for dates, leave, QR codes, passwords, IBAN, cards and the Ukrainian calendar.",
+    "title": "Tools",
+    "subtitle": "Calculators and generators for everyday tasks. Everything runs in your browser — no sign-up and no data sent.",
+    "eyebrow": "Practical helpers",
+    "home": "Home",
+    "breadcrumbs": "Breadcrumb",
+    "categories": {
+      "dates": "Dates & leave",
+      "finance": "Finance",
+      "generators": "Generators",
+      "calendar": "Calendar",
+      "all": "All",
+      "career": "Work"
+    },
+    "catalog": {
+      "filterLabel": "Filter by category",
+      "found": "{count, plural, one {# tool found} other {# tools found}}",
+      "documentsTitle": "Need a ready document?",
+      "documentsText": "Applications, contracts and claims with PDF and Word export — in the document catalogue.",
+      "documentsCta": "Browse documents"
+    },
+    "common": {
+      "controls": "Settings",
+      "help": "Help",
+      "related": "Related tools",
+      "local": "Calculated in your browser",
+      "disclaimer": "Results are for guidance only. Check official sources before making legally significant decisions.",
+      "startDate": "Start date",
+      "endDate": "End date",
+      "result": "Result",
+      "copy": "Copy",
+      "copied": "Copied",
+      "copyText": "Copy text",
+      "copyAll": "Copy all",
+      "reset": "Reset",
+      "download": "Download",
+      "generate": "Generate",
+      "clear": "Clear",
+      "holidays": "Holidays",
+      "workingDays": "Working days",
+      "weekends": "Weekends",
+      "totalDays": "Total days",
+      "month": "Month",
+      "year": "Year",
+      "today": "Today",
+      "none": "None",
+      "invalidDate": "Enter a valid date.",
+      "yes": "Yes",
+      "no": "No",
+      "calendarYearNote": "Holidays are accounted for {year}.",
+      "editor": "Editor",
+      "preview": "Preview",
+      "exportMeta": "PDF · A4 · ~{size} KB · template updated {date}",
+      "exportError": "Could not create the file. Please try again."
+    },
+    "units": {
+      "days": "days",
+      "weeks": "weeks",
+      "months": "months",
+      "years": "years"
+    },
+    "unitsShort": {
+      "years": "y",
+      "months": "mo",
+      "days": "d"
+    },
+    "items": {
+      "days-between": {
+        "title": "Days between dates",
+        "short": "Count days, weeks and months between two dates — with working days and holidays.",
+        "metaTitle": "Days between dates calculator — online | Blank",
+        "metaDescription": "Count days, weeks and months between two dates. Working days, Ukrainian holidays 2026 and start-day inclusion.",
+        "days": "Calendar days",
+        "weeks": "Weeks",
+        "months": "Months",
+        "calendarDays": "Calendar days",
+        "includeStart": "Include the start day",
+        "workdaysOnly": "Show working days only",
+        "considerHolidays": "Exclude Ukrainian holidays",
+        "invalidOrder": "The end date must not be earlier than the start date.",
+        "hint": "Calendar days include weekends and holidays. Working days are weekdays without 2026 holidays.",
+        "help": [
+          {
+            "q": "How are calendar and working days different?",
+            "a": "Calendar days include every day; working days include weekdays only and skip holidays. Switch modes to see both results."
+          },
+          {
+            "q": "Should the start day be included?",
+            "a": "Turn on “Include the start day” if the first day counts too. By default we count from the next day."
+          },
+          {
+            "q": "How are holidays handled?",
+            "a": "Ukrainian holidays for 2026 are excluded from working days. Government transfers may differ — check the official calendar."
+          },
+          {
+            "q": "Why are months shown as “2 + 5”?",
+            "a": "That means two full months plus five days. It is more accurate than dividing the total by 30."
+          }
+        ]
+      },
+      "date-plus": {
+        "title": "Add days to a date",
+        "short": "Add or subtract days, weeks, months or years and get the exact resulting date.",
+        "metaTitle": "Add days to a date — calculator | Blank",
+        "metaDescription": "Add or subtract days, weeks, months and years from a date. Working-days mode accounts for Ukrainian holidays in 2026.",
+        "amount": "Amount",
+        "unit": "Unit",
+        "direction": "Direction",
+        "forward": "Forward",
+        "back": "Back",
+        "workingOnly": "Working days only",
+        "resultDate": "Resulting date",
+        "weekday": "Weekday",
+        "start": "Start date",
+        "operation": "Operation",
+        "workingHint": "2026 holidays were skipped and the result was moved to a working day where needed.",
+        "hint": "Months are clamped to the last day when the target month is shorter.",
+        "help": [
+          {
+            "q": "How are months added when the month is shorter?",
+            "a": "The date is clamped to the last day. For example, 31 January + 1 month = 28 February."
+          },
+          {
+            "q": "What does “working days only” mean?",
+            "a": "In working-days mode, weekends and holidays are skipped when adding days. For weeks, months and years the final date is moved from a weekend or holiday to the nearest working day."
+          },
+          {
+            "q": "Can I subtract dates?",
+            "a": "Yes, choose the “Back” direction. Days, weeks, months and years are subtracted from the start date."
+          },
+          {
+            "q": "Why did the date shift?",
+            "a": "In working-days mode the result is adjusted to a weekday. Turn the mode off for the exact calendar date."
+          }
+        ],
+        "unitsOne": {
+          "days": "day",
+          "weeks": "week",
+          "months": "month",
+          "years": "year"
+        }
+      },
+      "age": {
+        "title": "Age calculator",
+        "short": "Calculate age from a birth date: full years, months, days and the next birthday.",
+        "metaTitle": "Age calculator by date of birth | Blank",
+        "metaDescription": "Calculate exact age on any date: years, months, days, total days and the next birthday with a countdown.",
+        "birthDate": "Date of birth",
+        "atDate": "Age as of",
+        "age": "Age",
+        "totalDays": "Total days",
+        "nextBirthday": "Next birthday",
+        "daysToNext": "Days until it",
+        "invalid": "The birth date cannot be later than the date you are calculating age for.",
+        "hint": "Age is counted in full years, months and days, not by dividing the total number of days by 365.",
+        "help": [
+          {
+            "q": "How is age calculated?",
+            "a": "Full years first, then full months and remaining days. It is the age on the chosen date, not total days divided by 365."
+          },
+          {
+            "q": "What is the next birthday?",
+            "a": "The nearest birthday after the chosen date. If today is the birthday, today’s date is shown."
+          },
+          {
+            "q": "What about 29 February?",
+            "a": "For people born on 29 February, 28 February is treated as the birthday in non-leap years."
+          },
+          {
+            "q": "Why choose an “as of” date?",
+            "a": "It lets you calculate age at any point: in the past, today or in the future."
+          }
+        ]
+      },
+      "vacation-calc": {
+        "title": "Vacation calculator",
+        "short": "Find the last vacation day and the return-to-work date, with holidays excluded.",
+        "metaTitle": "Vacation calculator — last day and return to work | Blank",
+        "metaDescription": "Calculate vacation dates by calendar days. Ukrainian holidays in 2026 are not counted as vacation days. Reverse calculation from the return date.",
+        "mode": "Mode",
+        "modeDays": "I know the number of days",
+        "modeReturn": "I know the return date",
+        "calendarDays": "Vacation calendar days",
+        "returnDate": "Return-to-work date",
+        "returnHint": "The last rest day is the day before this date.",
+        "lastDay": "Last vacation day",
+        "lastDayHint": "The last day included in the vacation",
+        "returnDay": "Return to work",
+        "returnDayHint": "First working day after the vacation",
+        "vacationDays": "Vacation days",
+        "invalid": "Check the dates: the return date must be after the vacation starts.",
+        "hint": "Holidays inside the period are not counted as vacation days, so the last day shifts.",
+        "help": [
+          {
+            "q": "Are holidays counted as vacation days?",
+            "a": "No. Public holidays and non-working days are not included in calendar vacation days, so the last day may move."
+          },
+          {
+            "q": "How does reverse mode work?",
+            "a": "Enter the return-to-work date and the calculator shows how many vacation days fit before it."
+          },
+          {
+            "q": "Are weekends counted?",
+            "a": "Yes, Saturdays and Sundays are calendar vacation days. They do not extend the vacation, but they do count."
+          },
+          {
+            "q": "Can a vacation start on a weekend?",
+            "a": "Yes. Counting starts from the chosen date, and holidays inside the period are not counted."
+          }
+        ]
+      },
+      "workdays": {
+        "title": "Working days in a month",
+        "short": "Count working, weekend and holiday days in any month of 2026.",
+        "metaTitle": "Working days in a month — 2026 | Blank",
+        "metaDescription": "Count working, weekend and holiday days in any month of 2026. Includes the list of Ukrainian public holidays.",
+        "holidayList": "Holidays this month",
+        "hint": "Based on the general calendar. Company schedules or government transfers may change the number of working days.",
+        "help": [
+          {
+            "q": "How many working days are in a month?",
+            "a": "The calculator shows weekdays without holidays for the chosen month of 2026. Weekends and holidays are counted separately."
+          },
+          {
+            "q": "Are transferred weekends included?",
+            "a": "The official 2026 holiday dates are used. The government may change transfers — check the official orders."
+          },
+          {
+            "q": "Why does it differ from my HR calendar?",
+            "a": "Transfers, shortened days or a company schedule can change the count. This is a baseline calculation."
+          },
+          {
+            "q": "Can I choose another year?",
+            "a": "The holiday source currently covers 2026. Other years require a calendar update."
+          }
+        ]
+      },
+      "qr-code": {
+        "title": "QR code generator",
+        "short": "Create a QR code for a link or text, adjust colours and download PNG or SVG.",
+        "metaTitle": "QR code generator — PNG and SVG online | Blank",
+        "metaDescription": "Create a QR code with custom size, colours, margin and error correction. Download PNG or SVG without registration.",
+        "content": "Text or link",
+        "placeholder": "https://example.com",
+        "size": "Size",
+        "margin": "Quiet zone width",
+        "ecc": "Error correction",
+        "eccL": "L — low",
+        "eccM": "M — medium",
+        "eccQ": "Q — high",
+        "eccH": "H — maximum",
+        "foreground": "Code colour",
+        "background": "Background colour",
+        "format": "Format",
+        "png": "PNG",
+        "svg": "SVG",
+        "quiet": "Quiet zone around the code",
+        "modules": "modules",
+        "empty": "Enter text or a link to create a QR code.",
+        "error": "Could not create the QR code. Try shorter text.",
+        "preview": "QR code preview",
+        "hint": "Scan the code with a phone before printing. For small prints choose a larger size.",
+        "help": [
+          {
+            "q": "Which error-correction level should I use?",
+            "a": "A higher level (H) survives more damage but makes the pattern denser. M or Q is usually enough for print."
+          },
+          {
+            "q": "Why is the quiet zone needed?",
+            "a": "It is the light border around the code, usually at least 4 modules. Without it a scanner may not find the edges, so do not crop it."
+          },
+          {
+            "q": "What size works for print?",
+            "a": "At least 2 cm for close scanning, larger for posters. Test the printed code with a camera."
+          },
+          {
+            "q": "Is my text stored?",
+            "a": "No. The QR code is generated in your browser and the data is never sent anywhere."
+          }
+        ]
+      },
+      "password": {
+        "title": "Password generator",
+        "short": "Generate strong passwords in your browser: length, characters, strength and copy.",
+        "metaTitle": "Password generator — strong passwords online | Blank",
+        "metaDescription": "Generate a strong password in your browser: length 8–64, upper and lower case, digits, symbols and a strength estimate.",
+        "length": "Length",
+        "uppercase": "Uppercase A–Z",
+        "lowercase": "Lowercase a–z",
+        "digits": "Digits 0–9",
+        "symbols": "Symbols !@#$…",
+        "excludeAmbiguous": "Exclude look-alike characters (0, O, l, 1)",
+        "count": "Number of passwords",
+        "offline": "Passwords are generated locally and never sent.",
+        "strength": "Strength",
+        "bits": "bits",
+        "entropyHint": "Estimated from length and character pool. A longer password beats a more “complex” short one.",
+        "pool": "Characters in pool",
+        "empty": "Press “Generate” to create a password.",
+        "history": "History",
+        "clearHistory": "Clear history",
+        "historyEmpty": "History is empty.",
+        "historyNote": "History lives only in this tab’s memory and disappears on reload.",
+        "noClasses": "Select at least one character set.",
+        "strong": "Strong",
+        "medium": "Medium",
+        "weak": "Weak",
+        "help": [
+          {
+            "q": "What matters more: length or complexity?",
+            "a": "Length. Every extra character adds more combinations than swapping a letter for a symbol."
+          },
+          {
+            "q": "What is the minimum length?",
+            "a": "Use 16+ characters for important accounts. 12 works for low-risk ones, but more is safer."
+          },
+          {
+            "q": "Can I reuse a password?",
+            "a": "No. One password per service. Reuse puts every account at risk after a single breach."
+          },
+          {
+            "q": "Where are passwords generated?",
+            "a": "In your browser with crypto.getRandomValues. History stays in tab memory and clears on reload."
+          }
+        ]
+      },
+      "iban-check": {
+        "title": "IBAN checker",
+        "short": "Validate a Ukrainian IBAN: format, length and check digits.",
+        "metaTitle": "Ukrainian IBAN checker — online | Blank",
+        "metaDescription": "Check a Ukrainian IBAN: 29 characters, UA prefix, format and mod-97 check digits. No data stored.",
+        "input": "IBAN",
+        "inputHint": "Enter the number with or without spaces — formatting is automatic.",
+        "mask": "Mask the number",
+        "privacy": "The IBAN is not stored or sent to a server.",
+        "issueEmpty": "Enter an IBAN to start.",
+        "issueChars": "An IBAN can contain only Latin letters and digits.",
+        "issueCountry": "A Ukrainian IBAN must start with UA.",
+        "issueLength": "Ukraine uses {expected} characters.",
+        "issueChecksum": "The check digits do not match. Please verify the number.",
+        "valid": "Valid IBAN",
+        "invalid": "Invalid IBAN",
+        "country": "Country",
+        "length": "Length",
+        "checksum": "Checksum",
+        "validHint": "The format and check digits match, but only the bank can confirm that the account exists.",
+        "help": [
+          {
+            "q": "How long is a Ukrainian IBAN?",
+            "a": "29 characters: UA, two check digits, the bank code and the account number. Spaces are ignored."
+          },
+          {
+            "q": "What does the checker verify?",
+            "a": "Country code, length, character format and the mod-97 check digits."
+          },
+          {
+            "q": "Does a valid IBAN mean the account exists?",
+            "a": "No. A well-formed IBAN may belong to a closed account. The bank performs the final check."
+          },
+          {
+            "q": "Is my IBAN sent anywhere?",
+            "a": "No. Validation runs locally in your browser and the number is not stored."
+          }
+        ]
+      },
+      "card-check": {
+        "title": "Card number checker",
+        "short": "Validate a card number with the Luhn algorithm and detect the card network.",
+        "metaTitle": "Card number checker — Luhn algorithm | Blank",
+        "metaDescription": "Validate a bank card number with the Luhn algorithm and detect Visa, Mastercard, Amex, Discover or JCB. Nothing is stored.",
+        "input": "Card number",
+        "inputHint": "Enter 15–19 digits. Spaces are added automatically.",
+        "mask": "Mask the number",
+        "privacy": "The number is not stored or sent to a server.",
+        "empty": "Enter a card number.",
+        "valid": "Number passes the check",
+        "invalid": "Number fails the check",
+        "system": "Card network",
+        "luhn": "Luhn algorithm",
+        "length": "Digits",
+        "validHint": "The checksum is correct. That does not mean the card exists or is active.",
+        "invalidHint": "Check the digits: there may be a typo or transposed characters.",
+        "hint": "Luhn only catches typing errors. It does not confirm that the card, balance or cardholder exists.",
+        "help": [
+          {
+            "q": "What does the Luhn algorithm check?",
+            "a": "Only the checksum. It catches a typo or swapped digits, but not whether the card exists."
+          },
+          {
+            "q": "Which networks are detected?",
+            "a": "Visa, Mastercard, American Express, Discover and JCB. An unknown network does not automatically make the number invalid."
+          },
+          {
+            "q": "Is the card number stored?",
+            "a": "No. It stays in the input field of this tab and is never sent to a server."
+          },
+          {
+            "q": "Can I check the balance this way?",
+            "a": "No. The tool does not contact a bank and cannot confirm available funds."
+          }
+        ]
+      },
+      "ua-calendar": {
+        "title": "Ukraine calendar 2026",
+        "short": "2026 calendar with working, weekend and holiday days and the holiday list.",
+        "metaTitle": "Ukraine calendar 2026 — working and holiday days | Blank",
+        "metaDescription": "Ukraine 2026 calendar with working, weekend and holiday days, monthly counts and the list of public holidays.",
+        "previous": "Previous",
+        "next": "Next",
+        "holidayList": "Holidays this month",
+        "hint": "Base holiday dates are shown. The government may transfer weekends — check the official orders.",
+        "help": [
+          {
+            "q": "Which days are marked as holidays?",
+            "a": "Eleven public holidays in 2026. They are non-working days even when they fall on a weekday."
+          },
+          {
+            "q": "Are transferred weekends included?",
+            "a": "No, the base dates are shown. The Cabinet of Ministers may move days off — check the official orders."
+          },
+          {
+            "q": "How do I count working days in a month?",
+            "a": "Choose a month — the calendar shows working, weekend and holiday counts below the grid."
+          },
+          {
+            "q": "Why is a Saturday sometimes a working day?",
+            "a": "Because of transfers. The calendar marks standard weekends, so check the official order for the exact schedule."
+          }
+        ]
+      },
+      "resume": {
+        "title": "Résumé",
+        "short": "Build a résumé and cover letter on one page with live preview, PDF and Word export.",
+        "metaTitle": "Free résumé builder online | Blank",
+        "metaDescription": "Create a résumé in Ukrainian, English or Polish: templates, accent colour, photo, live A4 preview, PDF and DOCX export. Your data stays in the browser.",
+        "help": [
+          {
+            "q": "Can I reorder sections?",
+            "a": "Yes. Drag a section by its handle or use the arrows. Alt+↑/↓ works from the keyboard."
+          },
+          {
+            "q": "Is my résumé saved?",
+            "a": "Yes. A draft is saved automatically in this browser only and appears under “Drafts”."
+          },
+          {
+            "q": "Does the PDF match the preview?",
+            "a": "Yes. The preview and PDF use the same PT Serif or PT Sans font, with your margins, spacing and font size."
+          },
+          {
+            "q": "Can I add a photo?",
+            "a": "Yes. Turn on “Show photo” and upload a JPG or PNG. The image is resized to 360 px and never sent to a server."
+          },
+          {
+            "q": "Can I edit the cover letter?",
+            "a": "Yes, open the “Cover letter” tab and edit the text, addressee and company. The letter is saved as a separate draft."
+          }
+        ]
+      },
+      "invoice": {
+        "title": "Invoice",
+        "short": "Issue an invoice with party details, VAT, discount and amount in words — PDF and Word.",
+        "metaTitle": "Free invoice generator online | Blank",
+        "metaDescription": "Create an invoice for a sole trader or company: details, IBAN, line items, VAT, discount, amount in words. PDF and DOCX export; data stays in the browser.",
+        "help": [
+          {
+            "q": "Which details are required?",
+            "a": "The seller needs a name, tax ID and IBAN. The buyer needs at least a name; add the rest as needed."
+          },
+          {
+            "q": "How are VAT and discount calculated?",
+            "a": "Line totals are summed first, then the discount is applied, and VAT is charged on the discounted amount. Totals and amount in words update instantly."
+          },
+          {
+            "q": "Is the IBAN validated?",
+            "a": "Yes. Format, length and check digits are validated locally. Only the bank can confirm that the account exists."
+          },
+          {
+            "q": "Can I invoice in another currency?",
+            "a": "Yes, UAH, USD and EUR are available. The amount in words uses the selected currency."
+          },
+          {
+            "q": "Is this a tax invoice?",
+            "a": "No. This is an invoice for payment, not a tax invoice."
+          }
+        ]
+      },
+      "date-calculator": {
+        "title": "Date calculator",
+        "short": "Date difference, adding days, vacation and age — in one calculator."
+      }
+    }
+  },
+  "Search": {
+    "open": "Search the site",
+    "placeholderShort": "Search",
+    "title": "Search documents and tools",
+    "placeholder": "Start typing a title or topic…",
+    "close": "Close search",
+    "emptyQuery": "What are you looking for?",
+    "emptyHint": "Type a document title, tool name or topic.",
+    "noResults": "Nothing found",
+    "noResultsHint": "Try a shorter query or a different word.",
+    "hint": "↑↓ select · Enter open",
+    "documents": "Documents",
+    "tools": "Tools"
+  },
+  "Resume": {
+    "draftTitle": "Résumé — {name}",
+    "letterDraftTitle": "Cover letter — {name}",
+    "untitled": "unnamed",
+    "saving": "Saving…",
+    "saved": "Saved locally",
+    "localOnly": "This browser only",
+    "design": "Design",
+    "template": "Template",
+    "templates": {
+      "classic": "Classic",
+      "modern": "Modern",
+      "compact": "Compact"
+    },
+    "accent": "Accent colour",
+    "font": "Font",
+    "fonts": {
+      "serif": "PT Serif · serif",
+      "sans": "PT Sans · sans-serif"
+    },
+    "fontSize": "Font size",
+    "lineHeight": "Line height",
+    "density": "Section spacing",
+    "densities": {
+      "compact": "Compact",
+      "normal": "Normal",
+      "airy": "Airy"
+    },
+    "margins": "Page margins",
+    "photo": "Photo",
+    "showPhoto": "Show photo",
+    "uploadPhoto": "Upload photo",
+    "removePhoto": "Remove",
+    "photoHint": "The photo is resized to 360 px and stored only in this browser.",
+    "photoError": "Could not read the image. Choose a JPG or PNG.",
+    "photoTooLarge": "The file is too large. Maximum 6 MB.",
+    "language": "Résumé language",
+    "languages": {
+      "uk": "Українська",
+      "en": "English",
+      "pl": "Polski"
+    },
+    "languageHint": "Language of résumé headings. Typed content is not translated automatically.",
+    "sections": "Sections",
+    "orderHint": "Drag the handle or use the arrows. Alt+↑/↓ works from the keyboard.",
+    "moveUp": "Move {name} up",
+    "moveDown": "Move {name} down",
+    "add": "Add",
+    "itemNumber": "Item {number}",
+    "delete": "Delete",
+    "deleted": "Item deleted",
+    "undo": "Undo",
+    "contact": "Contacts",
+    "profile": "Profile",
+    "experience": "Experience",
+    "education": "Education",
+    "skills": "Skills",
+    "languagesTitle": "Languages",
+    "certificates": "Certificates",
+    "projects": "Projects",
+    "fields": {
+      "fullName": "Full name",
+      "headline": "Job title",
+      "city": "City",
+      "phone": "Phone",
+      "email": "Email",
+      "website": "Portfolio / LinkedIn",
+      "role": "Job title",
+      "company": "Company",
+      "start": "Start",
+      "end": "End",
+      "description": "Short description",
+      "achievements": "Achievements",
+      "achievementsPlaceholder": "One achievement per line",
+      "currentJob": "Current job",
+      "institution": "Institution",
+      "degree": "Degree, field",
+      "skill": "Skill",
+      "level": "Level",
+      "language": "Language",
+      "certificate": "Certificate",
+      "issuer": "Issuer",
+      "year": "Year",
+      "project": "Project"
+    },
+    "reset": "Reset",
+    "resetConfirm": "Reset all résumé data? This cannot be undone.",
+    "resetYes": "Yes, reset",
+    "cancel": "Cancel",
+    "fillExample": "Fill with example",
+    "modes": "Sections",
+    "resumeTab": "Résumé",
+    "letterTab": "Cover letter",
+    "downloadPdf": "Download PDF",
+    "downloadDocx": "Download Word",
+    "preview": "Résumé preview",
+    "letterPreview": "Cover letter preview",
+    "letterHint": "The letter is generated from your résumé. Adjust it for the specific vacancy.",
+    "letterCompany": "Company",
+    "letterPosition": "Position",
+    "letterRecipient": "Addressee",
+    "letterDate": "Date",
+    "letterBody": "Letter text",
+    "letterGenerate": "Generate from résumé",
+    "currentJob": "Current job",
+    "sectionNames": {
+      "contacts": "Contacts",
+      "profile": "Profile",
+      "experience": "Experience",
+      "education": "Education",
+      "skills": "Skills",
+      "languages": "Languages",
+      "certificates": "Certificates",
+      "projects": "Projects"
+    }
+  },
+  "Invoice": {
+    "draftTitle": "Invoice no. {number}",
+    "untitled": "unnumbered",
+    "saving": "Saving…",
+    "saved": "Saved locally",
+    "localOnly": "This browser only",
+    "subtitle": "Fill in the details and items — the invoice updates instantly.",
+    "requisites": "Party details",
+    "sellerTitle": "Seller",
+    "buyerTitle": "Buyer",
+    "kinds": {
+      "fop": "Sole trader",
+      "tov": "Company"
+    },
+    "fields": {
+      "name": "Name",
+      "code": "Tax ID",
+      "address": "Address",
+      "iban": "IBAN",
+      "bank": "Bank",
+      "number": "Number",
+      "date": "Date",
+      "dueDate": "Due date",
+      "purpose": "Payment reference",
+      "itemName": "Service or item",
+      "unit": "Unit",
+      "quantity": "Quantity",
+      "price": "Price"
+    },
+    "design": "Design",
+    "template": "Template",
+    "templates": {
+      "classic": "Classic",
+      "modern": "Modern"
+    },
+    "accent": "Accent colour",
+    "currency": "Currency",
+    "taxes": "Tax and discount",
+    "vatToggle": "Add VAT",
+    "vatRate": "VAT rate",
+    "discountType": "Discount type",
+    "discountPercent": "Percentage",
+    "discountAmount": "Fixed amount",
+    "discountValuePercent": "Discount, %",
+    "discountValueAmount": "Discount amount",
+    "items": "Line items",
+    "addItem": "Add item",
+    "itemsHint": "Drag an item or use the arrows to reorder.",
+    "itemNumber": "Item {number}",
+    "moveUp": "Move item up",
+    "moveDown": "Move item down",
+    "delete": "Delete",
+    "deleted": "Item deleted",
+    "undo": "Undo",
+    "total": "Total due",
+    "subtotal": "Subtotal",
+    "discount": "Discount",
+    "vat": "VAT",
+    "amount": "Amount",
+    "reset": "Reset",
+    "resetConfirm": "Clear all invoice data? This cannot be undone.",
+    "resetYes": "Yes, clear",
+    "cancel": "Cancel",
+    "fillExample": "Fill with example",
+    "localHint": "Data stays in this browser. The IBAN is never sent to a server.",
+    "downloadPdf": "Download PDF",
+    "downloadDocx": "Download Word",
+    "preview": "Invoice preview",
+    "previewHint": "The table and totals stay together in PDF and Word.",
+    "ibanValid": "IBAN is valid",
+    "ibanIssues": {
+      "empty": "Enter an IBAN.",
+      "chars": "An IBAN may contain Latin letters and digits only.",
+      "country": "The IBAN must start with a country code.",
+      "length": "Check the IBAN length.",
+      "checksum": "The check digits do not match."
+    },
+    "validation": {
+      "seller": "Enter the seller’s name, tax ID and IBAN.",
+      "iban": "Fix the seller’s IBAN before exporting.",
+      "buyerIban": "Fix the buyer’s IBAN before exporting.",
+      "buyer": "Enter the buyer’s name.",
+      "items": "Add at least one named line item."
+    },
+    "units": {
+      "service": "service"
+    },
+    "details": "Invoice details"
+  },
+  "Drafts": {
+    "title": "My drafts",
+    "eyebrow": "Local storage",
+    "intro": "Documents, résumés, letters and invoices you have edited in this browser.",
+    "emptyTitle": "No drafts yet",
+    "emptyText": "Open any document or tool and start filling it in — a draft will appear here automatically.",
+    "noResults": "Nothing found",
+    "noResultsText": "Change the query or clear the filter.",
+    "searchPlaceholder": "Search by title…",
+    "searchLabel": "Search drafts",
+    "filterLabel": "Filter by type",
+    "sortLabel": "Sort",
+    "filterAll": "All",
+    "filterDocument": "Documents",
+    "filterResume": "Résumés",
+    "filterLetter": "Cover letters",
+    "filterInvoice": "Invoices",
+    "sortUpdated": "Recently updated",
+    "sortCreated": "Recently created",
+    "sortTitle": "By title",
+    "open": "Open",
+    "rename": "Rename",
+    "delete": "Delete",
+    "renameLabel": "New title",
+    "save": "Save",
+    "cancel": "Cancel",
+    "deleted": "Draft deleted",
+    "undo": "Undo",
+    "storageUsed": "Used {size}",
+    "storageHint": "Data is stored only in this browser and is never sent anywhere. Clearing browser data will remove it.",
+    "clearAll": "Clear all",
+    "clearConfirm": "Delete all drafts?",
+    "clearText": "This removes {count, plural, one {# item} other {# items}} from this browser. You can undo within 5 seconds.",
+    "clearYes": "Yes, clear",
+    "localTitle": "Private by default",
+    "localText": "Drafts do not sync between devices. Keep important files separately.",
+    "updated": "Updated {date}",
+    "typeDocument": "Document",
+    "typeResume": "Résumé",
+    "typeLetter": "Cover letter",
+    "typeInvoice": "Invoice",
+    "noName": "Untitled",
+    "metaTitle": "My drafts — documents and résumés in your browser | Blank",
+    "metaDescription": "All document, résumé, cover letter and invoice drafts in one place. Search, rename and delete. Data is stored only in your browser.",
+    "deletedMany": "{count, plural, one {Draft deleted} other {# drafts deleted}}",
+    "help": [
+      {
+        "q": "Where are drafts stored?",
+        "a": "In this browser's local storage. Data is never sent to a server and does not sync across devices."
+      },
+      {
+        "q": "Can I open a draft later?",
+        "a": "Yes, select its title or the open icon. The document opens with the last saved fields."
+      },
+      {
+        "q": "What does “Clear all” do?",
+        "a": "It removes every draft from this browser. You can undo the action for 5 seconds."
+      },
+      {
+        "q": "Why did drafts disappear after clearing browser data?",
+        "a": "Drafts live in local storage. Clearing site data, private mode or another browser will not have these records."
+      }
+    ],
+    "helpTitle": "Draft questions"
+  },
+  "DateCalc": {
+    "modeLabel": "Calculator mode",
+    "modes": {
+      "difference": "Difference",
+      "add": "Add/subtract",
+      "vacation": "Vacation",
+      "age": "Age"
+    },
+    "examples": {
+      "difference": "15 January – 10 March 2026: 54 calendar days.",
+      "add": "31 January 2026 + 1 month: 28 February 2026.",
+      "vacation": "Vacation from 24 August 2026 for 14 days: 24 August is a holiday, so the last day is 7 September.",
+      "age": "17 May 1990 on 26 November 2026: 36 years 6 months 9 days."
+    },
+    "exampleLabel": "Worked example",
+    "fillExample": "Fill with example",
+    "startDate": "Start date",
+    "endDate": "End date",
+    "includeStart": "Include the start day",
+    "workdaysOnly": "Working days only",
+    "considerHolidays": "Count Ukrainian holidays",
+    "amount": "Amount",
+    "unit": "Unit",
+    "direction": "Direction",
+    "forward": "Forward",
+    "back": "Back",
+    "vacationStart": "First vacation day",
+    "vacationDays": "Vacation calendar days",
+    "birthDate": "Date of birth",
+    "ageDate": "Age on date",
+    "units": {
+      "days": "days",
+      "weeks": "weeks",
+      "months": "months",
+      "years": "years"
+    },
+    "result": "Result",
+    "invalidRange": "The end date must not be earlier than the start date.",
+    "workdays": "Working days",
+    "calendarDays": "Calendar days",
+    "dayShort": "days",
+    "breakdown": "{months} mo {days} d",
+    "copyDays": "Copy days",
+    "weeks": "Weeks",
+    "months": "Months",
+    "workingDays": "Working days",
+    "differenceHint": "Calendar days include weekends and holidays. Working days include weekdays only, excluding holidays when enabled.",
+    "resultDate": "Resulting date",
+    "invalidAmount": "Enter an amount greater than zero.",
+    "operation": "Operation",
+    "weekday": "Weekday",
+    "workingHint": "The result is moved to the nearest working day; holidays are counted.",
+    "addHint": "Months are clamped to the last day of the month when that day does not exist.",
+    "vacationResult": "Vacation dates",
+    "invalidStart": "Enter a valid start date.",
+    "vacationLast": "Last vacation day",
+    "vacationReturn": "Return to work",
+    "vacationWorkUntil": "Working until",
+    "vacationCounted": "Days counted",
+    "vacationHint": "Holidays do not count as vacation days, so the last day shifts. Weekends do count.",
+    "vacationNoHolidaysHint": "Holidays are currently included in the vacation — enable them for an exact result.",
+    "ageResult": "Age on date",
+    "invalidBirth": "The birth date cannot be later than the date used for the calculation.",
+    "age": "Age",
+    "yearsShort": "yrs",
+    "ageBreakdown": "{months} mo {days} d",
+    "ageMonths": "Months",
+    "ageDays": "Days",
+    "totalDays": "Total days",
+    "nextBirthday": "Next birthday",
+    "daysUntil": "Days until it: {days}",
+    "ageHint": "Age is calculated in full years, months and days, not by dividing total days by 365."
+  },
+  "Preview": {
+    "toolbar": "Document zoom and pages",
+    "zoomOut": "Zoom out",
+    "zoomIn": "Zoom in",
+    "fitWidth": "Fit width",
+    "fitPage": "Whole page",
+    "pageOf": "Page {current} of {total}",
+    "previousPage": "Previous page",
+    "nextPage": "Next page",
+    "fullscreen": "Fullscreen",
+    "close": "Close",
+    "liveHint": "A4 sheet · updates as you type",
+    "dialogTitle": "Document preview",
+    "pageLabel": "Page {current} of {total}",
+    "copyText": "Copy text",
+    "print": "Print"
+  }
+}

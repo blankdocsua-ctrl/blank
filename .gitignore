@@ -1,0 +1,26 @@
+# Залежності
+/node_modules
+
+# Збірка Next.js
+/.next
+/out
+/.wrangler
+/build
+
+# Локальні змінні
+.env*
+.dev.vars
+!.env.example
+!.env.production
+
+# Кеш TypeScript
+*.tsbuildinfo
+
+# Системні файли
+.DS_Store
+Thumbs.db
+
+# Логи
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*

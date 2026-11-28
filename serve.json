@@ -1,0 +1,94 @@
+{
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "/uk/",
+      "type": 302
+    },
+    {
+      "source": "/uk/documents/pretenziya-shchodo-tovaru",
+      "destination": "/uk/documents/pretenziya-tovar-nalezhnoi-yakosti",
+      "type": 301
+    },
+    {
+      "source": "/uk/documents/pretenziya-shchodo-tovaru/",
+      "destination": "/uk/documents/pretenziya-tovar-nalezhnoi-yakosti/",
+      "type": 301
+    },
+    {
+      "source": "/en/documents/pretenziya-shchodo-tovaru",
+      "destination": "/en/documents/pretenziya-tovar-nalezhnoi-yakosti",
+      "type": 301
+    },
+    {
+      "source": "/en/documents/pretenziya-shchodo-tovaru/",
+      "destination": "/en/documents/pretenziya-tovar-nalezhnoi-yakosti/",
+      "type": 301
+    },
+    {
+      "source": "/pl/documents/pretenziya-shchodo-tovaru",
+      "destination": "/pl/documents/pretenziya-tovar-nalezhnoi-yakosti",
+      "type": 301
+    },
+    {
+      "source": "/pl/documents/pretenziya-shchodo-tovaru/",
+      "destination": "/pl/documents/pretenziya-tovar-nalezhnoi-yakosti/",
+      "type": 301
+    },
+    {
+      "source": "/documents/pretenziya-shchodo-tovaru",
+      "destination": "/uk/documents/pretenziya-tovar-nalezhnoi-yakosti",
+      "type": 301
+    },
+    {
+      "source": "/documents/pretenziya-shchodo-tovaru/",
+      "destination": "/uk/documents/pretenziya-tovar-nalezhnoi-yakosti/",
+      "type": 301
+    },
+    {
+      "source": "/uk/tools/workdays",
+      "destination": "/uk/tools/ua-calendar",
+      "type": 301
+    },
+    {
+      "source": "/uk/tools/workdays/",
+      "destination": "/uk/tools/ua-calendar/",
+      "type": 301
+    },
+    {
+      "source": "/en/tools/workdays",
+      "destination": "/en/tools/ua-calendar",
+      "type": 301
+    },
+    {
+      "source": "/en/tools/workdays/",
+      "destination": "/en/tools/ua-calendar/",
+      "type": 301
+    },
+    {
+      "source": "/pl/tools/workdays",
+      "destination": "/pl/tools/ua-calendar",
+      "type": 301
+    },
+    {
+      "source": "/pl/tools/workdays/",
+      "destination": "/pl/tools/ua-calendar/",
+      "type": 301
+    },
+    {
+      "source": "/documents/:slug",
+      "destination": "/uk/documents/:slug",
+      "type": 302
+    },
+    {
+      "source": "/tools",
+      "destination": "/uk/tools/",
+      "type": 302
+    },
+    {
+      "source": "/tools/:slug",
+      "destination": "/uk/tools/:slug",
+      "type": 302
+    }
+  ]
+}

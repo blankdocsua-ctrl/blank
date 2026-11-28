@@ -1,0 +1,141 @@
+import { todayIso } from "@/lib/documents";
+
+function shift(days: number): string {
+  const base = new Date(`${todayIso()}T12:00:00Z`);
+  base.setUTCDate(base.getUTCDate() + days);
+  return base.toISOString().slice(0, 10);
+}
+
+/** Реалістичні приклади для кожної форми — без lorem ipsum і вигаданих «Іванів». */
+export const DOCUMENT_EXAMPLES: Record<string, Record<string, string>> = {
+  "rozpyska-otrymannya-koshtiv": {
+    city: "Київ",
+    date: todayIso(),
+    debtorName: "Ковальчук Олена Петрівна",
+    debtorPassport: "ID-картка № 012345678, видана 14.03.2019",
+    debtorAddress: "м. Київ, вул. Антоновича, 24, кв. 7",
+    lenderName: "Мельника Андрія Васильовича",
+    lenderPassport: "ID-картка № 987654321, видана 22.09.2020",
+    lenderAddress: "м. Київ, вул. Січових Стрільців, 18, кв. 3",
+    amount: "25000",
+    dueDate: shift(30),
+  },
+  "rozpyska-povernennya-borgu": {
+    city: "Київ",
+    date: todayIso(),
+    lenderName: "Мельник Андрій Васильович",
+    debtorName: "Ковальчук Олени Петрівни",
+    amount: "25000",
+    originalReceiptDate: shift(-45),
+    debtDocument: "returned",
+    reason: "",
+  },
+  "zayava-na-vidpustku": {
+    company: "ТОВ «Лінія Росту»",
+    managerName: "Гриценко Ірині Миколаївні",
+    applicantPosition: "HR-менеджера",
+    applicantName: "Ковальчук Олени Петрівни",
+    days: "14",
+    startDate: shift(10),
+    endDate: shift(23),
+    vacationYear: "2026–2027",
+  },
+  "zayava-vidpustka-za-vlasnyi-rakhunok": {
+    company: "ТОВ «Лінія Росту»",
+    managerName: "Гриценко Ірині Миколаївні",
+    applicantPosition: "HR-менеджера",
+    applicantName: "Ковальчук Олени Петрівни",
+    days: "5",
+    startDate: shift(5),
+    endDate: shift(9),
+    reason: "family",
+  },
+  "zayava-pro-zvilnennya": {
+    company: "ТОВ «Лінія Росту»",
+    managerName: "Гриценко Ірині Миколаївні",
+    applicantPosition: "HR-менеджера",
+    applicantName: "Ковальчук Олени Петрівни",
+    dismissalDate: shift(14),
+  },
+  "poyasnyuvalna-zapyska": {
+    company: "ТОВ «Лінія Росту»",
+    managerName: "Гриценко Ірині Миколаївні",
+    applicantPosition: "HR-менеджера",
+    applicantName: "Ковальчук Олени Петрівни",
+    eventDate: shift(-2),
+    eventDescription: "Запізнення на робоче місце на 25 хвилин",
+    explanation: "Запізнення сталося через аварійне перекриття руху на вул. Антоновича. Я завчасно повідомила керівника в робочому чаті та відпрацювала час повністю. Надалі планую виходити з додатковим запасом часу.",
+  },
+  "zayava-na-pryjom-na-robotu": {
+    company: "ТОВ «Лінія Росту»",
+    managerName: "Гриценко Ірині Миколаївні",
+    applicantName: "Ковальчук Олени Петрівни",
+    position: "HR-менеджера",
+    startDate: shift(7),
+  },
+  "zayava-pro-perevedennya": {
+    company: "ТОВ «Лінія Росту»",
+    managerName: "Гриценко Ірині Миколаївні",
+    applicantName: "Ковальчук Олени Петрівни",
+    currentPosition: "HR-менеджера",
+    newPosition: "керівника відділу персоналу",
+    date: shift(7),
+  },
+  "akt-pryjomu-peredachi-kvartyry": {
+    city: "Київ",
+    date: todayIso(),
+    landlordName: "Шевченко Наталія Олегівна",
+    tenantName: "Ковальчук Олена Петрівна",
+    apartmentAddress: "м. Київ, вул. Велика Васильківська, 72, кв. 15",
+    condition: "задовільний",
+    electricityReading: "3487",
+    waterReading: "126",
+    gasReading: "894",
+    property: "Кухонний гарнітур, холодильник, плита, пральна машина, два ліжка, диван, шафа, стіл і чотири стільці",
+    defects: "Подряпина на дверцятах кухонної шафи та незначне потемніння на стіні за диваном",
+  },
+  "pretenziya-tovar-nalezhnoi-yakosti": {
+    sellerName: "ТОВ «Модний Дім»",
+    sellerCode: "43126789",
+    sellerAddress: "м. Київ, вул. Хрещатик, 44, магазин «Moda»",
+    buyerName: "Ковальчук Олени Петрівни",
+    buyerAddress: "м. Київ, вул. Антоновича, 24, кв. 7",
+    buyerPhone: "+380 (67) 123-45-67",
+    buyerEmail: "olena.kovalchuk@example.com",
+    product: "Жіноче пальто бежевого кольору, розмір 42, артикул 7842",
+    purchaseDate: shift(-7),
+    amount: "4200",
+    receiptDetails: "Фіскальний чек № 004578, картка Visa **** 4821",
+    reason: "size",
+    exchangeFor: "пальто того ж артикулу розміру 44",
+    refundMethod: "card",
+  },
+  "pretenziya-tovar-nenalezhnoi-yakosti": {
+    sellerName: "ТОВ «ТехноПлюс»",
+    sellerCode: "39876543",
+    sellerAddress: "м. Київ, вул. Борщагівська, 128, магазин «Techno»",
+    buyerName: "Ковальчук Олени Петрівни",
+    buyerAddress: "м. Київ, вул. Антоновича, 24, кв. 7",
+    buyerPhone: "+380 (67) 123-45-67",
+    buyerEmail: "olena.kovalchuk@example.com",
+    product: "Робот-пилосос Xiaomi Robot Vacuum S12, серійний номер 4A7B2190",
+    purchaseDate: shift(-25),
+    amount: "8990",
+    receiptDetails: "Фіскальний чек № 009214, картка Visa **** 4821",
+    defectDescription: "Після 10 днів роботи пристрій перестав тримати заряд: акумулятор розряджається за 5 хвилин, база не заряджає його до 100%. Недолік стабільно відтворюється.",
+    demand: "refund",
+    warrantyTerm: "24 місяці",
+  },
+  "zgoda-na-obrobku-personalnyh-danyh": {
+    subjectName: "Ковальчук Олена Петрівна",
+    owner: "ТОВ «Лінія Росту»",
+    ownerAddress: "м. Київ, вул. Антоновича, 24, оф. 12",
+    dataList: "прізвище, ім’я, по батькові; номер телефону; електронна пошта; адреса проживання; дані про освіту та досвід роботи",
+    purpose: "розгляд кандидатури на посаду HR-менеджера та ведення кадрового обліку в разі працевлаштування",
+    term: "до 31 грудня 2027 року або до моменту відкликання згоди",
+  },
+};
+
+export function exampleFor(slug: string): Record<string, string> {
+  return DOCUMENT_EXAMPLES[slug] ?? {};
+}
