@@ -8,7 +8,7 @@
     "start": "serve out",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
-    "deploy": "npm run verify:urls && wrangler pages deploy out --project-name=blank-ua",
+    "deploy": "npm run verify:urls && wrangler pages deploy out --project-name=blank-ua --branch=blank-ua --commit-dirty=true",
     "dev:admin": "wrangler pages dev out",
     "build:prod": "node scripts/build-prod.mjs",
     "verify:urls": "node scripts/verify-urls.mjs"

@@ -29,3 +29,6 @@ pnpm-debug.log*
 /_shots
 /tmp-*.log
 /AGENTS.md
+
+# Знімки перевірки живої версії
+/_live-shots
