@@ -1,4 +1,4 @@
-import { isFieldVisible, todayIso, type DocumentDefinition } from "@/lib/documents";
+import { isFieldVisible, PAST_ONLY_DOC_DATE, todayIso, type DocumentDefinition } from "@/lib/documents";
 import { daysBetweenIso, inclusiveDays, isValidIsoDate } from "@/lib/date";
 import { parseAmount } from "@/lib/words";
 
@@ -46,6 +46,18 @@ export function validateDocument(
       continue;
     }
 
+    // Відносне обмеження: початок не пізніше кінця, купівля не пізніше дати документа.
+    if (field.type === "date" && field.notAfter) {
+      const later = field.notAfter.find((name) => {
+        const other = values[name] ?? "";
+        return isValidIsoDate(other) && isValidIsoDate(value) && value > other;
+      });
+      if (later) {
+        errors[field.name] = "dateTooLate";
+        continue;
+      }
+    }
+
     if (field.type === "money") {
       const amount = parseAmount(value);
       if (amount === null) errors[field.name] = "amountInvalid";
@@ -60,6 +72,12 @@ export function validateDocument(
         errors[field.name] = "positiveInteger";
       }
     }
+  }
+
+  // Власна дата претензії чи пояснювальної пишеться після події, тому майбутнє тут — помилка.
+  if (PAST_ONLY_DOC_DATE.has(doc.slug)) {
+    const own = values.date ?? "";
+    if (!errors.date && isValidIsoDate(own) && own > todayIso()) errors.date = "futureDate";
   }
 
   if (doc.dateRange) {

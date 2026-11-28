@@ -248,6 +248,7 @@ export function buildDocumentModel(
             values.company,
             values.managerName,
             values.applicantName,
+            values.applicantPosition,
           ),
           { kind: "title", text: "ЗАЯВА" },
           {
@@ -373,6 +374,9 @@ export function buildDocumentModel(
       const receipt = clean(values.receiptDetails);
       const email = clean(values.buyerEmail);
       const receiptNote = receipt ? ` (чек або інший документ: ${receipt})` : "";
+      const online = values.purchasedOnline === "yes";
+      const receivedDate = clean(values.receivedDate);
+      const receivedNote = online && receivedDate ? ` Товар отримано ${formatUADateProse(receivedDate)}.` : "";
       return {
         blocks: [
           {
@@ -391,7 +395,7 @@ export function buildDocumentModel(
           { kind: "title", text: "ПРЕТЕНЗІЯ" },
           {
             kind: "paragraph",
-            text: `${formatUADateProse(values.purchaseDate ?? "")} я придбав(ла) у вас товар: ${noTrailingDot(values.product)} вартістю ${sum.shown} грн${receiptNote}. Під час використання виявлено такі недоліки: ${noTrailingDot(values.defectDescription)}. Відповідно до ст.8 Закону України «Про захист прав споживачів» вимагаю ${demand} у встановлений законом строк.${receipt ? " Додаток: копія чека або іншого розрахункового документа." : ""}`,
+            text: `${formatUADateProse(values.purchaseDate ?? "")} я придбав(ла) у вас товар: ${noTrailingDot(values.product)} вартістю ${sum.shown} грн${receiptNote}.${receivedNote} Під час використання виявлено такі недоліки: ${noTrailingDot(values.defectDescription)}. Відповідно до ст.8 Закону України «Про захист прав споживачів» вимагаю ${demand} у встановлений законом строк.${receipt ? " Додаток: копія чека або іншого розрахункового документа." : ""}`,
           },
           {
             kind: "signatures",
@@ -416,7 +420,7 @@ export function buildDocumentModel(
           },
           {
             kind: "signatures",
-            items: [{ text: `${signatureDate()} ____________`, hint: "(підпис)" }],
+            items: [{ text: `${values.date ? formatUADate(values.date) : signatureDate()} ____________`, hint: "(підпис)" }],
           },
         ],
       };

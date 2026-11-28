@@ -1,0 +1,23 @@
+▲ Next.js 16.4.6 (Turbopack)
+- Local:         http://localhost:3111
+- Network:       http://192.168.0.180:3111
+✓ Ready in 722ms
+✓ Running next.config.ts took 77ms
+- Experiments (use with caution):
+  · optimizePackageImports
+
+✓ Generated AGENTS.md for AI agents. Set `agentRules: false` in next.config to disable.
+○ Compiling /[locale] ...
+Error: FORMATTING_ERROR: The intl string context variable "count" was not provided to the string "Знайдено: {count}"
+    at HomePage (app\[locale]\page.tsx:277:24)
+  275 |                 searchPlaceholder: t("catalog.searchPlaceholder"),
+  276 |                 all: t("catalog.all"),
+> 277 |                 found: t("catalog.found"),
+      |                        ^
+  278 |                 emptyTitle: t("catalog.emptyTitle"),
+  279 |                 emptyText: t("catalog.emptyText"),
+  280 |                 clear: t("catalog.clear"), {
+  code: 'FORMATTING_ERROR',
+  originalMessage: 'The intl string context variable "count" was not provided to the string "Знайдено: {count}"'
+}
+ GET /uk/ 200 in 1378ms (next.js: 261ms, generate-params: 632ms, application-code: 485ms)

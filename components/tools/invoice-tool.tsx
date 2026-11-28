@@ -305,7 +305,7 @@ export function InvoiceTool() {
             <input id="invoice-accent" type="color" value={invoice.accent} onChange={(event) => update((current) => ({ ...current, accent: event.target.value }))} className="h-9 w-12 cursor-pointer rounded-md border border-input bg-card p-1" aria-label={t("accent")} />
             <div className="flex flex-wrap gap-1.5">
               {["#0f766e", "#1d4ed8", "#9a5b13", "#a21b3f", "#6d28d9", "#0b1b33"].map((color) => (
-                <button key={color} type="button" aria-label={color} aria-pressed={invoice.accent === color} onClick={() => update((current) => ({ ...current, accent: color }))} className={cn("size-6 rounded-full border-2 transition-transform hover:scale-110", invoice.accent === color ? "border-ink" : "border-card")} style={{ backgroundColor: color }} />
+                <button key={color} type="button" aria-label={color} aria-pressed={invoice.accent === color} onClick={() => update((current) => ({ ...current, accent: color }))} className={cn("size-6 rounded-full border-2 transition-[border-color,box-shadow] hover:shadow-[0_0_0_2px_var(--secondary)]", invoice.accent === color ? "border-ink" : "border-card")} style={{ backgroundColor: color }} />
               ))}
             </div>
           </div>

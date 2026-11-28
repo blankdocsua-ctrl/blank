@@ -69,6 +69,7 @@ export const DOCUMENT_EXAMPLES: Record<string, Record<string, string>> = {
   "zayava-na-pryjom-na-robotu": {
     company: "ТОВ «Лінія Росту»",
     managerName: "Гриценко Ірині Миколаївні",
+    applicantPosition: "HR-менеджера",
     applicantName: "Ковальчук Олени Петрівни",
     position: "HR-менеджера",
     startDate: shift(7),
@@ -76,6 +77,7 @@ export const DOCUMENT_EXAMPLES: Record<string, Record<string, string>> = {
   "zayava-pro-perevedennya": {
     company: "ТОВ «Лінія Росту»",
     managerName: "Гриценко Ірині Миколаївні",
+    applicantPosition: "HR-менеджера",
     applicantName: "Ковальчук Олени Петрівни",
     currentPosition: "HR-менеджера",
     newPosition: "керівника відділу персоналу",
@@ -104,6 +106,8 @@ export const DOCUMENT_EXAMPLES: Record<string, Record<string, string>> = {
     buyerEmail: "olena.kovalchuk@example.com",
     product: "Жіноче пальто бежевого кольору, розмір 42, артикул 7842",
     purchaseDate: shift(-7),
+    purchasedOnline: "no",
+    receivedDate: "",
     amount: "4200",
     receiptDetails: "Фіскальний чек № 004578, картка Visa **** 4821",
     reason: "size",
@@ -120,6 +124,8 @@ export const DOCUMENT_EXAMPLES: Record<string, Record<string, string>> = {
     buyerEmail: "olena.kovalchuk@example.com",
     product: "Робот-пилосос Xiaomi Robot Vacuum S12, серійний номер 4A7B2190",
     purchaseDate: shift(-25),
+    purchasedOnline: "no",
+    receivedDate: "",
     amount: "8990",
     receiptDetails: "Фіскальний чек № 009214, картка Visa **** 4821",
     defectDescription: "Після 10 днів роботи пристрій перестав тримати заряд: акумулятор розряджається за 5 хвилин, база не заряджає його до 100%. Недолік стабільно відтворюється.",
@@ -133,6 +139,7 @@ export const DOCUMENT_EXAMPLES: Record<string, Record<string, string>> = {
     dataList: "прізвище, ім’я, по батькові; номер телефону; електронна пошта; адреса проживання; дані про освіту та досвід роботи",
     purpose: "розгляд кандидатури на посаду HR-менеджера та ведення кадрового обліку в разі працевлаштування",
     term: "до 31 грудня 2027 року або до моменту відкликання згоди",
+    date: todayIso(),
   },
 };
 

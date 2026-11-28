@@ -120,7 +120,7 @@ export function HeroPreview() {
         <div className="flex items-center justify-between gap-3 border-t border-border bg-surface/55 px-4 py-2.5 text-[8px] font-bold text-ink-muted">
           <span className="inline-flex items-center gap-1">
             <span className="relative flex size-1.5">
-              <span className="absolute inline-flex size-full animate-ping rounded-full bg-success opacity-50" />
+              <span className="absolute inline-flex size-full animate-ping rounded-full bg-success opacity-40 motion-reduce:hidden" />
               <span className="relative inline-flex size-1.5 rounded-full bg-success" />
             </span>
             {t("secure")}

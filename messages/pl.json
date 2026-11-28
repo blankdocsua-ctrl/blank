@@ -166,7 +166,8 @@
     "futureDate": "Data nie może być w przyszłości",
     "daysTooLarge": "Liczba dni nie może przekraczać zakresu kalendarzowego między datami. Sprawdź daty lub liczbę dni; dni świąteczne nie są wliczane.",
     "nameCaseHint": "Imiona i nazwiska nie odmieniają się automatycznie. Wpisz wymaganą formę ręcznie: „Do: Iwanenko I. I.”, „Od: Iwanenki I. I.”.",
-    "qualityWindowWarning": "Od daty odniesienia minęło ponad 14 dni. To ostrzeżenie, a nie błąd: PDF i DOCX nadal można wygenerować. Sprawdź, czy sprzedawca nie ustalił dłuższego terminu."
+    "qualityWindowWarning": "Od daty odniesienia minęło ponad 14 dni. To ostrzeżenie, a nie błąd: PDF i DOCX nadal można wygenerować. Sprawdź, czy sprzedawca nie ustalił dłuższego terminu.",
+    "dateTooLate": "Ta data jest późniejsza niż powiązana data. Sprawdź kolejność dat."
   },
   "Workspace": {
     "formTitle": "Wypełnij formularz",
@@ -613,6 +614,7 @@
       "fields": {
         "company": "Nazwa firmy",
         "managerName": "Imię i nazwisko kierownika (celownik)",
+        "applicantPosition": "Stanowisko wnioskodawcy (dopełniacz, opcjonalnie)",
         "applicantName": "Imię i nazwisko wnioskodawcy (dopełniacz)",
         "position": "Stanowisko (dopełniacz)",
         "startDate": "Data rozpoczęcia pracy"

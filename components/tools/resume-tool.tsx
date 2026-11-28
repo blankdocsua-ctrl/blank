@@ -575,7 +575,7 @@ export function ResumeTool() {
                   aria-label={color}
                   aria-pressed={resume.accent === color}
                   onClick={() => update((current) => ({ ...current, accent: color }))}
-                  className={cn("size-6 rounded-full border-2 transition-transform hover:scale-110", resume.accent === color ? "border-ink" : "border-card")}
+                  className={cn("size-6 rounded-full border-2 transition-[border-color,box-shadow] hover:shadow-[0_0_0_2px_var(--secondary)]", resume.accent === color ? "border-ink" : "border-card")}
                   style={{ backgroundColor: color }}
                 />
               ))}

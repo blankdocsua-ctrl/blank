@@ -166,7 +166,8 @@
     "futureDate": "The date cannot be in the future",
     "daysTooLarge": "The number of days cannot exceed the calendar span between the dates. Check the dates or the day count; public holidays are not counted.",
     "nameCaseHint": "Names are not inflected automatically. Enter the required form manually: “To: Ivanenko I. I.”, “From: Ivanenka I. I.”.",
-    "qualityWindowWarning": "More than 14 days since the reference date. This is a warning, not an error: PDF and DOCX can still be generated. Check whether the seller offers a longer period."
+    "qualityWindowWarning": "More than 14 days since the reference date. This is a warning, not an error: PDF and DOCX can still be generated. Check whether the seller offers a longer period.",
+    "dateTooLate": "This date is later than the related date. Check the order of dates."
   },
   "Workspace": {
     "formTitle": "Fill in the form",
@@ -613,6 +614,7 @@
       "fields": {
         "company": "Company name",
         "managerName": "Manager’s full name (dative case)",
+        "applicantPosition": "Applicant’s position (genitive, optional)",
         "applicantName": "Applicant’s full name (genitive case)",
         "position": "Position (genitive case)",
         "startDate": "Start date"

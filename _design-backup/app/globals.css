@@ -1,0 +1,631 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Папір та чорнило: теплий фон, холодні поверхні, глибокий navy. */
+  --background: #f4f0e6;
+  --paper: #f7f2e7;
+  --surface: #eef2f3;
+  --card: #fffdf8;
+  --card-foreground: #0b1b33;
+  --popover: #fffdf8;
+  --popover-foreground: #0b1b33;
+  --foreground: #0b1b33;
+  --ink: #0b1b33;
+  --ink-soft: #334155;
+  --ink-muted: #5b6577;
+  --muted: #e9e3d6;
+  --muted-foreground: #5b6577;
+  --primary: #0b1b33;
+  --primary-foreground: #fffdf8;
+  --secondary: #e8e2d4;
+  --secondary-foreground: #0b1b33;
+  --accent: #1d4ed8;
+  --accent-foreground: #ffffff;
+  --destructive: #a21b3f;
+  --destructive-foreground: #fff7f8;
+  --border: #d9d2c2;
+  --input: #c5bca9;
+  --ring: #1d4ed8;
+  --ring-soft: rgba(29, 78, 216, 0.18);
+
+  --finance: #0f766e;
+  --finance-soft: #dff3ee;
+  --finance-border: #a9d9cf;
+  --work: #1d4ed8;
+  --work-soft: #e4ecff;
+  --work-border: #b7c9f7;
+  --housing: #9a5b13;
+  --housing-soft: #f8ecd8;
+  --housing-border: #e6cda1;
+  --consumer: #a21b3f;
+  --consumer-soft: #f8e2e8;
+  --consumer-border: #e5b5c1;
+  --personal: #6d28d9;
+  --personal-soft: #eee6ff;
+  --personal-border: #cdb9f2;
+
+  --success: #0f6b4f;
+  --success-soft: #e0f3eb;
+  --warning: #8a5a14;
+  --warning-soft: #f8ecd8;
+  --warning-border: #e6cda1;
+  --danger: #a21b3f;
+  --danger-soft: #f8e2e8;
+  --info: #1d4ed8;
+  --info-soft: #e4ecff;
+
+  /* Кольори тексту згенерованого документа */
+  --doc-ink: #1b2432;
+  --doc-soft: #3f4a59;
+  --doc-muted: #5b6577;
+  --doc-hint: #5b6577;
+
+  /* Радіуси */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 18px;
+  --radius-2xl: 26px;
+
+  /* Тіні */
+  --shadow-soft: 0 1px 2px rgba(11, 27, 51, 0.04), 0 10px 30px -22px rgba(11, 27, 51, 0.18);
+  --shadow-lift: 0 2px 4px rgba(11, 27, 51, 0.05), 0 20px 44px -24px rgba(11, 27, 51, 0.28);
+  --shadow-paper: 0 1px 1px rgba(60, 47, 28, 0.08), 0 24px 60px -30px rgba(60, 47, 28, 0.42);
+
+  /* Шрифти */
+  --font-ui: var(--font-manrope), "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  /* Екранний перегляд документа: системний serif. PT Serif вбудовує лише PDF. */
+  --font-doc: Georgia, "Times New Roman", serif;
+  --font-mono: ui-monospace, "SFMono-Regular", "Cascadia Code", "Roboto Mono", monospace;
+}
+
+* {
+  border-color: var(--border);
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 6rem;
+  background: var(--background);
+}
+
+body {
+  min-height: 100svh;
+  isolation: isolate;
+  overflow-x: hidden;
+  background:
+    radial-gradient(1100px 600px at 82% -8%, rgba(29, 78, 216, 0.075), transparent 62%),
+    radial-gradient(800px 500px at -8% 18%, rgba(15, 118, 110, 0.065), transparent 60%),
+    var(--background);
+  color: var(--foreground);
+  font-family: var(--font-ui);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Дуже легке зерно паперу, без помітного шуму. */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  opacity: 0.16;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.35'/%3E%3C/svg%3E");
+  mix-blend-mode: multiply;
+}
+
+::selection {
+  background: rgba(29, 78, 216, 0.16);
+  color: var(--ink);
+}
+
+::-webkit-scrollbar {
+  width: 12px;
+  height: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--background);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c2b8a4;
+  border: 3px solid var(--background);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a39780;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #c2b8a4 var(--background);
+}
+
+:focus-visible:not([class*="focus-visible:ring"]) {
+  outline: 2px solid var(--ring);
+  outline-offset: 2px;
+}
+
+/* Єдиний легкий відгук на натискання: без transform/filter, щоб текст не розмивався. */
+:is(a, button, [role="button"], [role="switch"]):active:not(:disabled) {
+  opacity: 0.9;
+}
+
+/* Поля: помітний, але спокійний hover; error-стан не перекриваємо. */
+:is(input:not([type="checkbox"]):not([type="radio"]), textarea, [role="combobox"]):hover:not(:disabled):not([aria-invalid="true"]) {
+  border-color: var(--ink-muted);
+}
+
+a,
+button,
+input,
+textarea,
+select {
+  -webkit-tap-highlight-color: transparent;
+}
+
+@layer components {
+  .container-page {
+    @apply mx-auto w-full max-w-page px-5 sm:px-8 lg:px-10;
+  }
+
+  .section-space {
+    @apply py-16 sm:py-20 lg:py-24;
+  }
+
+  .eyebrow {
+    @apply inline-flex items-center gap-2 text-[10px] font-extrabold uppercase tracking-[0.18em] text-ink-muted;
+  }
+
+  .display-title {
+    @apply text-[2rem] font-extrabold leading-[1.08] tracking-[-0.035em] text-ink sm:text-5xl lg:text-[3.5rem];
+  }
+
+  .section-title {
+    @apply text-3xl font-extrabold leading-[1.12] tracking-[-0.03em] text-ink sm:text-4xl;
+  }
+
+  .lede {
+    @apply text-base leading-7 text-ink-soft sm:text-lg sm:leading-8;
+  }
+
+  .paper-panel {
+    @apply rounded-lg border border-border bg-card shadow-soft;
+  }
+
+  .hairline {
+    @apply h-px w-full bg-border;
+  }
+
+  .btn-link-arrow {
+    @apply inline-flex items-center gap-2 text-sm font-bold text-primary transition-colors hover:text-accent;
+  }
+
+  .doc-body {
+    font-family: var(--font-doc);
+    color: #142033;
+    font-size: 11.5pt;
+    line-height: 1.2;
+  }
+
+  .doc-title {
+    font-family: var(--font-doc);
+    font-size: 13.5pt;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    line-height: 1.2;
+  }
+
+  .doc-paragraph {
+    text-align: justify;
+    hyphens: auto;
+    overflow-wrap: anywhere;
+  }
+
+  .a4-paper {
+    container-type: inline-size;
+    position: relative;
+    width: 794px;
+    height: 1123px;
+    flex: none;
+    background: #fffefb;
+    border: 1px solid #e5ddce;
+    box-shadow: var(--shadow-paper);
+    padding: 75.6px;
+  }
+
+  .a4-paper::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    box-shadow: inset 0 0 60px rgba(104, 83, 49, 0.035);
+  }
+
+  /* Порожня форма: підкреслення не розтягуються і не «пливуть» по ширині. */
+  .a4-paper.is-pristine .doc-body {
+    white-space: pre-wrap;
+  }
+
+  .a4-paper.is-pristine .doc-paragraph {
+    text-align: left;
+    hyphens: none;
+  }
+
+  .a4-paper .doc-signatures {
+    break-inside: avoid;
+  }
+}
+
+[data-category="finance"] {
+  --cat: var(--finance);
+  --cat-soft: var(--finance-soft);
+  --cat-border: var(--finance-border);
+}
+[data-category="work"] {
+  --cat: var(--work);
+  --cat-soft: var(--work-soft);
+  --cat-border: var(--work-border);
+}
+[data-category="housing"] {
+  --cat: var(--housing);
+  --cat-soft: var(--housing-soft);
+  --cat-border: var(--housing-border);
+}
+[data-category="consumer"] {
+  --cat: var(--consumer);
+  --cat-soft: var(--consumer-soft);
+  --cat-border: var(--consumer-border);
+}
+[data-category="personal"] {
+  --cat: var(--personal);
+  --cat-soft: var(--personal-soft);
+  --cat-border: var(--personal-border);
+}
+
+.cat-text {
+  color: var(--cat);
+}
+.cat-bg {
+  background-color: var(--cat-soft);
+}
+.cat-border {
+  border-color: var(--cat-border);
+}
+.cat-dot {
+  background-color: var(--cat);
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition:
+    opacity 500ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 500ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+.typing-cursor::after {
+  content: "";
+  display: inline-block;
+  width: 1px;
+  height: 1.1em;
+  margin-left: 2px;
+  vertical-align: -0.15em;
+  background: currentColor;
+  animation: cursor-blink 1s steps(1) infinite;
+}
+
+.header-blur {
+  background: rgba(247, 243, 234, 0.86);
+  backdrop-filter: blur(16px) saturate(130%);
+  -webkit-backdrop-filter: blur(16px) saturate(130%);
+}
+
+/* Багатошарова mesh-заливка героя з повільним дрейфом світла. */
+.hero-mesh {
+  background:
+    radial-gradient(ellipse 58% 78% at 14% 18%, rgba(29, 78, 216, 0.14), transparent 62%),
+    radial-gradient(ellipse 52% 64% at 82% 8%, rgba(15, 118, 110, 0.12), transparent 62%),
+    radial-gradient(ellipse 60% 62% at 72% 84%, rgba(154, 91, 19, 0.1), transparent 66%),
+    linear-gradient(135deg, rgba(255, 253, 248, 0.68), transparent 62%);
+  background-size: 130% 130%, 120% 120%, 130% 130%, 100% 100%;
+  animation: mesh-drift 24s ease-in-out infinite alternate;
+}
+
+.hero-mesh::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(11, 27, 51, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(11, 27, 51, 0.035) 1px, transparent 1px);
+  background-size: 34px 34px;
+  mask-image: radial-gradient(ellipse at 50% 45%, black 0%, transparent 72%);
+  -webkit-mask-image: radial-gradient(ellipse at 50% 45%, black 0%, transparent 72%);
+}
+
+.hero-glow {
+  background: radial-gradient(circle, rgba(29, 78, 216, 0.16), transparent 66%);
+  animation: light-drift 15s ease-in-out infinite alternate;
+}
+
+.paper-lines {
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent 0,
+    transparent 27px,
+    rgba(11, 27, 51, 0.06) 28px
+  );
+}
+
+.signature-line {
+  border-top: 1px solid #59625b;
+  min-width: 2.5rem;
+}
+
+@keyframes mesh-drift {
+  from {
+    background-position: 0% 0%, 100% 0%, 60% 100%, 0 0;
+  }
+  to {
+    background-position: 12% 8%, 88% 12%, 52% 92%, 0 0;
+  }
+}
+
+@keyframes light-drift {
+  from {
+    transform: translate3d(0, 0, 0) scale(1);
+    opacity: 0.8;
+  }
+  to {
+    transform: translate3d(-26px, 20px, 0) scale(1.06);
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+  .hero-mesh,
+  .hero-glow {
+    animation: none;
+  }
+}
+
+@media print {
+  @page {
+    size: A4;
+    margin: 20mm;
+  }
+
+  html,
+  body {
+    min-height: 0 !important;
+    background: #fff !important;
+  }
+
+  body {
+    display: block !important;
+  }
+
+  body::before {
+    display: none !important;
+  }
+
+  body *:not(.print-root):not(.print-root *):not(:has(.print-root)) {
+    display: none !important;
+  }
+
+  main,
+  main *:has(.print-root) {
+    display: block !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: transparent !important;
+    border: 0 !important;
+    box-shadow: none !important;
+  }
+
+  .print-root {
+    display: block !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .print-root .a4-paper {
+    width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    aspect-ratio: auto !important;
+    padding: 0 !important;
+    border: 0 !important;
+    box-shadow: none !important;
+    background: #fff !important;
+  }
+
+  .print-root .a4-paper::after {
+    display: none !important;
+  }
+
+  .print-root .doc-body {
+    font-size: 12pt !important;
+    line-height: 1.38 !important;
+  }
+
+  .print-root .doc-title {
+    font-size: 14pt !important;
+  }
+
+  .print-root .doc-paragraph {
+    text-align: justify !important;
+  }
+
+  /* Підпис не відривається від останнього абзацу й не висітиме сам. */
+  .print-root .doc-signatures {
+    break-inside: avoid !important;
+    break-before: avoid !important;
+  }
+
+  .print-root .doc-paragraph:has(+ .doc-signatures) {
+    break-after: avoid !important;
+  }
+
+  /* Порожній бланк друкується з фіксованими підкресленнями. */
+  .print-root .a4-paper.is-pristine .doc-body {
+    white-space: pre-wrap !important;
+  }
+
+  .print-root .a4-paper.is-pristine .doc-paragraph {
+    text-align: left !important;
+    hyphens: none !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+}
+
+/* Прев'ю документа: внутрішній скрол і підсвітка зміненого фрагмента. */
+.doc-measure {
+  position: fixed;
+  left: -10000px;
+  top: 0;
+  width: 794px;
+  visibility: hidden;
+  pointer-events: none;
+  z-index: -1;
+}
+
+.preview-control {
+  display: inline-flex;
+  height: 28px;
+  min-width: 28px;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  border-radius: 6px;
+  border: 1px solid transparent;
+  color: var(--ink-soft);
+  transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease;
+}
+
+.preview-control:hover:not(:disabled) {
+  border-color: var(--border);
+  background: var(--secondary);
+  color: var(--ink);
+}
+
+.preview-control.is-active {
+  border-color: var(--border);
+  background: var(--secondary);
+  color: var(--ink);
+}
+
+.doc-preview-scroll {
+  overscroll-behavior: contain;
+  scrollbar-color: #c2b8a4 var(--background);
+}
+
+.doc-preview-scroll::-webkit-scrollbar-track {
+  background: var(--secondary);
+}
+
+.doc-preview-scroll::-webkit-scrollbar-thumb {
+  background: #c2b8a4;
+  border-color: var(--secondary);
+}
+
+.doc-fragment-flash {
+  animation: doc-flash 620ms ease-out;
+  border-radius: 2px;
+}
+
+@keyframes doc-flash {
+  0%, 45% { background-color: color-mix(in srgb, var(--warning) 34%, transparent); box-shadow: 0 0 0 3px color-mix(in srgb, var(--warning) 26%, transparent); }
+  100% { background-color: transparent; box-shadow: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .doc-fragment-flash { animation: none; }
+  .doc-preview-scroll { scroll-behavior: auto; }
+}
+
+/* Повзунки інструментів: колір береться з акценту категорії. */
+.tool-range {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 999px;
+  background: var(--secondary);
+  cursor: pointer;
+}
+
+.tool-range::-webkit-slider-runnable-track {
+  height: 6px;
+  border-radius: 999px;
+  background: var(--secondary);
+}
+
+.tool-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  margin-top: -6px;
+  border: 3px solid var(--card);
+  border-radius: 999px;
+  background: var(--tool-accent, var(--primary));
+  box-shadow: 0 0 0 1px var(--tool-border, var(--border));
+}
+
+.tool-range::-moz-range-track {
+  height: 6px;
+  border-radius: 999px;
+  background: var(--secondary);
+}
+
+.tool-range::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  border: 3px solid var(--card);
+  border-radius: 999px;
+  background: var(--tool-accent, var(--primary));
+  box-shadow: 0 0 0 1px var(--tool-border, var(--border));
+}
+
+input[type="color"]::-webkit-color-swatch-wrapper {
+  padding: 0;
+}
+
+input[type="color"]::-webkit-color-swatch {
+  border: 0;
+  border-radius: 3px;
+}
+
+body.search-open {
+  overflow: hidden;
+}

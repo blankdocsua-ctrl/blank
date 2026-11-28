@@ -1,0 +1,400 @@
+ UPDATE  The latest version of `serve` is 14.2.8
+ INFO  Accepting connections at http://localhost:4173
+ HTTP  28.11.2026 14:04:01 ::1 GET /uk/
+ HTTP  28.11.2026 14:04:01 ::1 Returned 200 in 20 ms
+ HTTP  28.11.2026 14:04:46 ::1 GET /uk/
+ HTTP  28.11.2026 14:04:46 ::1 Returned 200 in 4 ms
+ HTTP  28.11.2026 14:04:46 ::1 GET /_next/static/media/276a8f4fe816cb6b-s.p.2v2sz4qlut9s1.woff2
+ HTTP  28.11.2026 14:04:46 ::1 GET /_next/static/media/82450a180bcad83c-s.p.0p-wng2nn8o-p.woff2
+ HTTP  28.11.2026 14:04:46 ::1 GET /_next/static/chunks/25p20bvgbcl7_.css
+ HTTP  28.11.2026 14:04:46 ::1 GET /_next/static/media/fbb7028efdf70529-s.p.1_0gbi-gsbqmd.woff2
+ HTTP  28.11.2026 14:04:46 ::1 GET /_next/static/chunks/310vm2bl3xxpt.js
+ HTTP  28.11.2026 14:04:46 ::1 GET /_next/static/chunks/2whg2n5r_t_s1.js
+ HTTP  28.11.2026 14:04:46 ::1 Returned 200 in 14 ms
+ HTTP  28.11.2026 14:04:46 ::1 Returned 200 in 13 ms
+ HTTP  28.11.2026 14:04:46 ::1 Returned 200 in 11 ms
+ HTTP  28.11.2026 14:04:46 ::1 Returned 200 in 12 ms
+ HTTP  28.11.2026 14:04:46 ::1 Returned 200 in 10 ms
+ HTTP  28.11.2026 14:04:46 ::1 Returned 200 in 9 ms
+ HTTP  28.11.2026 14:04:46 ::1 GET /manifest.webmanifest
+ HTTP  28.11.2026 14:04:46 ::1 GET /_next/static/chunks/04ec-xp3qpgl-.js
+ HTTP  28.11.2026 14:04:46 ::1 GET /_next/static/chunks/1wt7al7iiuzbs.js
+ HTTP  28.11.2026 14:04:46 ::1 GET /_next/static/chunks/turbopack-2u1d16houkiyo.js
+ HTTP  28.11.2026 14:04:46 ::1 Returned 200 in 16 ms
+ HTTP  28.11.2026 14:04:46 ::1 Returned 200 in 11 ms
+ HTTP  28.11.2026 14:04:46 ::1 Returned 200 in 17 ms
+ HTTP  28.11.2026 14:04:46 ::1 Returned 200 in 14 ms
+ HTTP  28.11.2026 14:04:46 ::1 GET /_next/static/chunks/3qfy96eoyh-ek.js
+ HTTP  28.11.2026 14:04:46 ::1 GET /_next/static/chunks/29epkmv9nudj2.js
+ HTTP  28.11.2026 14:04:46 ::1 GET /_next/static/chunks/3qrlz-kj6dwoy.js
+ HTTP  28.11.2026 14:04:46 ::1 GET /_next/static/chunks/1dm0_bh36yfvt.js
+ HTTP  28.11.2026 14:04:46 ::1 Returned 200 in 21 ms
+ HTTP  28.11.2026 14:04:46 ::1 Returned 200 in 19 ms
+ HTTP  28.11.2026 14:04:46 ::1 Returned 200 in 14 ms
+ HTTP  28.11.2026 14:04:46 ::1 Returned 200 in 7 ms
+ HTTP  28.11.2026 14:04:46 ::1 GET /_next/static/chunks/1k5scqv_wjhxo.js
+ HTTP  28.11.2026 14:04:46 ::1 GET /_next/static/chunks/301g6ivuwrqtt.js
+ HTTP  28.11.2026 14:04:46 ::1 GET /_next/static/chunks/2pxi_j83r8-ms.js
+ HTTP  28.11.2026 14:04:46 ::1 GET /_next/static/chunks/3gkup87uiy3jl.js
+ HTTP  28.11.2026 14:04:46 ::1 GET /_next/static/chunks/03eezyu6t5o_g.js
+ HTTP  28.11.2026 14:04:46 ::1 Returned 200 in 13 ms
+ HTTP  28.11.2026 14:04:46 ::1 Returned 200 in 13 ms
+ HTTP  28.11.2026 14:04:46 ::1 Returned 200 in 8 ms
+ HTTP  28.11.2026 14:04:46 ::1 Returned 200 in 8 ms
+ HTTP  28.11.2026 14:04:46 ::1 Returned 200 in 5 ms
+ HTTP  28.11.2026 14:04:46 ::1 GET /icon.svg
+ HTTP  28.11.2026 14:04:46 ::1 Returned 200 in 3 ms
+ HTTP  28.11.2026 14:04:46 ::1 GET /icon.svg
+ HTTP  28.11.2026 14:04:46 ::1 Returned 304 in 2 ms
+ HTTP  28.11.2026 14:04:46 ::1 HEAD /uk/
+ HTTP  28.11.2026 14:04:46 ::1 HEAD /uk/tools/
+ HTTP  28.11.2026 14:04:46 ::1 Returned 304 in 3 ms
+ HTTP  28.11.2026 14:04:46 ::1 Returned 200 in 4 ms
+ HTTP  28.11.2026 14:04:46 ::1 GET /icon.svg
+ HTTP  28.11.2026 14:04:46 ::1 Returned 304 in 2 ms
+ HTTP  28.11.2026 14:04:46 ::1 GET /uk/__next._tree.txt?_rsc=c61J-nmkLibWFzYQ
+ HTTP  28.11.2026 14:04:46 ::1 GET /uk/tools/__next._tree.txt?_rsc=c61J-nmkLibWFzYQ
+ HTTP  28.11.2026 14:04:46 ::1 Returned 200 in 6 ms
+ HTTP  28.11.2026 14:04:46 ::1 Returned 200 in 4 ms
+ HTTP  28.11.2026 14:04:46 ::1 GET /uk/__next.$d$locale.txt?_rsc=I9HCfLzFgIKkZFGQ
+ HTTP  28.11.2026 14:04:46 ::1 Returned 200 in 3 ms
+ HTTP  28.11.2026 14:04:46 ::1 GET /uk/__next.$d$locale.__PAGE__.txt?_rsc=xqfqeQT0ZpHQieb8
+ HTTP  28.11.2026 14:04:46 ::1 GET /uk/tools/__next.$d$locale.tools.__PAGE__.txt?_rsc=B0BY0lfvRtHoPaIN
+ HTTP  28.11.2026 14:04:46 ::1 Returned 404 in 7 ms
+ HTTP  28.11.2026 14:04:46 ::1 Returned 404 in 5 ms
+ HTTP  28.11.2026 14:04:47 ::1 GET /uk/
+ HTTP  28.11.2026 14:04:47 ::1 Returned 200 in 2 ms
+ HTTP  28.11.2026 14:04:47 ::1 GET /_next/static/media/276a8f4fe816cb6b-s.p.2v2sz4qlut9s1.woff2
+ HTTP  28.11.2026 14:04:47 ::1 GET /_next/static/media/82450a180bcad83c-s.p.0p-wng2nn8o-p.woff2
+ HTTP  28.11.2026 14:04:47 ::1 GET /_next/static/chunks/25p20bvgbcl7_.css
+ HTTP  28.11.2026 14:04:47 ::1 GET /_next/static/media/fbb7028efdf70529-s.p.1_0gbi-gsbqmd.woff2
+ HTTP  28.11.2026 14:04:47 ::1 Returned 200 in 5 ms
+ HTTP  28.11.2026 14:04:47 ::1 Returned 200 in 3 ms
+ HTTP  28.11.2026 14:04:47 ::1 Returned 200 in 2 ms
+ HTTP  28.11.2026 14:04:47 ::1 GET /_next/static/chunks/310vm2bl3xxpt.js
+ HTTP  28.11.2026 14:04:47 ::1 Returned 200 in 4 ms
+ HTTP  28.11.2026 14:04:47 ::1 GET /_next/static/chunks/2whg2n5r_t_s1.js
+ HTTP  28.11.2026 14:04:47 ::1 Returned 200 in 2 ms
+ HTTP  28.11.2026 14:04:47 ::1 Returned 200 in 3 ms
+ HTTP  28.11.2026 14:04:47 ::1 GET /manifest.webmanifest
+ HTTP  28.11.2026 14:04:47 ::1 GET /_next/static/chunks/04ec-xp3qpgl-.js
+ HTTP  28.11.2026 14:04:47 ::1 Returned 200 in 2 ms
+ HTTP  28.11.2026 14:04:47 ::1 Returned 200 in 1 ms
+ HTTP  28.11.2026 14:04:47 ::1 GET /_next/static/chunks/1wt7al7iiuzbs.js
+ HTTP  28.11.2026 14:04:47 ::1 GET /_next/static/chunks/turbopack-2u1d16houkiyo.js
+ HTTP  28.11.2026 14:04:47 ::1 GET /_next/static/chunks/3qfy96eoyh-ek.js
+ HTTP  28.11.2026 14:04:47 ::1 Returned 200 in 3 ms
+ HTTP  28.11.2026 14:04:47 ::1 Returned 200 in 3 ms
+ HTTP  28.11.2026 14:04:47 ::1 GET /_next/static/chunks/29epkmv9nudj2.js
+ HTTP  28.11.2026 14:04:47 ::1 GET /_next/static/chunks/3qrlz-kj6dwoy.js
+ HTTP  28.11.2026 14:04:47 ::1 Returned 200 in 4 ms
+ HTTP  28.11.2026 14:04:47 ::1 Returned 200 in 2 ms
+ HTTP  28.11.2026 14:04:47 ::1 Returned 200 in 3 ms
+ HTTP  28.11.2026 14:04:47 ::1 GET /_next/static/chunks/1dm0_bh36yfvt.js
+ HTTP  28.11.2026 14:04:47 ::1 GET /_next/static/chunks/1k5scqv_wjhxo.js
+ HTTP  28.11.2026 14:04:47 ::1 Returned 200 in 3 ms
+ HTTP  28.11.2026 14:04:47 ::1 GET /_next/static/chunks/301g6ivuwrqtt.js
+ HTTP  28.11.2026 14:04:47 ::1 Returned 200 in 3 ms
+ HTTP  28.11.2026 14:04:47 ::1 Returned 200 in 1 ms
+ HTTP  28.11.2026 14:04:47 ::1 GET /_next/static/chunks/2pxi_j83r8-ms.js
+ HTTP  28.11.2026 14:04:47 ::1 Returned 200 in 1 ms
+ HTTP  28.11.2026 14:04:47 ::1 GET /_next/static/chunks/3gkup87uiy3jl.js
+ HTTP  28.11.2026 14:04:47 ::1 Returned 200 in 2 ms
+ HTTP  28.11.2026 14:04:47 ::1 GET /_next/static/chunks/03eezyu6t5o_g.js
+ HTTP  28.11.2026 14:04:47 ::1 Returned 200 in 2 ms
+ HTTP  28.11.2026 14:04:48 ::1 GET /icon.svg
+ HTTP  28.11.2026 14:04:48 ::1 Returned 200 in 1 ms
+ HTTP  28.11.2026 14:04:48 ::1 GET /icon.svg
+ HTTP  28.11.2026 14:04:48 ::1 Returned 304 in 1 ms
+ HTTP  28.11.2026 14:04:48 ::1 GET /icon.svg
+ HTTP  28.11.2026 14:04:48 ::1 Returned 304 in 1 ms
+ HTTP  28.11.2026 14:04:48 ::1 HEAD /uk/
+ HTTP  28.11.2026 14:04:48 ::1 HEAD /uk/tools/
+ HTTP  28.11.2026 14:04:48 ::1 Returned 304 in 2 ms
+ HTTP  28.11.2026 14:04:48 ::1 Returned 200 in 2 ms
+ HTTP  28.11.2026 14:04:48 ::1 GET /uk/__next._tree.txt?_rsc=c61J-nmkLibWFzYQ
+ HTTP  28.11.2026 14:04:48 ::1 GET /uk/tools/__next._tree.txt?_rsc=c61J-nmkLibWFzYQ
+ HTTP  28.11.2026 14:04:48 ::1 Returned 200 in 2 ms
+ HTTP  28.11.2026 14:04:48 ::1 Returned 200 in 1 ms
+ HTTP  28.11.2026 14:04:48 ::1 GET /uk/__next.$d$locale.txt?_rsc=I9HCfLzFgIKkZFGQ
+ HTTP  28.11.2026 14:04:48 ::1 GET /uk/__next.$d$locale.__PAGE__.txt?_rsc=xqfqeQT0ZpHQieb8
+ HTTP  28.11.2026 14:04:48 ::1 Returned 200 in 1 ms
+ HTTP  28.11.2026 14:04:48 ::1 Returned 404 in 2 ms
+ HTTP  28.11.2026 14:04:48 ::1 GET /uk/tools/__next.$d$locale.tools.__PAGE__.txt?_rsc=B0BY0lfvRtHoPaIN
+ HTTP  28.11.2026 14:04:48 ::1 Returned 404 in 2 ms
+ HTTP  28.11.2026 14:04:49 ::1 GET /uk/
+ HTTP  28.11.2026 14:04:49 ::1 Returned 200 in 1 ms
+ HTTP  28.11.2026 14:04:49 ::1 GET /_next/static/media/276a8f4fe816cb6b-s.p.2v2sz4qlut9s1.woff2
+ HTTP  28.11.2026 14:04:49 ::1 Returned 200 in 2 ms
+ HTTP  28.11.2026 14:04:49 ::1 GET /_next/static/media/82450a180bcad83c-s.p.0p-wng2nn8o-p.woff2
+ HTTP  28.11.2026 14:04:49 ::1 GET /_next/static/media/fbb7028efdf70529-s.p.1_0gbi-gsbqmd.woff2
+ HTTP  28.11.2026 14:04:49 ::1 Returned 200 in 3 ms
+ HTTP  28.11.2026 14:04:49 ::1 Returned 200 in 3 ms
+ HTTP  28.11.2026 14:04:49 ::1 GET /_next/static/chunks/25p20bvgbcl7_.css
+ HTTP  28.11.2026 14:04:49 ::1 Returned 200 in 2 ms
+ HTTP  28.11.2026 14:04:49 ::1 GET /_next/static/chunks/310vm2bl3xxpt.js
+ HTTP  28.11.2026 14:04:49 ::1 GET /_next/static/chunks/2whg2n5r_t_s1.js
+ HTTP  28.11.2026 14:04:49 ::1 GET /_next/static/chunks/04ec-xp3qpgl-.js
+ HTTP  28.11.2026 14:04:49 ::1 Returned 200 in 3 ms
+ HTTP  28.11.2026 14:04:49 ::1 Returned 200 in 2 ms
+ HTTP  28.11.2026 14:04:49 ::1 GET /_next/static/chunks/1wt7al7iiuzbs.js
+ HTTP  28.11.2026 14:04:49 ::1 Returned 200 in 3 ms
+ HTTP  28.11.2026 14:04:49 ::1 GET /_next/static/chunks/turbopack-2u1d16houkiyo.js
+ HTTP  28.11.2026 14:04:49 ::1 GET /_next/static/chunks/3qfy96eoyh-ek.js
+ HTTP  28.11.2026 14:04:49 ::1 Returned 200 in 3 ms
+ HTTP  28.11.2026 14:04:49 ::1 Returned 200 in 3 ms
+ HTTP  28.11.2026 14:04:49 ::1 Returned 200 in 2 ms
+ HTTP  28.11.2026 14:04:49 ::1 GET /manifest.webmanifest
+ HTTP  28.11.2026 14:04:49 ::1 Returned 200 in 1 ms
+ HTTP  28.11.2026 14:04:49 ::1 GET /_next/static/chunks/29epkmv9nudj2.js
+ HTTP  28.11.2026 14:04:49 ::1 GET /_next/static/chunks/3qrlz-kj6dwoy.js
+ HTTP  28.11.2026 14:04:49 ::1 Returned 200 in 6 ms
+ HTTP  28.11.2026 14:04:49 ::1 GET /_next/static/chunks/1dm0_bh36yfvt.js
+ HTTP  28.11.2026 14:04:49 ::1 GET /_next/static/chunks/1k5scqv_wjhxo.js
+ HTTP  28.11.2026 14:04:49 ::1 Returned 200 in 7 ms
+ HTTP  28.11.2026 14:04:49 ::1 Returned 200 in 4 ms
+ HTTP  28.11.2026 14:04:49 ::1 Returned 200 in 6 ms
+ HTTP  28.11.2026 14:04:49 ::1 GET /_next/static/chunks/301g6ivuwrqtt.js
+ HTTP  28.11.2026 14:04:49 ::1 Returned 200 in 2 ms
+ HTTP  28.11.2026 14:04:49 ::1 GET /_next/static/chunks/2pxi_j83r8-ms.js
+ HTTP  28.11.2026 14:04:49 ::1 GET /_next/static/chunks/3gkup87uiy3jl.js
+ HTTP  28.11.2026 14:04:49 ::1 Returned 200 in 3 ms
+ HTTP  28.11.2026 14:04:49 ::1 GET /_next/static/chunks/03eezyu6t5o_g.js
+ HTTP  28.11.2026 14:04:49 ::1 Returned 200 in 3 ms
+ HTTP  28.11.2026 14:04:49 ::1 Returned 200 in 2 ms
+ HTTP  28.11.2026 14:04:49 ::1 GET /icon.svg
+ HTTP  28.11.2026 14:04:49 ::1 Returned 200 in 1 ms
+ HTTP  28.11.2026 14:04:49 ::1 GET /icon.svg
+ HTTP  28.11.2026 14:04:49 ::1 Returned 304 in 1 ms
+ HTTP  28.11.2026 14:04:49 ::1 GET /icon.svg
+ HTTP  28.11.2026 14:04:49 ::1 Returned 304 in 1 ms
+ HTTP  28.11.2026 14:04:49 ::1 HEAD /uk/
+ HTTP  28.11.2026 14:04:49 ::1 HEAD /uk/tools/
+ HTTP  28.11.2026 14:04:49 ::1 Returned 304 in 2 ms
+ HTTP  28.11.2026 14:04:49 ::1 HEAD /uk/drafts/
+ HTTP  28.11.2026 14:04:49 ::1 Returned 200 in 3 ms
+ HTTP  28.11.2026 14:04:49 ::1 GET /uk/__next._tree.txt?_rsc=c61J-nmkLibWFzYQ
+ HTTP  28.11.2026 14:04:49 ::1 Returned 200 in 1 ms
+ HTTP  28.11.2026 14:04:49 ::1 Returned 200 in 4 ms
+ HTTP  28.11.2026 14:04:49 ::1 GET /uk/tools/__next._tree.txt?_rsc=c61J-nmkLibWFzYQ
+ HTTP  28.11.2026 14:04:49 ::1 Returned 200 in 2 ms
+ HTTP  28.11.2026 14:04:49 ::1 GET /uk/drafts/__next._tree.txt?_rsc=c61J-nmkLibWFzYQ
+ HTTP  28.11.2026 14:04:49 ::1 Returned 200 in 3 ms
+ HTTP  28.11.2026 14:04:49 ::1 GET /uk/__next.$d$locale.txt?_rsc=I9HCfLzFgIKkZFGQ
+ HTTP  28.11.2026 14:04:49 ::1 GET /uk/__next.$d$locale.__PAGE__.txt?_rsc=xqfqeQT0ZpHQieb8
+ HTTP  28.11.2026 14:04:49 ::1 Returned 200 in 2 ms
+ HTTP  28.11.2026 14:04:49 ::1 GET /uk/tools/__next.$d$locale.tools.__PAGE__.txt?_rsc=B0BY0lfvRtHoPaIN
+ HTTP  28.11.2026 14:04:49 ::1 Returned 404 in 3 ms
+ HTTP  28.11.2026 14:04:49 ::1 Returned 404 in 2 ms
+ HTTP  28.11.2026 14:04:49 ::1 GET /uk/drafts/__next.$d$locale.drafts.__PAGE__.txt?_rsc=1KEranopZmhxA-V4
+ HTTP  28.11.2026 14:04:49 ::1 Returned 404 in 4 ms
+ HTTP  28.11.2026 14:04:51 ::1 GET /uk/documents/zayava-na-vidpustku/
+ HTTP  28.11.2026 14:04:51 ::1 Returned 200 in 4 ms
+ HTTP  28.11.2026 14:04:51 ::1 GET /_next/static/media/276a8f4fe816cb6b-s.p.2v2sz4qlut9s1.woff2
+ HTTP  28.11.2026 14:04:51 ::1 GET /_next/static/media/82450a180bcad83c-s.p.0p-wng2nn8o-p.woff2
+ HTTP  28.11.2026 14:04:51 ::1 GET /_next/static/chunks/25p20bvgbcl7_.css
+ HTTP  28.11.2026 14:04:51 ::1 GET /_next/static/media/fbb7028efdf70529-s.p.1_0gbi-gsbqmd.woff2
+ HTTP  28.11.2026 14:04:51 ::1 Returned 200 in 4 ms
+ HTTP  28.11.2026 14:04:51 ::1 Returned 200 in 3 ms
+ HTTP  28.11.2026 14:04:51 ::1 Returned 200 in 3 ms
+ HTTP  28.11.2026 14:04:51 ::1 GET /_next/static/chunks/0owmog6qeujhz.css
+ HTTP  28.11.2026 14:04:51 ::1 GET /_next/static/chunks/310vm2bl3xxpt.js
+ HTTP  28.11.2026 14:04:51 ::1 Returned 200 in 4 ms
+ HTTP  28.11.2026 14:04:51 ::1 Returned 200 in 1 ms
+ HTTP  28.11.2026 14:04:51 ::1 Returned 200 in 4 ms
+ HTTP  28.11.2026 14:04:51 ::1 GET /manifest.webmanifest
+ HTTP  28.11.2026 14:04:51 ::1 Returned 200 in 2 ms
+ HTTP  28.11.2026 14:04:51 ::1 GET /_next/static/chunks/2whg2n5r_t_s1.js
+ HTTP  28.11.2026 14:04:51 ::1 Returned 200 in 2 ms
+ HTTP  28.11.2026 14:04:51 ::1 GET /_next/static/chunks/04ec-xp3qpgl-.js
+ HTTP  28.11.2026 14:04:51 ::1 Returned 200 in 1 ms
+ HTTP  28.11.2026 14:04:51 ::1 GET /_next/static/chunks/1wt7al7iiuzbs.js
+ HTTP  28.11.2026 14:04:51 ::1 GET /_next/static/chunks/turbopack-2u1d16houkiyo.js
+ HTTP  28.11.2026 14:04:51 ::1 GET /_next/static/chunks/3qfy96eoyh-ek.js
+ HTTP  28.11.2026 14:04:51 ::1 GET /_next/static/chunks/29epkmv9nudj2.js
+ HTTP  28.11.2026 14:04:51 ::1 Returned 200 in 4 ms
+ HTTP  28.11.2026 14:04:51 ::1 Returned 200 in 4 ms
+ HTTP  28.11.2026 14:04:51 ::1 Returned 200 in 4 ms
+ HTTP  28.11.2026 14:04:51 ::1 Returned 200 in 3 ms
+ HTTP  28.11.2026 14:04:51 ::1 GET /_next/static/chunks/3qrlz-kj6dwoy.js
+ HTTP  28.11.2026 14:04:51 ::1 Returned 200 in 3 ms
+ HTTP  28.11.2026 14:04:51 ::1 GET /_next/static/chunks/1dm0_bh36yfvt.js
+ HTTP  28.11.2026 14:04:51 ::1 GET /_next/static/chunks/1k5scqv_wjhxo.js
+ HTTP  28.11.2026 14:04:51 ::1 Returned 200 in 5 ms
+ HTTP  28.11.2026 14:04:51 ::1 GET /_next/static/chunks/301g6ivuwrqtt.js
+ HTTP  28.11.2026 14:04:51 ::1 Returned 200 in 5 ms
+ HTTP  28.11.2026 14:04:51 ::1 GET /_next/static/chunks/2pxi_j83r8-ms.js
+ HTTP  28.11.2026 14:04:51 ::1 GET /_next/static/chunks/3gkup87uiy3jl.js
+ HTTP  28.11.2026 14:04:51 ::1 Returned 200 in 7 ms
+ HTTP  28.11.2026 14:04:51 ::1 Returned 200 in 5 ms
+ HTTP  28.11.2026 14:04:51 ::1 Returned 200 in 5 ms
+ HTTP  28.11.2026 14:04:51 ::1 GET /_next/static/chunks/0t3nh64729kn-.js
+ HTTP  28.11.2026 14:04:51 ::1 Returned 200 in 5 ms
+ HTTP  28.11.2026 14:04:51 ::1 GET /_next/static/chunks/3g-vt88dvb1pq.js
+ HTTP  28.11.2026 14:04:51 ::1 GET /_next/static/chunks/3w49dj32fzfui.js
+ HTTP  28.11.2026 14:04:51 ::1 GET /icon.svg
+ HTTP  28.11.2026 14:04:51 ::1 Returned 200 in 4 ms
+ HTTP  28.11.2026 14:04:51 ::1 Returned 200 in 5 ms
+ HTTP  28.11.2026 14:04:51 ::1 Returned 200 in 2 ms
+ HTTP  28.11.2026 14:04:51 ::1 GET /icon.svg
+ HTTP  28.11.2026 14:04:51 ::1 Returned 304 in 1 ms
+ HTTP  28.11.2026 14:04:51 ::1 GET /icon.svg
+ HTTP  28.11.2026 14:04:51 ::1 Returned 304 in 1 ms
+ HTTP  28.11.2026 14:04:51 ::1 HEAD /uk/
+ HTTP  28.11.2026 14:04:51 ::1 Returned 200 in 1 ms
+ HTTP  28.11.2026 14:04:51 ::1 GET /uk/__next._tree.txt?_rsc=tEdsRfjOR8ppq1EX
+ HTTP  28.11.2026 14:04:51 ::1 Returned 200 in 0 ms
+ HTTP  28.11.2026 14:04:51 ::1 GET /uk/__next.$d$locale.txt?_rsc=M1pwXNi9S1Vv_Cw7
+ HTTP  28.11.2026 14:04:51 ::1 GET /uk/__next.$d$locale.__PAGE__.txt?_rsc=idyLctytK-_sUNqj
+ HTTP  28.11.2026 14:04:51 ::1 Returned 200 in 2 ms
+ HTTP  28.11.2026 14:04:51 ::1 Returned 404 in 2 ms
+ HTTP  28.11.2026 14:04:51 ::1 GET /_next/static/chunks/03eezyu6t5o_g.js
+ HTTP  28.11.2026 14:04:51 ::1 Returned 200 in 1 ms
+ HTTP  28.11.2026 14:04:51 ::1 GET /fonts/PT_Serif-Web-Regular.ttf
+ HTTP  28.11.2026 14:04:51 ::1 Returned 200 in 3 ms
+ HTTP  28.11.2026 14:04:52 ::1 GET /uk/documents/zayava-na-vidpustku/
+ HTTP  28.11.2026 14:04:52 ::1 Returned 200 in 2 ms
+ HTTP  28.11.2026 14:04:52 ::1 GET /_next/static/media/276a8f4fe816cb6b-s.p.2v2sz4qlut9s1.woff2
+ HTTP  28.11.2026 14:04:52 ::1 GET /_next/static/media/82450a180bcad83c-s.p.0p-wng2nn8o-p.woff2
+ HTTP  28.11.2026 14:04:52 ::1 GET /_next/static/chunks/25p20bvgbcl7_.css
+ HTTP  28.11.2026 14:04:52 ::1 GET /_next/static/chunks/0owmog6qeujhz.css
+ HTTP  28.11.2026 14:04:52 ::1 Returned 200 in 4 ms
+ HTTP  28.11.2026 14:04:52 ::1 Returned 200 in 3 ms
+ HTTP  28.11.2026 14:04:52 ::1 Returned 200 in 2 ms
+ HTTP  28.11.2026 14:04:52 ::1 GET /_next/static/media/fbb7028efdf70529-s.p.1_0gbi-gsbqmd.woff2
+ HTTP  28.11.2026 14:04:52 ::1 GET /_next/static/chunks/310vm2bl3xxpt.js
+ HTTP  28.11.2026 14:04:52 ::1 Returned 200 in 4 ms
+ HTTP  28.11.2026 14:04:52 ::1 Returned 200 in 3 ms
+ HTTP  28.11.2026 14:04:52 ::1 Returned 200 in 1 ms
+ HTTP  28.11.2026 14:04:52 ::1 GET /_next/static/chunks/2whg2n5r_t_s1.js
+ HTTP  28.11.2026 14:04:52 ::1 Returned 200 in 1 ms
+ HTTP  28.11.2026 14:04:52 ::1 GET /_next/static/chunks/04ec-xp3qpgl-.js
+ HTTP  28.11.2026 14:04:52 ::1 Returned 200 in 1 ms
+ HTTP  28.11.2026 14:04:52 ::1 GET /_next/static/chunks/1wt7al7iiuzbs.js
+ HTTP  28.11.2026 14:04:52 ::1 Returned 200 in 1 ms
+ HTTP  28.11.2026 14:04:52 ::1 GET /_next/static/chunks/turbopack-2u1d16houkiyo.js
+ HTTP  28.11.2026 14:04:52 ::1 Returned 200 in 2 ms
+ HTTP  28.11.2026 14:04:52 ::1 GET /_next/static/chunks/3qfy96eoyh-ek.js
+ HTTP  28.11.2026 14:04:52 ::1 Returned 200 in 3 ms
+ HTTP  28.11.2026 14:04:52 ::1 GET /_next/static/chunks/29epkmv9nudj2.js
+ HTTP  28.11.2026 14:04:52 ::1 Returned 200 in 1 ms
+ HTTP  28.11.2026 14:04:52 ::1 GET /manifest.webmanifest
+ HTTP  28.11.2026 14:04:52 ::1 Returned 200 in 1 ms
+ HTTP  28.11.2026 14:04:52 ::1 GET /_next/static/chunks/3qrlz-kj6dwoy.js
+ HTTP  28.11.2026 14:04:52 ::1 Returned 200 in 1 ms
+ HTTP  28.11.2026 14:04:52 ::1 GET /_next/static/chunks/1dm0_bh36yfvt.js
+ HTTP  28.11.2026 14:04:52 ::1 Returned 200 in 1 ms
+ HTTP  28.11.2026 14:04:52 ::1 GET /_next/static/chunks/1k5scqv_wjhxo.js
+ HTTP  28.11.2026 14:04:52 ::1 GET /_next/static/chunks/301g6ivuwrqtt.js
+ HTTP  28.11.2026 14:04:52 ::1 Returned 200 in 2 ms
+ HTTP  28.11.2026 14:04:52 ::1 Returned 200 in 1 ms
+ HTTP  28.11.2026 14:04:52 ::1 GET /_next/static/chunks/2pxi_j83r8-ms.js
+ HTTP  28.11.2026 14:04:52 ::1 GET /_next/static/chunks/3gkup87uiy3jl.js
+ HTTP  28.11.2026 14:04:53 ::1 GET /_next/static/chunks/0t3nh64729kn-.js
+ HTTP  28.11.2026 14:04:52 ::1 Returned 200 in 2 ms
+ HTTP  28.11.2026 14:04:52 ::1 Returned 200 in 3 ms
+ HTTP  28.11.2026 14:04:53 ::1 Returned 200 in 2 ms
+ HTTP  28.11.2026 14:04:53 ::1 GET /_next/static/chunks/3g-vt88dvb1pq.js
+ HTTP  28.11.2026 14:04:53 ::1 GET /_next/static/chunks/3w49dj32fzfui.js
+ HTTP  28.11.2026 14:04:53 ::1 Returned 200 in 2 ms
+ HTTP  28.11.2026 14:04:53 ::1 Returned 200 in 2 ms
+ HTTP  28.11.2026 14:04:53 ::1 GET /icon.svg
+ HTTP  28.11.2026 14:04:53 ::1 Returned 200 in 1 ms
+ HTTP  28.11.2026 14:04:53 ::1 GET /icon.svg
+ HTTP  28.11.2026 14:04:53 ::1 Returned 304 in 1 ms
+ HTTP  28.11.2026 14:04:53 ::1 GET /icon.svg
+ HTTP  28.11.2026 14:04:53 ::1 Returned 304 in 1 ms
+ HTTP  28.11.2026 14:04:53 ::1 HEAD /uk/
+ HTTP  28.11.2026 14:04:53 ::1 Returned 200 in 1 ms
+ HTTP  28.11.2026 14:04:53 ::1 GET /fonts/PT_Serif-Web-Regular.ttf
+ HTTP  28.11.2026 14:04:53 ::1 Returned 200 in 1 ms
+ HTTP  28.11.2026 14:04:53 ::1 GET /uk/__next._tree.txt?_rsc=tEdsRfjOR8ppq1EX
+ HTTP  28.11.2026 14:04:53 ::1 Returned 200 in 1 ms
+ HTTP  28.11.2026 14:04:53 ::1 GET /uk/__next.$d$locale.txt?_rsc=M1pwXNi9S1Vv_Cw7
+ HTTP  28.11.2026 14:04:53 ::1 GET /uk/__next.$d$locale.__PAGE__.txt?_rsc=idyLctytK-_sUNqj
+ HTTP  28.11.2026 14:04:53 ::1 Returned 200 in 2 ms
+ HTTP  28.11.2026 14:04:53 ::1 Returned 404 in 2 ms
+ HTTP  28.11.2026 14:04:53 ::1 GET /_next/static/chunks/03eezyu6t5o_g.js
+ HTTP  28.11.2026 14:04:53 ::1 Returned 200 in 1 ms
+ HTTP  28.11.2026 14:04:54 ::1 GET /uk/documents/zayava-na-vidpustku/
+ HTTP  28.11.2026 14:04:54 ::1 Returned 200 in 2 ms
+ HTTP  28.11.2026 14:04:54 ::1 GET /_next/static/media/276a8f4fe816cb6b-s.p.2v2sz4qlut9s1.woff2
+ HTTP  28.11.2026 14:04:54 ::1 GET /_next/static/media/82450a180bcad83c-s.p.0p-wng2nn8o-p.woff2
+ HTTP  28.11.2026 14:04:54 ::1 Returned 200 in 2 ms
+ HTTP  28.11.2026 14:04:54 ::1 GET /_next/static/chunks/25p20bvgbcl7_.css
+ HTTP  28.11.2026 14:04:54 ::1 GET /_next/static/media/fbb7028efdf70529-s.p.1_0gbi-gsbqmd.woff2
+ HTTP  28.11.2026 14:04:54 ::1 Returned 200 in 3 ms
+ HTTP  28.11.2026 14:04:54 ::1 Returned 200 in 2 ms
+ HTTP  28.11.2026 14:04:54 ::1 Returned 200 in 2 ms
+ HTTP  28.11.2026 14:04:54 ::1 GET /_next/static/chunks/0owmog6qeujhz.css
+ HTTP  28.11.2026 14:04:54 ::1 Returned 200 in 1 ms
+ HTTP  28.11.2026 14:04:54 ::1 GET /_next/static/chunks/310vm2bl3xxpt.js
+ HTTP  28.11.2026 14:04:54 ::1 Returned 200 in 2 ms
+ HTTP  28.11.2026 14:04:54 ::1 GET /_next/static/chunks/2whg2n5r_t_s1.js
+ HTTP  28.11.2026 14:04:54 ::1 Returned 200 in 2 ms
+ HTTP  28.11.2026 14:04:54 ::1 GET /_next/static/chunks/04ec-xp3qpgl-.js
+ HTTP  28.11.2026 14:04:54 ::1 Returned 200 in 2 ms
+ HTTP  28.11.2026 14:04:54 ::1 GET /_next/static/chunks/1wt7al7iiuzbs.js
+ HTTP  28.11.2026 14:04:54 ::1 Returned 200 in 2 ms
+ HTTP  28.11.2026 14:04:54 ::1 GET /_next/static/chunks/turbopack-2u1d16houkiyo.js
+ HTTP  28.11.2026 14:04:54 ::1 GET /_next/static/chunks/3qfy96eoyh-ek.js
+ HTTP  28.11.2026 14:04:54 ::1 GET /_next/static/chunks/29epkmv9nudj2.js
+ HTTP  28.11.2026 14:04:54 ::1 Returned 200 in 2 ms
+ HTTP  28.11.2026 14:04:54 ::1 Returned 200 in 2 ms
+ HTTP  28.11.2026 14:04:54 ::1 Returned 200 in 2 ms
+ HTTP  28.11.2026 14:04:54 ::1 GET /_next/static/chunks/3qrlz-kj6dwoy.js
+ HTTP  28.11.2026 14:04:54 ::1 Returned 200 in 2 ms
+ HTTP  28.11.2026 14:04:54 ::1 GET /_next/static/chunks/1dm0_bh36yfvt.js
+ HTTP  28.11.2026 14:04:54 ::1 Returned 200 in 1 ms
+ HTTP  28.11.2026 14:04:54 ::1 GET /_next/static/chunks/1k5scqv_wjhxo.js
+ HTTP  28.11.2026 14:04:54 ::1 Returned 200 in 2 ms
+ HTTP  28.11.2026 14:04:54 ::1 GET /_next/static/chunks/301g6ivuwrqtt.js
+ HTTP  28.11.2026 14:04:54 ::1 GET /_next/static/chunks/2pxi_j83r8-ms.js
+ HTTP  28.11.2026 14:04:54 ::1 GET /_next/static/chunks/3gkup87uiy3jl.js
+ HTTP  28.11.2026 14:04:54 ::1 Returned 200 in 2 ms
+ HTTP  28.11.2026 14:04:54 ::1 Returned 200 in 3 ms
+ HTTP  28.11.2026 14:04:54 ::1 GET /_next/static/chunks/0t3nh64729kn-.js
+ HTTP  28.11.2026 14:04:54 ::1 Returned 200 in 4 ms
+ HTTP  28.11.2026 14:04:54 ::1 Returned 200 in 3 ms
+ HTTP  28.11.2026 14:04:54 ::1 GET /manifest.webmanifest
+ HTTP  28.11.2026 14:04:54 ::1 Returned 200 in 1 ms
+ HTTP  28.11.2026 14:04:54 ::1 GET /_next/static/chunks/3g-vt88dvb1pq.js
+ HTTP  28.11.2026 14:04:54 ::1 GET /_next/static/chunks/3w49dj32fzfui.js
+ HTTP  28.11.2026 14:04:54 ::1 Returned 200 in 1 ms
+ HTTP  28.11.2026 14:04:54 ::1 Returned 200 in 1 ms
+ HTTP  28.11.2026 14:04:54 ::1 GET /icon.svg
+ HTTP  28.11.2026 14:04:54 ::1 Returned 200 in 1 ms
+ HTTP  28.11.2026 14:04:54 ::1 GET /icon.svg
+ HTTP  28.11.2026 14:04:54 ::1 Returned 304 in 1 ms
+ HTTP  28.11.2026 14:04:54 ::1 HEAD /uk/
+ HTTP  28.11.2026 14:04:54 ::1 HEAD /uk/tools/
+ HTTP  28.11.2026 14:04:54 ::1 HEAD /uk/drafts/
+ HTTP  28.11.2026 14:04:54 ::1 Returned 200 in 4 ms
+ HTTP  28.11.2026 14:04:54 ::1 Returned 200 in 3 ms
+ HTTP  28.11.2026 14:04:54 ::1 GET /icon.svg
+ HTTP  28.11.2026 14:04:54 ::1 Returned 200 in 2 ms
+ HTTP  28.11.2026 14:04:54 ::1 Returned 304 in 1 ms
+ HTTP  28.11.2026 14:04:54 ::1 GET /uk/__next._tree.txt?_rsc=tEdsRfjOR8ppq1EX
+ HTTP  28.11.2026 14:04:54 ::1 Returned 200 in 1 ms
+ HTTP  28.11.2026 14:04:54 ::1 GET /uk/tools/__next._tree.txt?_rsc=tEdsRfjOR8ppq1EX
+ HTTP  28.11.2026 14:04:54 ::1 GET /uk/drafts/__next._tree.txt?_rsc=tEdsRfjOR8ppq1EX
+ HTTP  28.11.2026 14:04:54 ::1 Returned 200 in 2 ms
+ HTTP  28.11.2026 14:04:54 ::1 Returned 200 in 1 ms
+ HTTP  28.11.2026 14:04:54 ::1 GET /uk/__next.$d$locale.txt?_rsc=M1pwXNi9S1Vv_Cw7
+ HTTP  28.11.2026 14:04:54 ::1 GET /uk/__next.$d$locale.__PAGE__.txt?_rsc=idyLctytK-_sUNqj
+ HTTP  28.11.2026 14:04:54 ::1 Returned 200 in 2 ms
+ HTTP  28.11.2026 14:04:54 ::1 Returned 404 in 2 ms
+ HTTP  28.11.2026 14:04:54 ::1 GET /uk/drafts/__next.$d$locale.drafts.__PAGE__.txt?_rsc=POxXhS1kPKo1rkNA
+ HTTP  28.11.2026 14:04:54 ::1 Returned 404 in 2 ms
+ HTTP  28.11.2026 14:04:54 ::1 GET /uk/tools/__next.$d$locale.tools.__PAGE__.txt?_rsc=9TzfyJ_IghlOij5H
+ HTTP  28.11.2026 14:04:54 ::1 Returned 404 in 2 ms
+ HTTP  28.11.2026 14:04:54 ::1 GET /_next/static/chunks/03eezyu6t5o_g.js
+ HTTP  28.11.2026 14:04:54 ::1 Returned 200 in 2 ms
+ HTTP  28.11.2026 14:04:54 ::1 GET /fonts/PT_Serif-Web-Regular.ttf
+ HTTP  28.11.2026 14:04:54 ::1 Returned 200 in 1 ms
+ HTTP  28.11.2026 14:04:54 ::1 GET /fonts/PT_Serif-Web-Bold.ttf
+ HTTP  28.11.2026 14:04:54 ::1 GET /fonts/PT_Serif-Web-Italic.ttf
+ HTTP  28.11.2026 14:04:54 ::1 Returned 200 in 8 ms
+ HTTP  28.11.2026 14:04:54 ::1 Returned 200 in 10 ms
+ HTTP  28.11.2026 14:08:05 ::1 GET /uk/
+ HTTP  28.11.2026 14:08:05 ::1 Returned 200 in 2 ms

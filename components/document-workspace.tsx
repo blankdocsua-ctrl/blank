@@ -398,14 +398,14 @@ export function DocumentWorkspace({
         : field.name === "receivedDate"
           ? values.purchaseDate
           : field.name === "endDate"
-          ? values.startDate
-          : undefined;
+            ? values.startDate
+            : undefined;
     const max =
       field.name === "startDate"
         ? values.endDate
         : field.maxDate === "today"
           ? todayIso()
-          : undefined;
+          : field.notAfter?.map((name) => values[name]).find((value) => isValidIsoDate(value ?? ""));
 
     return (
       <div key={field.name} className={cn(field.span === 2 && "sm:col-span-2", "min-w-0")}>
