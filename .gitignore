@@ -24,3 +24,8 @@ Thumbs.db
 npm-debug.log*
 yarn-debug.log*
 pnpm-debug.log*
+# Службові теки розробки
+/_tmp-shot
+/_shots
+/tmp-*.log
+/AGENTS.md
