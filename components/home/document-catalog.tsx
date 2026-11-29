@@ -14,6 +14,7 @@ type DocumentCatalogProps = {
   labels: {
     all: string;
     found: string;
+    sort: string;
     clear: string;
     create: string;
   };
@@ -68,9 +69,11 @@ export function DocumentCatalog({ documents, categories, labels }: DocumentCatal
         </div>
       </div>
 
-      <div className="mt-5 flex items-center justify-between gap-4">
-        <p className="text-[11px] font-bold uppercase tracking-[0.11em] text-ink-muted" aria-live="polite">
-          {labels.found.replace("{count}", String(filtered.length))}
+      <div className="mt-5 flex flex-wrap items-center justify-between gap-x-4 gap-y-1.5">
+        <p className="flex flex-wrap items-center gap-2 text-[11px] font-bold uppercase tracking-[0.11em] text-ink-muted" aria-live="polite">
+          <span>{labels.found.replace("{count}", String(filtered.length))}</span>
+          <span aria-hidden="true" className="text-[color:var(--input)]">·</span>
+          <span>{labels.sort}</span>
         </p>
         {category !== "all" && (
           <button

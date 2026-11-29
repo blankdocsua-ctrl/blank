@@ -285,6 +285,7 @@ export default async function HomePage({ params }: PageProps) {
               labels={{
                 all: t("catalog.all"),
                 found: t("catalog.found", { count: "{count}" }),
+                sort: t("catalog.sort"),
                 clear: t("catalog.clear"),
                 create: t("catalog.create"),
               }}

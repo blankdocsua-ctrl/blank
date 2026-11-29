@@ -75,7 +75,8 @@
       "found": "Found: {count}",
       "clear": "Clear search",
       "create": "Create",
-      "freeBadge": "20 templates · 3 languages"
+      "freeBadge": "20 templates · 3 languages",
+      "sort": "Most needed first"
     },
     "trustLine": "free • no registration • data stays in your browser",
     "disclaimer": "Templates are provided for information only and are not legal advice.",
