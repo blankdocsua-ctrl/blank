@@ -168,9 +168,9 @@ export function DraftsManager() {
   return (
     <div className="container-page py-8 sm:py-10">
       <header className="max-w-3xl">
-        <p className="text-[10px] font-extrabold uppercase tracking-[0.16em] text-[color:var(--finance)]">{t("eyebrow")}</p>
-        <h1 className="mt-2 text-[2rem] font-extrabold leading-[1.08] tracking-[-0.03em] text-ink sm:text-[2.5rem]">{t("title")}</h1>
-        <p className="mt-2 text-[13px] leading-5 text-ink-soft sm:text-sm">{t("intro")}</p>
+        <p className="text-micro font-extrabold uppercase tracking-[0.16em] text-[color:var(--finance)]">{t("eyebrow")}</p>
+        <h1 className="mt-2 text-h1 font-extrabold leading-[1.08] tracking-[-0.03em] text-ink sm:text-h1">{t("title")}</h1>
+        <p className="mt-2 text-caption leading-normal text-ink-soft sm:text-sm">{t("intro")}</p>
       </header>
 
       <div className="mt-5 grid gap-3 sm:grid-cols-[1fr_auto] sm:items-center">
@@ -192,7 +192,7 @@ export function DraftsManager() {
               value={sort}
               onChange={(event) => setSort(event.target.value as Sort)}
               aria-label={t("sortLabel")}
-              className="h-10 appearance-none rounded-md border border-input bg-card pl-8 pr-8 text-[11px] font-bold text-ink outline-none focus:border-ring focus:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background"
+              className="h-10 appearance-none rounded-md border border-input bg-card pl-8 pr-8 text-caption font-bold text-ink outline-none focus:border-ring focus:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background"
             >
               <option value="updated">{t("sortUpdated")}</option>
               <option value="created">{t("sortCreated")}</option>
@@ -201,7 +201,7 @@ export function DraftsManager() {
           </div>
         </div>
         <div className="flex flex-wrap items-center gap-2 sm:justify-end">
-          <span className="inline-flex items-center gap-1.5 rounded-full border border-border bg-card px-2.5 py-1.5 text-[10px] font-bold text-ink-soft">
+          <span className="inline-flex items-center gap-1.5 rounded-full border border-border bg-card px-2.5 py-1.5 text-micro font-bold text-ink-soft">
             <HardDrive className="size-3" aria-hidden="true" />
             {t("storageUsed", { size: formatBytes(bytes) })}
           </span>
@@ -222,12 +222,12 @@ export function DraftsManager() {
             aria-pressed={kind === value}
             onClick={() => setKind(value)}
             className={cn(
-              "rounded-full border px-3 py-1.5 text-[10px] font-extrabold transition-colors",
+              "rounded-full border px-3 py-1.5 text-micro font-extrabold transition-colors",
               kind === value ? "border-ink bg-ink text-card" : "border-border bg-card text-ink-soft hover:border-ink/30 hover:text-ink",
             )}
           >
             {value === "all" ? t("filterAll") : t(TYPE_KEY[value])}
-            {value !== "all" && <span className="ml-1 tabular-nums opacity-60">{drafts.filter((draft) => draft.kind === value).length}</span>}
+            {value !== "all" && <span className="ml-1 tabular-nums text-ink-muted">{drafts.filter((draft) => draft.kind === value).length}</span>}
           </button>
         ))}
       </div>
@@ -242,16 +242,16 @@ export function DraftsManager() {
             <FileText className="size-5" aria-hidden="true" />
           </span>
           <h2 className="mt-3 text-base font-extrabold text-ink">{t("emptyTitle")}</h2>
-          <p className="mx-auto mt-1.5 max-w-md text-[12px] leading-5 text-ink-soft">{t("emptyText")}</p>
+          <p className="mx-auto mt-1.5 max-w-md text-caption leading-normal text-ink-soft">{t("emptyText")}</p>
           <div className="mt-4 flex flex-wrap justify-center gap-2">
-            <Link href="/#documents" className="inline-flex h-9 items-center rounded-md bg-ink px-3 text-[11px] font-extrabold text-card transition-colors hover:bg-ink/90">{t("filterDocument")}</Link>
-            <Link href="/tools/invoice" className="inline-flex h-9 items-center rounded-md border border-border bg-card px-3 text-[11px] font-extrabold text-ink transition-colors hover:border-ink/30">{t("filterInvoice")}</Link>
+            <Link href="/#documents" className="inline-flex h-9 items-center rounded-md bg-ink px-3 text-caption font-extrabold text-card transition-colors hover:bg-ink/90">{t("filterDocument")}</Link>
+            <Link href="/tools/invoice" className="inline-flex h-9 items-center rounded-md border border-border bg-card px-3 text-caption font-extrabold text-ink transition-colors hover:border-ink/30">{t("filterInvoice")}</Link>
           </div>
         </div>
       ) : filtered.length === 0 ? (
         <div className="mt-6 rounded-lg border border-dashed border-[color:var(--input)] bg-card/60 px-5 py-8 text-center">
           <h2 className="text-sm font-extrabold text-ink">{t("noResults")}</h2>
-          <p className="mt-1 text-[12px] text-ink-soft">{t("noResultsText")}</p>
+          <p className="mt-1 text-caption text-ink-soft">{t("noResultsText")}</p>
           <Button type="button" size="sm" variant="outline" className="mt-3 h-8" onClick={() => { setQuery(""); setKind("all"); }}>{t("filterAll")}</Button>
         </div>
       ) : (
@@ -278,17 +278,17 @@ export function DraftsManager() {
                         }}
                         aria-label={t("renameLabel")}
                         maxLength={120}
-                        className="h-8 text-[12px]"
+                        className="h-8 text-caption"
                       />
                       <button type="submit" aria-label={t("save")} className="grid size-7 shrink-0 place-items-center rounded text-[color:var(--success)] hover:bg-[color:var(--success-soft)]"><Check className="size-4" aria-hidden="true" /></button>
                       <button type="button" aria-label={t("cancel")} onClick={() => setEditingId(null)} className="grid size-7 shrink-0 place-items-center rounded text-ink-muted hover:bg-secondary"><X className="size-4" aria-hidden="true" /></button>
                     </form>
                   ) : (
-                    <Link href={draftHref(draft)} className="block truncate text-[13px] font-extrabold text-ink underline-offset-2 hover:underline">
+                    <Link href={draftHref(draft)} className="block truncate text-body font-extrabold text-ink underline-offset-2 hover:underline">
                       {draft.title || t("noName")}
                     </Link>
                   )}
-                  <div className="mt-1 flex flex-wrap items-center gap-x-2 gap-y-1 text-[10px] font-bold text-ink-muted">
+                  <div className="mt-1 flex flex-wrap items-center gap-x-2 gap-y-1 text-micro font-bold text-ink-muted">
                     <span className="rounded-full bg-secondary px-1.5 py-0.5">{t(TYPE_KEY[draft.kind])}</span>
                     <span>{t("updated", { date: dateFormatter.format(new Date(draft.updatedAt)) })}</span>
                   </div>
@@ -318,8 +318,8 @@ export function DraftsManager() {
         <Accordion type="single" collapsible className="mt-2">
           {help.map((item, index) => (
             <AccordionItem key={item.q} value={`drafts-help-${index}`}>
-              <AccordionTrigger className="text-[13px]">{item.q}</AccordionTrigger>
-              <AccordionContent className="max-w-3xl text-[12px] leading-5 text-ink-soft">{item.a}</AccordionContent>
+              <AccordionTrigger className="text-body font-bold">{item.q}</AccordionTrigger>
+              <AccordionContent className="max-w-[70ch] text-body text-ink-soft">{item.a}</AccordionContent>
             </AccordionItem>
           ))}
         </Accordion>
@@ -329,23 +329,23 @@ export function DraftsManager() {
         <div className="rounded-lg border border-border bg-card p-4">
           <div className="flex items-center gap-2">
             <ShieldCheck className="size-4 text-[color:var(--finance)]" aria-hidden="true" />
-            <h2 className="text-[13px] font-extrabold text-ink">{t("localTitle")}</h2>
+            <h2 className="text-caption font-extrabold text-ink">{t("localTitle")}</h2>
           </div>
-          <p className="mt-1.5 text-[11px] leading-5 text-ink-soft">{t("localText")}</p>
-          <p className="mt-2 text-[10px] leading-4 text-ink-muted">{t("storageHint")}</p>
+          <p className="mt-1.5 text-caption leading-normal text-ink-soft">{t("localText")}</p>
+          <p className="mt-2 text-micro leading-hint text-ink-muted">{t("storageHint")}</p>
         </div>
         <div className="rounded-lg border border-border bg-card p-4">
           <div className="flex items-center justify-between gap-2">
             <div className="flex items-center gap-2">
               <HardDrive className="size-4 text-ink-muted" aria-hidden="true" />
-              <h2 className="text-[13px] font-extrabold text-ink">{t("storageUsed", { size: formatBytes(bytes) })}</h2>
+              <h2 className="text-caption font-extrabold text-ink">{t("storageUsed", { size: formatBytes(bytes) })}</h2>
             </div>
-            <span className="text-[10px] font-bold tabular-nums text-ink-muted">{percent}%</span>
+            <span className="text-micro font-bold tabular-nums text-ink-muted">{percent}%</span>
           </div>
           <div className="mt-2 h-1.5 overflow-hidden rounded-full bg-secondary" role="progressbar" aria-valuemin={0} aria-valuemax={100} aria-valuenow={percent} aria-label={t("storageUsed", { size: formatBytes(bytes) })}>
             <div className="h-full rounded-full bg-[color:var(--finance)] transition-[width]" style={{ width: `${Math.max(percent, bytes > 0 ? 1 : 0)}%` }} />
           </div>
-          <p className="mt-2 text-[10px] leading-4 text-ink-muted">{t("storageHint")}</p>
+          <p className="mt-2 text-micro leading-hint text-ink-muted">{t("storageHint")}</p>
         </div>
       </section>
 
@@ -353,7 +353,7 @@ export function DraftsManager() {
         <div className="fixed inset-0 z-[70] grid place-items-center bg-ink/40 p-4" role="dialog" aria-modal="true" aria-labelledby="clear-drafts-title">
           <div className="w-full max-w-sm rounded-xl border border-border bg-card p-5 shadow-lift">
             <h2 id="clear-drafts-title" className="text-base font-extrabold text-ink">{t("clearConfirm")}</h2>
-            <p className="mt-2 text-[12px] leading-5 text-ink-soft">{t("clearText", { count: drafts.length })}</p>
+            <p className="mt-2 text-caption leading-normal text-ink-soft">{t("clearText", { count: drafts.length })}</p>
             <div className="mt-4 flex justify-end gap-2">
               <Button type="button" size="sm" variant="outline" className="h-9" onClick={() => setConfirmClear(false)}>{t("cancel")}</Button>
               <Button type="button" size="sm" variant="destructive" className="h-9" onClick={clearAll}>{t("clearYes")}</Button>

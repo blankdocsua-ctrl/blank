@@ -9,6 +9,24 @@
   картки — білий аркуш; акцент — глибокий чорнильний синій;
   супровідні кольори категорій — шість спокійних, але різних відтінків.
 */
+/* Полегшений PT Serif для живого прикладу на головній: та сама гарнітура,
+   але лише потрібні символи, щоб не вантажити повний файл заради картки. */
+@font-face {
+  font-family: "PT Serif Hero";
+  src: url("/fonts/PT_Serif-Hero-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "PT Serif Hero";
+  src: url("/fonts/PT_Serif-Hero-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
   --background: #f1ede3;
   --background-deep: #e9e3d5;
@@ -78,6 +96,35 @@
   --doc-soft: #37455a;
   --doc-muted: #556680;
   --doc-hint: #556680;
+
+  /*
+    Типографічна шкала. Усі розміри тексту беруться звідси — жодних
+    одиничних значень у компонентах. Нижні межі: 13 px для підписів,
+    14 px для другорядного тексту, 15 px для кнопок і навігації,
+    16 px для основного тексту й полів.
+  */
+  --text-micro: 0.875rem;
+  --text-caption: 0.875rem;
+  --text-btn: 0.9375rem;
+  --text-body: 1rem;
+  --text-lead: 1.0625rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 1.75rem;
+  --text-4xl: 2.125rem;
+  --text-5xl: 2.75rem;
+  --text-h1: clamp(1.85rem, 3.2vw, 2.6rem);
+  --text-h2: clamp(1.6rem, 2.8vw, 2.15rem);
+  --text-display: clamp(2.25rem, 4.5vw, 3.85rem);
+
+  --leading-heading: 1.12;
+  --leading-tight: 1.25;
+  --leading-snug: 1.35;
+  --leading-hint: 1.45;
+  --leading-normal: 1.5;
+  --leading-body: 1.55;
+  --leading-relaxed: 1.65;
 
   --radius-sm: 5px;
   --radius-md: 9px;
@@ -299,19 +346,19 @@ select {
   }
 
   .eyebrow {
-    @apply inline-flex items-center gap-2 text-[11px] font-extrabold uppercase tracking-[0.16em] text-ink-muted;
+    @apply inline-flex items-center gap-2 text-micro font-extrabold uppercase tracking-[0.14em] text-ink-muted;
   }
 
   .display-title {
-    @apply text-[2.25rem] font-extrabold leading-[1.03] tracking-[-0.04em] text-ink sm:text-[3.1rem] lg:text-[3.85rem];
+    @apply text-display font-extrabold tracking-[-0.04em] text-ink;
   }
 
   .section-title {
-    @apply text-[1.7rem] font-extrabold leading-[1.1] tracking-[-0.035em] text-ink sm:text-[2.15rem];
+    @apply text-h2 font-extrabold tracking-[-0.035em] text-ink;
   }
 
   .lede {
-    @apply text-[15px] leading-7 text-ink-soft sm:text-[17px] sm:leading-8;
+    @apply text-lead text-ink-soft;
   }
 
   .paper-panel {
@@ -379,6 +426,46 @@ select {
   .a4-paper .doc-signatures {
     break-inside: avoid;
   }
+}
+
+/*
+  Нижні межі для інтерфейсу. Ці правила стоять поза Tailwind-шарами,
+  тому ні один одиничний клас у компоненті не може зробити текст дрібнішим.
+*/
+input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="color"]),
+textarea,
+select,
+[role="combobox"] {
+  /* Поля ніколи не дрібнішають: 16 px також прибирає автозум на iOS. */
+  font-size: var(--text-body) !important;
+  line-height: var(--leading-normal);
+}
+
+button,
+[role="button"],
+[role="menuitem"],
+[role="tab"],
+[role="switch"] {
+  font-size: var(--text-btn) !important;
+}
+
+nav a {
+  font-size: var(--text-btn) !important;
+}
+
+label {
+  font-size: var(--text-btn) !important;
+}
+
+::placeholder {
+  color: var(--ink-muted);
+  opacity: 1;
+  font-weight: 500;
+}
+
+/* У темній темі дрібний текст не має бути тонким. */
+html.dark :where(.text-micro, .text-caption, .text-sm, .text-btn):not(.font-bold):not(.font-extrabold):not(.font-semibold):not(.font-black) {
+  font-weight: 500;
 }
 
 [data-category="finance"] {
@@ -460,16 +547,19 @@ select {
 /* ── Жива картка героя ────────────────────────────────────────────────────
    Рухається лише прозорість і довжина ліній. Текст не масштабується,
    не змінює товщину й не розмивається. */
-.hero-doc-line {
-  animation: hero-fade 460ms var(--ease-out-soft) both;
+.hero-typography {
+  --font-doc: "PT Serif Hero", "PT Serif", Georgia, "Times New Roman", serif;
 }
 
-.hero-doc-days {
-  animation: hero-fade 420ms 180ms var(--ease-out-soft) both;
-}
-
+/*
+  Текст картки не «проявляється» прозорістю: під час такого переходу
+  контраст тимчасово падає. Живість дають зміна дат, лічильник днів,
+  смуга періоду й лінія підпису.
+*/
+.hero-doc-line,
+.hero-doc-days,
 .hero-doc-sign {
-  animation: hero-fade 520ms 420ms var(--ease-out-soft) both;
+  animation: none;
 }
 
 .hero-doc-rule {

@@ -77,7 +77,7 @@ export function SiteHeader() {
               href={item.href}
               aria-current={active === item.key ? "page" : undefined}
               className={cn(
-                "relative rounded-md px-3 py-2 text-[13.5px] font-bold text-ink-soft transition-colors hover:bg-secondary/60 hover:text-ink",
+                "relative rounded-md px-3 py-2 text-caption font-bold text-ink-soft transition-colors hover:bg-secondary/60 hover:text-ink",
                 active === item.key && "text-primary",
               )}
             >
@@ -130,7 +130,7 @@ export function SiteHeader() {
               onClick={() => setOpen(false)}
               aria-current={active === item.key ? "page" : undefined}
               className={cn(
-                "flex items-center justify-between border-b border-border/70 py-3.5 text-[16px] font-bold text-ink-soft transition-colors hover:text-primary",
+                "flex items-center justify-between border-b border-border/70 py-3.5 text-base font-bold text-ink-soft transition-colors hover:text-primary",
                 active === item.key && "text-primary",
               )}
             >
@@ -145,14 +145,14 @@ export function SiteHeader() {
             const dark = document.documentElement.classList.contains("dark");
             applyTheme(dark ? "light" : "dark");
           }}
-          className="mt-1 flex w-full items-center justify-between border-b border-border/70 py-3.5 text-[16px] font-bold text-ink-soft transition-colors hover:text-primary"
+          className="mt-1 flex w-full items-center justify-between border-b border-border/70 py-3.5 text-base font-bold text-ink-soft transition-colors hover:text-primary"
         >
           <span className="inline-flex items-center gap-2">
             <Sun className="size-4 dark:hidden" aria-hidden="true" />
             <Moon className="hidden size-4 dark:block" aria-hidden="true" />
             {tTheme("menu")}
           </span>
-          <span className="inline-flex items-center gap-1.5 text-[11px] font-extrabold uppercase tracking-[0.08em] text-ink-muted">
+          <span className="inline-flex items-center gap-1.5 text-caption font-extrabold uppercase tracking-[0.08em] text-ink-muted">
             <span className="dark:hidden">{tTheme("light")}</span>
             <span className="hidden dark:inline">{tTheme("dark")}</span>
           </span>

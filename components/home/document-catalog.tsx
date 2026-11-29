@@ -37,7 +37,7 @@ export function DocumentCatalog({ documents, categories, labels }: DocumentCatal
             onClick={() => setCategory("all")}
             aria-pressed={category === "all"}
             className={cn(
-              "inline-flex shrink-0 items-center gap-1.5 rounded-full border px-3.5 py-2 text-[12px] font-extrabold transition-colors",
+              "inline-flex shrink-0 items-center gap-1.5 rounded-full border px-3.5 py-2 text-caption font-extrabold transition-colors",
               category === "all"
                 ? "border-primary bg-primary text-primary-foreground"
                 : "border-border bg-card text-ink-soft hover:border-[color:var(--input)] hover:text-ink",
@@ -53,7 +53,7 @@ export function DocumentCatalog({ documents, categories, labels }: DocumentCatal
               onClick={() => setCategory(item.id)}
               aria-pressed={category === item.id}
               className={cn(
-                "inline-flex shrink-0 items-center gap-1.5 rounded-full border px-3.5 py-2 text-[12px] font-extrabold transition-colors",
+                "inline-flex shrink-0 items-center gap-1.5 rounded-full border px-3.5 py-2 text-caption font-extrabold transition-colors",
                 category === item.id
                   ? "border-[color:var(--cat)] bg-[color:var(--cat)] text-white"
                   : "border-border bg-card text-ink-soft hover:border-[color:var(--cat-border)] hover:text-ink",
@@ -70,16 +70,16 @@ export function DocumentCatalog({ documents, categories, labels }: DocumentCatal
       </div>
 
       <div className="mt-5 flex flex-wrap items-center justify-between gap-x-4 gap-y-1.5">
-        <p className="flex flex-wrap items-center gap-2 text-[11px] font-bold uppercase tracking-[0.11em] text-ink-muted" aria-live="polite">
+        <p className="flex flex-wrap items-center gap-2 text-caption font-bold uppercase tracking-[0.11em] text-ink-muted" aria-live="polite">
           <span>{labels.found.replace("{count}", String(filtered.length))}</span>
-          <span aria-hidden="true" className="text-[color:var(--input)]">·</span>
+          <span aria-hidden="true" className="text-ink-muted">·</span>
           <span>{labels.sort}</span>
         </p>
         {category !== "all" && (
           <button
             type="button"
             onClick={() => setCategory("all")}
-            className="inline-flex items-center gap-1.5 text-[11px] font-bold text-primary hover:text-accent"
+            className="inline-flex items-center gap-1.5 text-caption font-bold text-primary hover:text-accent"
           >
             <X className="size-3.5" aria-hidden="true" />
             {labels.clear}

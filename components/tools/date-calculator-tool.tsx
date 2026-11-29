@@ -233,7 +233,7 @@ export function DateCalculator({ mode }: { mode: Mode }) {
             aria-pressed={active}
             aria-current={active ? "page" : undefined}
             className={cn(
-              "inline-flex min-h-10 items-center justify-center gap-1.5 rounded-md px-1.5 py-2 text-[10px] font-extrabold transition-colors sm:text-[11px]",
+              "inline-flex min-h-10 items-center justify-center gap-1.5 rounded-md px-1.5 py-2 text-micro font-extrabold transition-colors sm:text-caption",
               active
                 ? "bg-[color:var(--tool-accent)] text-white shadow-soft"
                 : "text-ink-soft hover:bg-card hover:text-ink",
@@ -250,9 +250,9 @@ export function DateCalculator({ mode }: { mode: Mode }) {
   const controls = (
     <>
       <div className="rounded-md border border-[color:var(--tool-border)] bg-[color:var(--tool-soft)] p-3">
-        <p className="text-[10px] font-extrabold uppercase tracking-[0.1em] text-[color:var(--tool-accent)]">{t("exampleLabel")}</p>
-        <p className="mt-1 text-[11px] leading-4 text-ink-soft">{example}</p>
-        <Button type="button" variant="outline" size="sm" className="mt-2 h-8 w-full gap-1.5 bg-card text-[10.5px]" onClick={fillExample}>
+        <p className="text-micro font-extrabold uppercase tracking-[0.1em] text-[color:var(--tool-accent)]">{t("exampleLabel")}</p>
+        <p className="mt-1 text-caption leading-hint text-ink-soft">{example}</p>
+        <Button type="button" variant="outline" size="sm" className="mt-2 h-8 w-full gap-1.5 bg-card text-micro" onClick={fillExample}>
           <Sparkles className="size-3" aria-hidden="true" />
           {t("fillExample")}
         </Button>
@@ -346,7 +346,7 @@ export function DateCalculator({ mode }: { mode: Mode }) {
   if (mode === "difference") {
     result = (
       <div className="paper-panel p-4 sm:p-5">
-        <p className="text-[10px] font-extrabold uppercase tracking-[0.16em] text-ink-muted">{t("result")}</p>
+        <p className="text-micro font-extrabold uppercase tracking-[0.16em] text-ink-muted">{t("result")}</p>
         {!diff ? (
           <div className="mt-3"><ToolError>{t("invalidRange")}</ToolError></div>
         ) : (
@@ -360,7 +360,7 @@ export function DateCalculator({ mode }: { mode: Mode }) {
               <StatCard label={t("months")} value={formatNumber(diff.base.months, locale)} />
               <StatCard label={t("workingDays")} value={formatNumber(diff.workdays, locale)} tone="accent" />
             </div>
-            <p className="mt-3 text-[11px] leading-4 text-ink-muted">{t("differenceHint")}</p>
+            <p className="mt-3 text-caption leading-hint text-ink-muted">{t("differenceHint")}</p>
           </>
         )}
       </div>
@@ -368,7 +368,7 @@ export function DateCalculator({ mode }: { mode: Mode }) {
   } else if (mode === "add") {
     result = (
       <div className="paper-panel p-4 sm:p-5">
-        <p className="text-[10px] font-extrabold uppercase tracking-[0.16em] text-ink-muted">{t("resultDate")}</p>
+        <p className="text-micro font-extrabold uppercase tracking-[0.16em] text-ink-muted">{t("resultDate")}</p>
         {!addResult ? (
           <div className="mt-3"><ToolError>{t("invalidAmount")}</ToolError></div>
         ) : (
@@ -378,7 +378,7 @@ export function DateCalculator({ mode }: { mode: Mode }) {
               <StatCard label={t("operation")} value={`${addResult.direction > 0 ? "+" : "−"}${formatNumber(addAmount, locale)} ${unitLabel}`} tone="accent" />
               <StatCard label={t("weekday")} value={formatWeekday(addResult.date, locale)} />
             </div>
-            <p className="mt-3 text-[11px] leading-4 text-ink-muted">{state.workdaysOnly ? t("workingHint") : t("addHint")}</p>
+            <p className="mt-3 text-caption leading-hint text-ink-muted">{state.workdaysOnly ? t("workingHint") : t("addHint")}</p>
           </>
         )}
       </div>
@@ -386,7 +386,7 @@ export function DateCalculator({ mode }: { mode: Mode }) {
   } else if (mode === "vacation") {
     result = (
       <div className="paper-panel p-4 sm:p-5">
-        <p className="text-[10px] font-extrabold uppercase tracking-[0.16em] text-ink-muted">{t("vacationResult")}</p>
+        <p className="text-micro font-extrabold uppercase tracking-[0.16em] text-ink-muted">{t("vacationResult")}</p>
         {!vacation ? (
           <div className="mt-3"><ToolError>{t("invalidStart")}</ToolError></div>
         ) : (
@@ -398,7 +398,7 @@ export function DateCalculator({ mode }: { mode: Mode }) {
               <StatCard label={t("vacationCounted")} value={formatNumber(vacation.countedDays, locale)} />
               <StatCard label={t("calendarDays")} value={formatNumber(vacationDays, locale)} />
             </div>
-            <p className="mt-3 text-[11px] leading-4 text-ink-muted">{state.considerHolidays ? t("vacationHint") : t("vacationNoHolidaysHint")}</p>
+            <p className="mt-3 text-caption leading-hint text-ink-muted">{state.considerHolidays ? t("vacationHint") : t("vacationNoHolidaysHint")}</p>
           </>
         )}
       </div>
@@ -406,7 +406,7 @@ export function DateCalculator({ mode }: { mode: Mode }) {
   } else {
     result = (
       <div className="paper-panel p-4 sm:p-5">
-        <p className="text-[10px] font-extrabold uppercase tracking-[0.16em] text-ink-muted">{t("ageResult")}</p>
+        <p className="text-micro font-extrabold uppercase tracking-[0.16em] text-ink-muted">{t("ageResult")}</p>
         {!age || !birthday ? (
           <div className="mt-3"><ToolError>{t("invalidBirth")}</ToolError></div>
         ) : (
@@ -418,11 +418,11 @@ export function DateCalculator({ mode }: { mode: Mode }) {
               <StatCard label={t("totalDays")} value={formatNumber(age.totalDays, locale)} tone="accent" />
             </div>
             <div className="mt-3 rounded-md border border-border bg-secondary/40 px-3 py-2.5">
-              <p className="text-[10px] font-bold uppercase tracking-[0.08em] text-ink-muted">{t("nextBirthday")}</p>
-              <p className="mt-1 text-[13px] font-extrabold text-ink">{formatLongDate(birthday, locale)}</p>
-              <p className="mt-0.5 text-[11px] text-ink-soft">{t("daysUntil", { days: formatNumber(daysToBirthday, locale) })}</p>
+              <p className="text-micro font-bold uppercase tracking-[0.08em] text-ink-muted">{t("nextBirthday")}</p>
+              <p className="mt-1 text-caption font-extrabold text-ink">{formatLongDate(birthday, locale)}</p>
+              <p className="mt-0.5 text-caption text-ink-soft">{t("daysUntil", { days: formatNumber(daysToBirthday, locale) })}</p>
             </div>
-            <p className="mt-3 text-[11px] leading-4 text-ink-muted">{t("ageHint")}</p>
+            <p className="mt-3 text-caption leading-hint text-ink-muted">{t("ageHint")}</p>
           </>
         )}
       </div>

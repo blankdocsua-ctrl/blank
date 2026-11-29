@@ -139,7 +139,7 @@ export function QrCodeTool() {
               rows={3}
               maxLength={1200}
               placeholder={t("items.qr-code.placeholder")}
-              className="w-full resize-y rounded-md border border-[color:var(--input)] bg-card px-3 py-2 text-[12px] leading-5 text-ink focus-visible:border-ring focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background"
+              className="w-full resize-y rounded-md border border-[color:var(--input)] bg-card px-3 py-2 text-caption leading-normal text-ink focus-visible:border-ring focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background"
             />
           </ToolField>
           <ToolRange id="qr-size" label={t("items.qr-code.size")} value={size} min={160} max={640} step={20} onChange={setSize} display={`${size} px`} />
@@ -176,7 +176,7 @@ export function QrCodeTool() {
       result={
         <div className="paper-panel p-4 sm:p-5">
           <div className="flex flex-wrap items-center justify-between gap-2">
-            <p className="text-[10px] font-extrabold uppercase tracking-[0.16em] text-ink-muted">{t("common.result")}</p>
+            <p className="text-micro font-extrabold uppercase tracking-[0.16em] text-ink-muted">{t("common.result")}</p>
             {value ? <ToolCopyButton value={value} label={t("common.copyText")} /> : null}
           </div>
           {!value ? <div className="mt-4"><ToolError>{t("items.qr-code.empty")}</ToolError></div> : null}
@@ -188,7 +188,7 @@ export function QrCodeTool() {
             <canvas ref={canvasRef} className={format === "png" ? "block h-auto max-w-full" : "hidden"} style={{ width: size, maxWidth: "100%" }} aria-label={t("items.qr-code.preview")} />
             {format === "svg" && svg ? <div className="max-w-full [&>svg]:h-auto [&>svg]:max-w-full" dangerouslySetInnerHTML={{ __html: svg }} /> : null}
           </div>
-          <p className="mt-3 text-center text-[10px] leading-4 text-ink-muted">{t("items.qr-code.hint")}</p>
+          <p className="mt-3 text-center text-micro leading-hint text-ink-muted">{t("items.qr-code.hint")}</p>
         </div>
       }
     />

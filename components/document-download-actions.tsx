@@ -43,7 +43,7 @@ export function DocumentDownloadActions({
       <Button
         type="button"
         size={compact ? "sm" : "default"}
-        className={cn("gap-1.5", compact ? "h-8 px-2 text-[10px]" : "h-11 px-3 text-[13px]", layout === "stack" && "w-full")}
+        className={cn("gap-1.5", compact ? "h-8 px-2 text-micro" : "h-11 px-3 text-caption", layout === "stack" && "w-full")}
         disabled={blocked}
         onClick={() => onDownload("pdf")}
         title={title}
@@ -64,7 +64,7 @@ export function DocumentDownloadActions({
             size={compact ? "sm" : "default"}
             className={cn(
               "gap-1.5 border-[color:var(--input)]",
-              compact ? "h-8 px-2 text-[10px]" : "h-10 px-3 text-[11.5px]",
+              compact ? "h-8 px-2 text-micro" : "h-10 px-3 text-caption",
               layout === "stack" && "w-full",
             )}
             disabled={blocked}
@@ -84,12 +84,12 @@ export function DocumentDownloadActions({
               onSelect={() => onDownload(format)}
               className="items-start gap-2.5"
             >
-              <span className="mt-0.5 grid min-w-9 place-items-center rounded border border-border bg-surface px-1 py-0.5 font-mono text-[9px] font-bold uppercase text-ink-muted">
+              <span className="mt-0.5 grid min-w-9 place-items-center rounded border border-border bg-surface px-1 py-0.5 font-mono text-micro font-bold uppercase text-ink-muted">
                 {format}
               </span>
               <span className="min-w-0">
-                <span className="block text-[12px] font-extrabold text-ink">{t(`formats.${format}.title`)}</span>
-                <span className="mt-0.5 block text-[10px] leading-4 text-ink-muted">{t(`formats.${format}.hint`)}</span>
+                <span className="block text-caption font-extrabold text-ink">{t(`formats.${format}.title`)}</span>
+                <span className="mt-0.5 block text-micro leading-hint text-ink-muted">{t(`formats.${format}.hint`)}</span>
               </span>
             </DropdownMenuItem>
           ))}

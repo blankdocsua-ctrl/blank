@@ -61,7 +61,7 @@ export function ThemeToggle({ label, toDark, toLight, withText = false, classNam
       aria-pressed={theme === "dark"}
       className={cn(
         "inline-flex h-9 items-center justify-center gap-1.5 rounded-md border border-border bg-card/70 text-ink-muted transition-colors hover:border-[color:var(--input)] hover:text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background",
-        withText ? "px-3 text-[12px] font-bold" : "w-9",
+        withText ? "px-3 text-caption font-bold" : "w-9",
         className,
       )}
     >

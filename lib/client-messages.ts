@@ -1,46 +1,25 @@
-import { DOCUMENTS } from "@/lib/documents";
 import { INDEX_TOOLS, isDateTool, relatedTools, toolCardKey } from "@/lib/tools";
 
 type Messages = Record<string, unknown>;
 
 /**
- * Глобальний клієнтський набір: хедер, пошук і футер.
- * Повні тексти документів та інструментів не потрапляють у кожну сторінку.
+ * Глобальний клієнтський набір — лише те, що справді потрібно шапці.
+ * Решта перекладів передається точково на конкретній сторінці.
  */
 export function globalClientMessages(messages: Messages): Messages {
-  const docs = (messages.Docs ?? {}) as Record<string, Record<string, unknown>>;
-  const tools = (messages.Tools ?? {}) as Record<string, unknown>;
-  const toolItems = (tools.items ?? {}) as Record<string, Record<string, unknown>>;
-
-  const slimDocs: Record<string, unknown> = {};
-  for (const doc of DOCUMENTS) {
-    const item = docs[doc.slug] ?? {};
-    slimDocs[doc.slug] = { title: item.title, short: item.short };
-  }
-
-  // Пошук показує один датний калькулятор, тому й повідомлення лише для нього.
-  const slimTools: Record<string, unknown> = {};
-  for (const tool of INDEX_TOOLS) {
-    const key = toolCardKey(tool.slug);
-    const item = toolItems[key] ?? toolItems[tool.slug] ?? {};
-    slimTools[key] = { title: item.title, short: item.short };
-  }
-
   return {
     Nav: messages.Nav,
     Theme: messages.Theme,
     Language: messages.Language,
-    Footer: messages.Footer,
-    Common: messages.Common,
-    A11y: messages.A11y,
+    // Кнопка «Поділитись» на сторінці документа стоїть поза локальним провайдером.
     Share: messages.Share,
-    Categories: messages.Categories,
-    Docs: slimDocs,
-    Tools: {
-      categories: tools.categories,
-      items: slimTools,
-    },
   };
+}
+
+/** Герой-картка потребує лише десяти підписів, а не всього розділу Home. */
+export function heroMessages(messages: Messages): Messages {
+  const home = (messages.Home ?? {}) as Record<string, unknown>;
+  return { Home: { preview: home.preview } };
 }
 
 /** Лише поточний документ: інші шаблони не потрапляють у HTML сторінки. */
@@ -61,6 +40,7 @@ export function documentPageMessages(messages: Messages, slug: string): Messages
     Workspace: messages.Workspace,
     Preview: messages.Preview,
     Form: messages.Form,
+    Share: messages.Share,
     Docs: doc ? { [slug]: compact } : {},
   };
 }

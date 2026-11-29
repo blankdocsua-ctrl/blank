@@ -6,7 +6,8 @@ import { Link } from "@/i18n/navigation";
 import { cn } from "@/lib/utils";
 
 export type DocumentCardData = {
-  doc: DocumentDefinition;
+  /** Картці потрібні лише ці три поля, а не вся схема документа. */
+  doc: Pick<DocumentDefinition, "slug" | "category" | "icon">;
   title: string;
   short: string;
   scenario?: string;
@@ -46,20 +47,20 @@ export function DocumentCard({
           <CategoryPill category={doc.category} label={categoryLabel} />
         </div>
 
-        <h3 className="mt-4 text-[16.5px] font-extrabold leading-[1.3] tracking-[-0.02em] text-ink transition-colors duration-150 group-hover:text-[color:var(--cat)]">
+        <h3 className="mt-4 text-base font-extrabold leading-[1.3] tracking-[-0.02em] text-ink transition-colors duration-150 group-hover:text-[color:var(--cat)]">
           {title}
         </h3>
-        <p className="mt-1.5 line-clamp-2 text-[12.5px] leading-[1.55] text-ink-soft">{short}</p>
+        <p className="mt-1.5 line-clamp-2 text-caption leading-[1.55] text-ink-soft">{short}</p>
         {scenario && (
-          <p className="mt-1.5 line-clamp-1 text-[10.5px] leading-4 text-ink-muted">{scenario}</p>
+          <p className="mt-1.5 line-clamp-1 text-micro leading-hint text-ink-muted">{scenario}</p>
         )}
 
         <div className="mt-auto flex items-end justify-between gap-3 pt-5">
-          <span className="inline-flex items-center gap-1.5 font-mono text-[9px] uppercase tracking-[0.08em] text-ink-muted">
+          <span className="inline-flex items-center gap-1.5 font-mono text-micro uppercase tracking-[0.08em] text-ink-muted">
             <FileText className="size-3" aria-hidden="true" />
             PDF · DOCX · TXT · RTF
           </span>
-          <span className="inline-flex shrink-0 items-center gap-1 text-[11.5px] font-extrabold text-[color:var(--cat)]">
+          <span className="inline-flex shrink-0 items-center gap-1 text-caption font-extrabold text-[color:var(--cat)]">
             {createLabel}
             <ArrowUpRight
               className="size-3.5 transition-transform duration-200 group-hover:-translate-y-0.5 group-hover:translate-x-0.5"

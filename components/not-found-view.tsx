@@ -59,7 +59,7 @@ export function NotFoundView() {
             {copy.documents}
           </Link>
         </div>
-        <p className="mt-6 flex items-center gap-2 text-[11px] text-ink-muted">
+        <p className="mt-6 flex items-center gap-2 text-caption text-ink-muted">
           <ArrowLeft className="size-3.5" aria-hidden="true" />
           <Link href={`/${locale}/`} className="underline underline-offset-2">
             {copy.home}
