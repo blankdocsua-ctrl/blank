@@ -68,7 +68,7 @@ function NativeSelect({
         id={id}
         value={value}
         onChange={(event) => onChange(event.target.value)}
-        className="h-9 w-full appearance-none rounded-md border border-input bg-card px-3 pr-8 text-caption font-bold text-ink outline-none transition-colors focus:border-ring focus:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background"
+        className="h-9 w-full appearance-none rounded-md border border-input bg-card px-3 pr-8 text-[12px] font-bold text-ink outline-none transition-colors focus:border-ring focus:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background"
       >
         {children}
       </select>
@@ -78,7 +78,7 @@ function NativeSelect({
 }
 
 function SectionTitle({ children }: { children: React.ReactNode }) {
-  return <h3 className="flex items-center gap-2 text-micro font-extrabold uppercase tracking-[0.14em] text-ink-muted"><span className="size-1.5 rounded-full bg-[color:var(--tool-accent)]" aria-hidden="true" />{children}</h3>;
+  return <h3 className="flex items-center gap-2 text-[12px] font-extrabold uppercase tracking-[0.14em] text-ink-muted"><span className="size-1.5 rounded-full bg-[color:var(--tool-accent)]" aria-hidden="true" />{children}</h3>;
 }
 
 export function InvoiceTool() {
@@ -242,7 +242,7 @@ export function InvoiceTool() {
     const ibanMessage = side === "seller" ? sellerIbanMessage : buyerIbanMessage;
     return (
       <div className="space-y-2 rounded-md border border-border bg-surface/30 p-2.5">
-        <p className="text-micro font-extrabold text-ink">{t(side === "seller" ? "sellerTitle" : "buyerTitle")}</p>
+        <p className="text-[12px] font-extrabold text-ink">{t(side === "seller" ? "sellerTitle" : "buyerTitle")}</p>
         <NativeSelect id={`invoice-${side}-kind`} value={party.kind} onChange={(value) => update((current) => ({ ...current, [side]: { ...current[side], kind: value as InvoiceParty["kind"] } }))}>
           <option value="fop">{t("kinds.fop")}</option>
           <option value="tov">{t("kinds.tov")}</option>
@@ -263,8 +263,8 @@ export function InvoiceTool() {
             aria-describedby={ibanMessage ? `invoice-${side}-iban-error` : undefined}
             className={cn(ibanMessage && "border-destructive focus-visible:border-destructive")}
           />
-          {ibanMessage && <p id={`invoice-${side}-iban-error`} className="mt-1 flex items-start gap-1 text-micro font-bold text-destructive"><TriangleAlert className="mt-0.5 size-3 shrink-0" aria-hidden="true" />{ibanMessage}</p>}
-          {iban?.ok && !ibanMessage && <p className="mt-1 flex items-center gap-1 text-micro font-bold text-[color:var(--success)]"><CheckCircle2 className="size-3" aria-hidden="true" />{t("ibanValid")} · {iban.formatted}</p>}
+          {ibanMessage && <p id={`invoice-${side}-iban-error`} className="mt-1 flex items-start gap-1 text-[12px] font-bold text-destructive"><TriangleAlert className="mt-0.5 size-3 shrink-0" aria-hidden="true" />{ibanMessage}</p>}
+          {iban?.ok && !ibanMessage && <p className="mt-1 flex items-center gap-1 text-[12px] font-bold text-[color:var(--success)]"><CheckCircle2 className="size-3" aria-hidden="true" />{t("ibanValid")} · {iban.formatted}</p>}
         </div>
         <Input aria-label={t("fields.bank")} placeholder={t("fields.bank")} value={party.bank} onChange={(event) => updateParty(side, "bank", event.target.value)} />
       </div>
@@ -294,7 +294,7 @@ export function InvoiceTool() {
         <ToolField label={t("template")} htmlFor="invoice-template">
           <div className="grid grid-cols-2 gap-1.5" role="radiogroup" aria-label={t("template")}>
             {(["classic", "modern"] as const).map((value) => (
-              <button key={value} type="button" role="radio" aria-checked={invoice.template === value} onClick={() => update((current) => ({ ...current, template: value }))} className={cn("rounded-md border px-2 py-2 text-micro font-extrabold transition-colors", invoice.template === value ? "border-[color:var(--tool-accent)] bg-[color:var(--tool-soft)] text-[color:var(--tool-accent)]" : "border-border bg-card text-ink-soft hover:border-[color:var(--tool-border)]")}>
+              <button key={value} type="button" role="radio" aria-checked={invoice.template === value} onClick={() => update((current) => ({ ...current, template: value }))} className={cn("rounded-md border px-2 py-2 text-[12px] font-extrabold transition-colors", invoice.template === value ? "border-[color:var(--tool-accent)] bg-[color:var(--tool-soft)] text-[color:var(--tool-accent)]" : "border-border bg-card text-ink-soft hover:border-[color:var(--tool-border)]")}>
                 {t(`templates.${value}`)}
               </button>
             ))}
@@ -337,9 +337,9 @@ export function InvoiceTool() {
       <div className="space-y-2">
         <div className="flex items-center justify-between gap-2">
           <SectionTitle>{t("items")}</SectionTitle>
-          <Button type="button" size="sm" variant="outline" className="h-7 gap-1 px-2 text-micro" onClick={addItem}><Plus className="size-3" aria-hidden="true" />{t("addItem")}</Button>
+          <Button type="button" size="sm" variant="outline" className="h-7 gap-1 px-2 text-[12px]" onClick={addItem}><Plus className="size-3" aria-hidden="true" />{t("addItem")}</Button>
         </div>
-        <p className="text-micro leading-hint text-ink-muted">{t("itemsHint")}</p>
+        <p className="text-[12px] leading-4 text-ink-muted">{t("itemsHint")}</p>
         {invoice.items.map((item, index) => (
           <div
             key={item.id}
@@ -361,7 +361,7 @@ export function InvoiceTool() {
           >
             <div className="flex items-center gap-1">
               <GripVertical className="size-3.5 cursor-grab text-ink-muted" aria-hidden="true" />
-              <span className="flex-1 text-micro font-extrabold text-ink-muted">{t("itemNumber", { number: index + 1 })}</span>
+              <span className="flex-1 text-[12px] font-extrabold text-ink-muted">{t("itemNumber", { number: index + 1 })}</span>
               <button type="button" aria-label={t("moveUp")} disabled={index === 0} onClick={() => moveItemAt(index, index - 1)} className="grid size-6 place-items-center rounded text-ink-muted hover:bg-secondary disabled:opacity-30"><ArrowUp className="size-3" aria-hidden="true" /></button>
               <button type="button" aria-label={t("moveDown")} disabled={index === invoice.items.length - 1} onClick={() => moveItemAt(index, index + 1)} className="grid size-6 place-items-center rounded text-ink-muted hover:bg-secondary disabled:opacity-30"><ArrowDown className="size-3" aria-hidden="true" /></button>
               <button type="button" onClick={() => deleteItem(item.id)} aria-label={t("delete")} className="grid size-6 place-items-center rounded text-destructive hover:bg-destructive/10"><Trash2 className="size-3.5" aria-hidden="true" /></button>
@@ -373,24 +373,24 @@ export function InvoiceTool() {
             </div>
             <div className="grid grid-cols-2 gap-1.5">
               <Input aria-label={t("fields.price")} placeholder={t("fields.price")} inputMode="decimal" value={item.price} onChange={(event) => updateItem(index, "price", event.target.value)} />
-              <div className="flex h-9 items-center justify-end rounded-md border border-border bg-secondary/60 px-2 text-caption font-bold tabular-nums" aria-label={`${t("amount")}: ${formatInvoiceAmount(lineAmount(item), invoice.currency)}`}>
+              <div className="flex h-9 items-center justify-end rounded-md border border-border bg-secondary/60 px-2 text-[12px] font-bold tabular-nums" aria-label={`${t("amount")}: ${formatInvoiceAmount(lineAmount(item), invoice.currency)}`}>
                 {formatInvoiceAmount(lineAmount(item), invoice.currency)}
               </div>
             </div>
           </div>
         ))}
         <div className="rounded-md border border-[color:var(--tool-border)] bg-[color:var(--tool-soft)] p-2.5">
-          <div className="flex items-center justify-between gap-2 text-caption font-bold"><span>{t("total")}</span><span className="tabular-nums" style={{ color: "var(--tool-accent)" }}>{formatInvoiceAmount(totals.total, invoice.currency)}</span></div>
-          <div className="mt-1 flex items-center justify-between gap-2 text-micro text-ink-muted"><span>{t("subtotal")}</span><span className="tabular-nums">{formatInvoiceAmount(totals.subtotal, invoice.currency)}</span></div>
-          {totals.discount > 0 && <div className="flex items-center justify-between gap-2 text-micro text-ink-muted"><span>{t("discount")}</span><span className="tabular-nums">− {formatInvoiceAmount(totals.discount, invoice.currency)}</span></div>}
-          {invoice.vatEnabled && <div className="flex items-center justify-between gap-2 text-micro text-ink-muted"><span>{t("vat")} {invoice.vatRate}%</span><span className="tabular-nums">{formatInvoiceAmount(totals.vat, invoice.currency)}</span></div>}
+          <div className="flex items-center justify-between gap-2 text-[12px] font-bold"><span>{t("total")}</span><span className="tabular-nums" style={{ color: "var(--tool-accent)" }}>{formatInvoiceAmount(totals.total, invoice.currency)}</span></div>
+          <div className="mt-1 flex items-center justify-between gap-2 text-[12px] text-ink-muted"><span>{t("subtotal")}</span><span className="tabular-nums">{formatInvoiceAmount(totals.subtotal, invoice.currency)}</span></div>
+          {totals.discount > 0 && <div className="flex items-center justify-between gap-2 text-[12px] text-ink-muted"><span>{t("discount")}</span><span className="tabular-nums">− {formatInvoiceAmount(totals.discount, invoice.currency)}</span></div>}
+          {invoice.vatEnabled && <div className="flex items-center justify-between gap-2 text-[12px] text-ink-muted"><span>{t("vat")} {invoice.vatRate}%</span><span className="tabular-nums">{formatInvoiceAmount(totals.vat, invoice.currency)}</span></div>}
         </div>
       </div>
 
       <div className="space-y-2 border-t border-border pt-3">
         {confirmReset ? (
           <div className="rounded-md border border-destructive/30 bg-destructive/5 p-2.5">
-            <p className="text-caption font-bold text-destructive">{t("resetConfirm")}</p>
+            <p className="text-[12px] font-bold text-destructive">{t("resetConfirm")}</p>
             <div className="mt-2 flex gap-2">
               <Button type="button" size="sm" variant="destructive" className="h-8" onClick={resetAll}>{t("resetYes")}</Button>
               <Button type="button" size="sm" variant="outline" className="h-8" onClick={() => setConfirmReset(false)}>{t("cancel")}</Button>
@@ -403,7 +403,7 @@ export function InvoiceTool() {
           <Sparkles className="size-3.5" aria-hidden="true" />
           {t("fillExample")}
         </Button>
-        <p className="text-micro leading-hint text-ink-muted">{t("localHint")}</p>
+        <p className="text-[12px] leading-4 text-ink-muted">{t("localHint")}</p>
       </div>
     </div>
   );
@@ -414,7 +414,7 @@ export function InvoiceTool() {
     <>
       <BuilderShell
         tool={INVOICE_TOOL}
-        tabs={<div className="flex flex-wrap items-center justify-between gap-2"><p className="text-caption font-bold text-ink-soft">{t("subtitle")}</p><p className={cn("flex items-center gap-1.5 text-micro font-bold", status === "saved" ? "text-[color:var(--success)]" : "text-ink-muted")} aria-live="polite">{status === "saving" ? <Loader2 className="size-3 animate-spin" aria-hidden="true" /> : <Check className="size-3" strokeWidth={3} aria-hidden="true" />}{statusText}</p></div>}
+        tabs={<div className="flex flex-wrap items-center justify-between gap-2"><p className="text-[12px] font-bold text-ink-soft">{t("subtitle")}</p><p className={cn("flex items-center gap-1.5 text-[12px] font-bold", status === "saved" ? "text-[color:var(--success)]" : "text-ink-muted")} aria-live="polite">{status === "saving" ? <Loader2 className="size-3 animate-spin" aria-hidden="true" /> : <Check className="size-3" strokeWidth={3} aria-hidden="true" />}{statusText}</p></div>}
         controls={controls}
         result={
           <div className="space-y-3">
@@ -424,13 +424,13 @@ export function InvoiceTool() {
                 <Button type="button" size="sm" variant="outline" className="h-9 gap-1.5" onClick={() => void exportDocx()} disabled={busy !== null}>{busy === "docx" ? <Loader2 className="size-3.5 animate-spin" aria-hidden="true" /> : <FileText className="size-3.5" aria-hidden="true" />}{t("downloadDocx")}</Button>
                 <Button type="button" size="sm" variant="ghost" className="h-9 gap-1.5" onClick={() => void copy(invoicePlainText(invoice, language))}>{copied ? <Check className="size-3.5" aria-hidden="true" /> : <Copy className="size-3.5" aria-hidden="true" />}{tt("common.copyText")}</Button>
               </div>
-              <p className="mt-2 text-micro font-bold text-ink-muted">{tt("common.exportMeta", { size: 35, date })}</p>
-              {error && <p role="alert" className="mt-2 flex items-start gap-1.5 rounded-md bg-destructive/5 px-2 py-1.5 text-micro font-bold text-destructive"><TriangleAlert className="mt-0.5 size-3 shrink-0" aria-hidden="true" />{error}</p>}
+              <p className="mt-2 text-[12px] font-bold text-ink-muted">{tt("common.exportMeta", { size: 35, date })}</p>
+              {error && <p role="alert" className="mt-2 flex items-start gap-1.5 rounded-md bg-destructive/5 px-2 py-1.5 text-[12px] font-bold text-destructive"><TriangleAlert className="mt-0.5 size-3 shrink-0" aria-hidden="true" />{error}</p>}
             </div>
             <div className="mx-auto max-w-[460px]">
               <InvoicePaper invoice={invoice} language={language} label={t("preview")} />
             </div>
-            <p className="text-center text-micro text-ink-muted">{t("previewHint")}</p>
+            <p className="text-center text-[12px] text-ink-muted">{t("previewHint")}</p>
           </div>
         }
       />

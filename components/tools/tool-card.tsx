@@ -29,13 +29,13 @@ export function ToolCard({ tool }: { tool: ToolDefinition }) {
           aria-hidden="true"
         />
       </div>
-      <p className="mt-4 text-micro font-extrabold uppercase tracking-[0.14em]" style={{ color: accent.color }}>
+      <p className="mt-4 text-[12px] font-extrabold uppercase tracking-[0.14em]" style={{ color: accent.color }}>
         {t(`categories.${tool.category}`)}
       </p>
-      <h3 className="mt-1 text-btn font-extrabold leading-normal tracking-[-0.015em] text-ink">
+      <h3 className="mt-1 text-[15.5px] font-extrabold leading-5 tracking-[-0.015em] text-ink">
         {t(`items.${cardKey}.title`)}
       </h3>
-      <p className="mt-1.5 line-clamp-2 text-caption leading-normal text-ink-muted">{t(`items.${cardKey}.short`)}</p>
+      <p className="mt-1.5 line-clamp-2 text-[12px] leading-5 text-ink-muted">{t(`items.${cardKey}.short`)}</p>
     </Link>
   );
 }

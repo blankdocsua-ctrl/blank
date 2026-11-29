@@ -5,7 +5,6 @@ import { Moon, Sun } from "lucide-react";
 import { cn } from "@/lib/utils";
 import {
   applyTheme,
-  hasManualTheme,
   readTheme,
   THEME_EVENT,
   type Theme,
@@ -21,20 +20,11 @@ type Props = {
 };
 
 function subscribe(onChange: () => void) {
-  const media = window.matchMedia("(prefers-color-scheme: dark)");
-  const onSystem = () => {
-    // Ручний вибір завжди сильніший за системний.
-    if (hasManualTheme()) return;
-    applyTheme(media.matches ? "dark" : "light", false);
-    onChange();
-  };
   window.addEventListener(THEME_EVENT, onChange);
   window.addEventListener("storage", onChange);
-  media.addEventListener("change", onSystem);
   return () => {
     window.removeEventListener(THEME_EVENT, onChange);
     window.removeEventListener("storage", onChange);
-    media.removeEventListener("change", onSystem);
   };
 }
 
@@ -44,7 +34,7 @@ function subscribe(onChange: () => void) {
   useSyncExternalStore — це зовнішнє джерело істини, а не React-стан.
 */
 export function ThemeToggle({ label, toDark, toLight, withText = false, className }: Props) {
-  const theme = useSyncExternalStore<Theme>(subscribe, readTheme, () => "light");
+  const theme = useSyncExternalStore<Theme>(subscribe, readTheme, () => "dark");
 
   function toggle() {
     applyTheme(theme === "dark" ? "light" : "dark");
@@ -61,7 +51,7 @@ export function ThemeToggle({ label, toDark, toLight, withText = false, classNam
       aria-pressed={theme === "dark"}
       className={cn(
         "inline-flex h-9 items-center justify-center gap-1.5 rounded-md border border-border bg-card/70 text-ink-muted transition-colors hover:border-[color:var(--input)] hover:text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background",
-        withText ? "px-3 text-caption font-bold" : "w-9",
+        withText ? "px-3 text-[12px] font-bold" : "w-9",
         className,
       )}
     >

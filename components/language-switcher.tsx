@@ -51,7 +51,7 @@ export function LanguageSwitcher({ className }: { className?: string }) {
         <Button
           variant="ghost"
           size="sm"
-          className={cn("h-9 gap-1.5 rounded-md px-2.5 text-caption font-extrabold", className)}
+          className={cn("h-9 gap-1.5 rounded-md px-2.5 text-[12px] font-extrabold", className)}
           aria-label={t("switch")}
           disabled={pending}
         >
@@ -60,7 +60,7 @@ export function LanguageSwitcher({ className }: { className?: string }) {
         </Button>
       </DropdownMenuTrigger>
       <DropdownMenuContent align="end" className="w-48">
-        <p className="px-2.5 pb-1.5 pt-1 text-micro font-extrabold uppercase tracking-[0.16em] text-ink-muted">
+        <p className="px-2.5 pb-1.5 pt-1 text-[12px] font-extrabold uppercase tracking-[0.16em] text-ink-muted">
           {t("label")}
         </p>
         {routing.locales.map((item) => (

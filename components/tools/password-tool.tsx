@@ -99,25 +99,25 @@ export function PasswordTool() {
               <Eraser className="size-3.5" aria-hidden="true" /> {t("common.clear")}
             </Button>
           </div>
-          <p className="text-micro leading-hint text-ink-muted">{t("items.password.offline")}</p>
+          <p className="text-[12px] leading-4 text-ink-muted">{t("items.password.offline")}</p>
         </>
       }
       result={
         <div className="paper-panel p-4 sm:p-5">
           <div className="flex flex-wrap items-center justify-between gap-2">
-            <p className="text-micro font-extrabold uppercase tracking-[0.16em] text-ink-muted">{t("common.result")}</p>
+            <p className="text-[12px] font-extrabold uppercase tracking-[0.16em] text-ink-muted">{t("common.result")}</p>
             {current.length ? <ToolCopyButton value={current.join("\n")} label={t("common.copyAll")} /> : null}
           </div>
           {error ? <div className="mt-4"><ToolError>{t("items.password.noClasses")}</ToolError></div> : null}
           <div className="mt-4 rounded-lg border border-border bg-secondary/30 p-3">
-            <div className="flex items-center justify-between gap-3 text-micro font-extrabold uppercase tracking-[0.1em]">
+            <div className="flex items-center justify-between gap-3 text-[12px] font-extrabold uppercase tracking-[0.1em]">
               <span className="text-ink-muted">{t("items.password.strength")}</span>
               <span style={{ color: strengthColor }}>{strengthLabel} · {entropy} {t("items.password.bits")}</span>
             </div>
             <div className="mt-2 h-2 overflow-hidden rounded-full bg-card">
               <div className="h-full rounded-full transition-[width]" style={{ width: `${Math.min(100, Math.round(entropy / 1.28))}%`, backgroundColor: strengthColor }} />
             </div>
-            <p className="mt-2 text-micro leading-hint text-ink-muted">{t("items.password.entropyHint")}</p>
+            <p className="mt-2 text-[12px] leading-4 text-ink-muted">{t("items.password.entropyHint")}</p>
           </div>
           <div className="mt-3 grid gap-2 sm:grid-cols-3">
             <StatCard label={t("items.password.length")} value={String(options.length)} />
@@ -127,16 +127,16 @@ export function PasswordTool() {
           <div className="mt-4 space-y-2">
             {current.map((password, index) => (
               <div key={`${password}-${index}`} className="flex items-center gap-2 rounded-md border border-border bg-card px-3 py-2">
-                <code className="min-w-0 flex-1 break-all font-mono text-caption font-bold text-ink">{password}</code>
+                <code className="min-w-0 flex-1 break-all font-mono text-[12px] font-bold text-ink">{password}</code>
                 <ToolCopyButton value={password} label={t("common.copy")} variant="ghost" className="shrink-0 px-2" />
               </div>
             ))}
-            {!current.length && !error ? <p className="text-caption text-ink-muted">{t("items.password.empty")}</p> : null}
+            {!current.length && !error ? <p className="text-[12px] text-ink-muted">{t("items.password.empty")}</p> : null}
           </div>
           <div className="mt-5 border-t border-border pt-3">
             <div className="flex flex-wrap items-center justify-between gap-2">
-              <p className="text-micro font-extrabold uppercase tracking-[0.1em] text-ink-muted">{t("items.password.history")}</p>
-              <Button type="button" variant="ghost" size="sm" className="h-8 gap-1.5 px-2 text-micro" onClick={() => setHistory([])} disabled={!history.length}>
+              <p className="text-[12px] font-extrabold uppercase tracking-[0.1em] text-ink-muted">{t("items.password.history")}</p>
+              <Button type="button" variant="ghost" size="sm" className="h-8 gap-1.5 px-2 text-[12px]" onClick={() => setHistory([])} disabled={!history.length}>
                 <Eraser className="size-3" aria-hidden="true" /> {t("items.password.clearHistory")}
               </Button>
             </div>
@@ -144,13 +144,13 @@ export function PasswordTool() {
               <div className="mt-2 max-h-56 space-y-1 overflow-y-auto pr-1">
                 {history.map((password, index) => (
                   <div key={`history-${password}-${index}`} className="flex items-center gap-2 rounded px-2 py-1 hover:bg-secondary/50">
-                    <code className="min-w-0 flex-1 truncate font-mono text-caption text-ink-soft">{password}</code>
-                    <ToolCopyButton value={password} label={t("common.copy")} variant="ghost" className="h-7 px-1.5 text-micro" />
+                    <code className="min-w-0 flex-1 truncate font-mono text-[12px] text-ink-soft">{password}</code>
+                    <ToolCopyButton value={password} label={t("common.copy")} variant="ghost" className="h-7 px-1.5 text-[12px]" />
                   </div>
                 ))}
               </div>
-            ) : <p className="mt-1 text-caption text-ink-muted">{t("items.password.historyEmpty")}</p>}
-            <p className="mt-2 text-micro leading-hint text-ink-muted">{t("items.password.historyNote")}</p>
+            ) : <p className="mt-1 text-[12px] text-ink-muted">{t("items.password.historyEmpty")}</p>}
+            <p className="mt-2 text-[12px] leading-4 text-ink-muted">{t("items.password.historyNote")}</p>
           </div>
         </div>
       }

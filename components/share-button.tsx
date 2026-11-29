@@ -69,7 +69,7 @@ export function ShareButton({ title }: { title: string }) {
       <div
         role="status"
         aria-live="polite"
-        className={`pointer-events-none fixed inset-x-4 bottom-5 z-[80] mx-auto flex max-w-sm items-center justify-center gap-2 rounded-lg border border-border bg-primary px-4 py-3 text-center text-caption font-bold text-primary-foreground shadow-lift transition-opacity duration-150 ease-out ${
+        className={`pointer-events-none fixed inset-x-4 bottom-5 z-[80] mx-auto flex max-w-sm items-center justify-center gap-2 rounded-lg border border-border bg-primary px-4 py-3 text-center text-[12px] font-bold text-primary-foreground shadow-lift transition-opacity duration-150 ease-out ${
           toast ? "opacity-100" : "opacity-0"
         }`}
       >

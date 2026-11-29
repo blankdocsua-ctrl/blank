@@ -42,17 +42,17 @@ export function IbanCheckTool() {
               spellCheck={false}
               inputMode="text"
               maxLength={42}
-              className="h-11 w-full rounded-md border border-[color:var(--input)] bg-card px-3 font-mono text-caption font-bold uppercase tracking-[0.02em] text-ink focus-visible:border-ring focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background"
+              className="h-11 w-full rounded-md border border-[color:var(--input)] bg-card px-3 font-mono text-[13px] font-bold uppercase tracking-[0.02em] text-ink focus-visible:border-ring focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background"
             />
           </ToolField>
           <ToolSwitch checked={masked} onChange={setMasked} label={t("items.iban-check.mask")} />
-          <p className="text-micro leading-hint text-ink-muted">{t("items.iban-check.privacy")}</p>
+          <p className="text-[12px] leading-4 text-ink-muted">{t("items.iban-check.privacy")}</p>
         </>
       }
       result={
         <div className="paper-panel p-4 sm:p-5">
           <div className="flex flex-wrap items-center justify-between gap-2">
-            <p className="text-micro font-extrabold uppercase tracking-[0.16em] text-ink-muted">{t("common.result")}</p>
+            <p className="text-[12px] font-extrabold uppercase tracking-[0.16em] text-ink-muted">{t("common.result")}</p>
             {result.normalized ? <ToolCopyButton value={result.normalized} label={t("common.copy")} /> : null}
           </div>
           {!result.normalized ? <div className="mt-4"><ToolError>{issueText}</ToolError></div> : null}
@@ -62,9 +62,9 @@ export function IbanCheckTool() {
                 <div className="flex items-start gap-3">
                   {result.ok ? <CheckCircle2 className="mt-0.5 size-5 shrink-0 text-[color:var(--success)]" aria-hidden="true" /> : <ShieldAlert className="mt-0.5 size-5 shrink-0 text-destructive" aria-hidden="true" />}
                   <div className="min-w-0">
-                    <p className={`text-caption font-extrabold ${result.ok ? "text-[color:var(--success)]" : "text-destructive"}`}>{result.ok ? t("items.iban-check.valid") : t("items.iban-check.invalid")}</p>
-                    <p className="mt-1 break-all font-mono text-caption font-bold leading-normal text-ink">{masked ? maskIban(result.normalized) : result.formatted}</p>
-                    {!result.ok ? <p className="mt-1.5 text-caption leading-hint text-ink-soft">{issueText}</p> : null}
+                    <p className={`text-[13px] font-extrabold ${result.ok ? "text-[color:var(--success)]" : "text-destructive"}`}>{result.ok ? t("items.iban-check.valid") : t("items.iban-check.invalid")}</p>
+                    <p className="mt-1 break-all font-mono text-[12px] font-bold leading-5 text-ink">{masked ? maskIban(result.normalized) : result.formatted}</p>
+                    {!result.ok ? <p className="mt-1.5 text-[12px] leading-4 text-ink-soft">{issueText}</p> : null}
                   </div>
                 </div>
               </div>
@@ -73,7 +73,7 @@ export function IbanCheckTool() {
                 <StatCard label={t("items.iban-check.length")} value={`${result.normalized.length}${result.expectedLength ? ` / ${result.expectedLength}` : ""}`} />
                 <StatCard label={t("items.iban-check.checksum")} value={result.issue === "checksum" || !result.ok ? "—" : "OK"} tone="accent" />
               </div>
-              {result.ok ? <p className="text-caption leading-hint text-ink-muted">{t("items.iban-check.validHint")}</p> : null}
+              {result.ok ? <p className="text-[12px] leading-4 text-ink-muted">{t("items.iban-check.validHint")}</p> : null}
             </div>
           ) : null}
         </div>

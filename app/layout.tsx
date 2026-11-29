@@ -26,7 +26,7 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
-    <html lang="uk" className={manrope.variable} suppressHydrationWarning>
+    <html lang="uk" className={`${manrope.variable} dark`} suppressHydrationWarning>
       <head>
         {/* Тема застосовується до першого малювання — спалаху світлого екрана немає. */}
         <script dangerouslySetInnerHTML={{ __html: THEME_SCRIPT }} />

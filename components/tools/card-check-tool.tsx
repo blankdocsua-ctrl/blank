@@ -40,16 +40,16 @@ export function CardCheckTool() {
               spellCheck={false}
               inputMode="numeric"
               maxLength={23}
-              className="h-11 w-full rounded-md border border-[color:var(--input)] bg-card px-3 font-mono text-sm font-bold tracking-[0.08em] text-ink focus-visible:border-ring focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background"
+              className="h-11 w-full rounded-md border border-[color:var(--input)] bg-card px-3 font-mono text-[14px] font-bold tracking-[0.08em] text-ink focus-visible:border-ring focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background"
             />
           </ToolField>
           <ToolSwitch checked={masked} onChange={setMasked} label={t("items.card-check.mask")} />
-          <p className="text-micro leading-hint text-ink-muted">{t("items.card-check.privacy")}</p>
+          <p className="text-[12px] leading-4 text-ink-muted">{t("items.card-check.privacy")}</p>
         </>
       }
       result={
         <div className="paper-panel p-4 sm:p-5">
-          <p className="text-micro font-extrabold uppercase tracking-[0.16em] text-ink-muted">{t("common.result")}</p>
+          <p className="text-[12px] font-extrabold uppercase tracking-[0.16em] text-ink-muted">{t("common.result")}</p>
           {!result.digits ? <div className="mt-4"><ToolError>{t("items.card-check.empty")}</ToolError></div> : null}
           {result.digits ? (
             <div className="mt-4 space-y-4">
@@ -57,9 +57,9 @@ export function CardCheckTool() {
                 <div className="flex items-start gap-3">
                   {result.ok ? <CheckCircle2 className="mt-0.5 size-5 shrink-0 text-[color:var(--success)]" aria-hidden="true" /> : <ShieldAlert className="mt-0.5 size-5 shrink-0 text-destructive" aria-hidden="true" />}
                   <div>
-                    <p className={`text-caption font-extrabold ${result.ok ? "text-[color:var(--success)]" : "text-destructive"}`}>{result.ok ? t("items.card-check.valid") : t("items.card-check.invalid")}</p>
-                    <p className="mt-1 font-mono text-caption font-bold text-ink">{SYSTEM_LABEL[result.system]}</p>
-                    <p className="mt-1 text-caption leading-hint text-ink-soft">{result.ok ? t("items.card-check.validHint") : t("items.card-check.invalidHint")}</p>
+                    <p className={`text-[13px] font-extrabold ${result.ok ? "text-[color:var(--success)]" : "text-destructive"}`}>{result.ok ? t("items.card-check.valid") : t("items.card-check.invalid")}</p>
+                    <p className="mt-1 font-mono text-[13px] font-bold text-ink">{SYSTEM_LABEL[result.system]}</p>
+                    <p className="mt-1 text-[12px] leading-4 text-ink-soft">{result.ok ? t("items.card-check.validHint") : t("items.card-check.invalidHint")}</p>
                   </div>
                 </div>
               </div>
@@ -68,7 +68,7 @@ export function CardCheckTool() {
                 <StatCard label={t("items.card-check.luhn")} value={result.luhn ? t("common.yes") : t("common.no")} />
                 <StatCard label={t("items.card-check.length")} value={String(result.digits.length)} tone="accent" />
               </div>
-              <p className="text-caption leading-hint text-ink-muted">{t("items.card-check.hint")}</p>
+              <p className="text-[12px] leading-4 text-ink-muted">{t("items.card-check.hint")}</p>
             </div>
           ) : null}
         </div>

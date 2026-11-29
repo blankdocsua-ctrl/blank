@@ -377,7 +377,7 @@ export function DocumentWorkspace({
           type="button"
           variant="outline"
           size="sm"
-          className="h-9 gap-1.5 px-2 text-caption"
+          className="h-9 gap-1.5 px-2 text-[12px]"
           onClick={copyText}
         >
           {copied ? <Check className="size-3.5" strokeWidth={3} aria-hidden="true" /> : <Copy className="size-3.5" aria-hidden="true" />}
@@ -387,7 +387,7 @@ export function DocumentWorkspace({
           type="button"
           variant="ghost"
           size="sm"
-          className="h-9 gap-1.5 border border-border bg-card/50 px-2 text-caption"
+          className="h-9 gap-1.5 border border-border bg-card/50 px-2 text-[12px]"
           disabled={busy !== null}
           onClick={() => window.print()}
         >
@@ -398,14 +398,14 @@ export function DocumentWorkspace({
           type="button"
           variant="ghost"
           size="sm"
-          className="col-span-2 h-9 gap-1.5 border border-border bg-card/50 px-2 text-caption"
+          className="col-span-2 h-9 gap-1.5 border border-border bg-card/50 px-2 text-[12px]"
           onClick={reset}
         >
           <RotateCcw className="size-3.5" aria-hidden="true" />
           {t("reset")}
         </Button>
       </div>
-      <p className="text-center text-micro font-bold leading-hint text-ink-muted">
+      <p className="text-center text-[12px] font-bold leading-4 text-ink-muted">
         {t("exportMeta", { date: formatUADate(doc.revisionDate) })}
       </p>
     </div>
@@ -471,7 +471,7 @@ export function DocumentWorkspace({
           </Label>
           <span
             className={cn(
-              "shrink-0 rounded-full border px-1.5 py-0.5 text-micro font-extrabold uppercase tracking-[0.05em]",
+              "shrink-0 rounded-full border px-1.5 py-0.5 text-[12px] font-extrabold uppercase tracking-[0.05em]",
               field.required
                 ? "border-[color:var(--work-border)] bg-[color:var(--work-soft)] text-[color:var(--work)]"
                 : "border-border bg-surface text-ink-muted",
@@ -482,15 +482,15 @@ export function DocumentWorkspace({
         </div>
 
         {hint && (
-          <p id={hintId} className="mb-1.5 text-micro leading-hint text-ink-muted">
+          <p id={hintId} className="mb-1.5 text-[12px] leading-4 text-ink-muted">
             {hint}
           </p>
         )}
 
         {example && example !== current && (
-          <p className="mb-1.5 line-clamp-2 text-micro leading-hint text-ink-muted">
+          <p className="mb-1.5 line-clamp-2 text-[12px] leading-4 text-ink-muted">
             <span className="font-extrabold uppercase tracking-[0.04em]">{tf("example")}:</span>{" "}
-            <span className="font-document text-micro text-ink-soft">{example}</span>
+            <span className="font-document text-[12px] text-ink-soft">{example}</span>
           </p>
         )}
 
@@ -598,12 +598,12 @@ export function DocumentWorkspace({
               onChange={(event) => update(field.name, event.target.value)}
               onBlur={() => touch(field.name)}
               className={cn(
-                field.type === "money" && "pr-12 font-document text-btn",
-                field.type === "date" && "font-document text-caption",
+                field.type === "money" && "pr-12 font-document text-[15px]",
+                field.type === "date" && "font-document text-[13px]",
               )}
             />
             {field.type === "money" && (
-              <span className="pointer-events-none absolute right-3 top-1/2 -translate-y-1/2 font-document text-caption text-ink-muted">
+              <span className="pointer-events-none absolute right-3 top-1/2 -translate-y-1/2 font-document text-[12px] text-ink-muted">
                 грн
               </span>
             )}
@@ -614,7 +614,7 @@ export function DocumentWorkspace({
           <p
             id={errorId}
             role="alert"
-            className="mt-1.5 flex items-start gap-1.5 text-micro font-bold leading-hint text-destructive"
+            className="mt-1.5 flex items-start gap-1.5 text-[12px] font-bold leading-4 text-destructive"
           >
             <AlertCircle className="mt-0.5 size-3 shrink-0" aria-hidden="true" />
             {tf(errorCode as "required")}
@@ -625,7 +625,7 @@ export function DocumentWorkspace({
           <p
             id={warningId}
             role="status"
-            className="mt-1.5 flex items-start gap-1.5 text-micro font-bold leading-hint text-[color:var(--warning)]"
+            className="mt-1.5 flex items-start gap-1.5 text-[12px] font-bold leading-4 text-[color:var(--warning)]"
           >
             <AlertTriangle className="mt-0.5 size-3 shrink-0" aria-hidden="true" />
             {tf(warningCode as "qualityWindowWarning")}
@@ -633,7 +633,7 @@ export function DocumentWorkspace({
         )}
 
         {amount !== null && amount > 0 && (
-          <p id={helpId} className="mt-1.5 break-words font-document text-micro leading-normal text-ink-muted">
+          <p id={helpId} className="mt-1.5 break-words font-document text-[12px] leading-5 text-ink-muted">
             <span className="font-bold text-ink-soft">{formatUAHAmount(amount)} грн</span>
             {" — "}
             {amountInWordsUAH(amount)}
@@ -641,13 +641,13 @@ export function DocumentWorkspace({
         )}
 
         {showDate && (
-          <p id={helpId} className="mt-1.5 font-document text-micro text-ink-muted">
+          <p id={helpId} className="mt-1.5 font-document text-[12px] text-ink-muted">
             {formatUADate(dateValue)}
           </p>
         )}
 
         {showDateSpan && (
-          <p id={helpId} className="mt-1.5 text-micro font-bold text-ink-muted">
+          <p id={helpId} className="mt-1.5 text-[12px] font-bold text-ink-muted">
             {t("dateSpan", { count: dateSpanDays })}
           </p>
         )}
@@ -663,7 +663,7 @@ export function DocumentWorkspace({
           onClick={() => setMobileView("form")}
           aria-pressed={mobileView === "form"}
           className={cn(
-            "inline-flex min-h-11 items-center justify-center gap-1.5 rounded-lg text-caption font-extrabold transition-colors",
+            "inline-flex min-h-11 items-center justify-center gap-1.5 rounded-lg text-[13px] font-extrabold transition-colors",
             mobileView === "form" ? "bg-card text-ink shadow-soft" : "text-ink-muted",
           )}
         >
@@ -675,7 +675,7 @@ export function DocumentWorkspace({
           onClick={() => setMobileView("preview")}
           aria-pressed={mobileView === "preview"}
           className={cn(
-            "inline-flex min-h-11 items-center justify-center gap-1.5 rounded-lg text-caption font-extrabold transition-colors",
+            "inline-flex min-h-11 items-center justify-center gap-1.5 rounded-lg text-[13px] font-extrabold transition-colors",
             mobileView === "preview" ? "bg-card text-ink shadow-soft" : "text-ink-muted",
           )}
         >
@@ -699,16 +699,16 @@ export function DocumentWorkspace({
             <div className="flex flex-col gap-3">
               <div className="flex items-start justify-between gap-3">
                 <div className="min-w-0">
-                  <h2 className="flex items-center gap-2 text-btn font-extrabold tracking-[-0.01em] text-ink">
+                  <h2 className="flex items-center gap-2 text-[15px] font-extrabold tracking-[-0.01em] text-ink">
                     <PenLine className="size-4 shrink-0 text-[color:var(--cat)]" aria-hidden="true" />
                     {t("formTitle")}
                   </h2>
-                  <p className="mt-1 text-caption text-ink-muted">{t("formSubtitle")}</p>
+                  <p className="mt-1 text-[12px] text-ink-muted">{t("formSubtitle")}</p>
                 </div>
               </div>
 
               <div className="rounded-lg border border-border bg-card p-3">
-                <div className="flex items-center justify-between gap-3 text-caption font-bold">
+                <div className="flex items-center justify-between gap-3 text-[12px] font-bold">
                   <span className="text-ink-soft">
                     {t("progress", {
                       filled: validation.requiredFilled,
@@ -741,17 +741,17 @@ export function DocumentWorkspace({
                       type="button"
                       onClick={() => goToStep(step.group)}
                       className={cn(
-                        "inline-flex shrink-0 items-center gap-1.5 rounded-full border px-2.5 py-1.5 text-micro font-bold transition-colors",
+                        "inline-flex shrink-0 items-center gap-1.5 rounded-full border px-2.5 py-1.5 text-[12px] font-bold transition-colors",
                         done
                           ? "border-[color:var(--success)] bg-[color:var(--success-soft)] text-[color:var(--success)]"
                           : "border-border bg-card text-ink-soft hover:border-[color:var(--input)] hover:text-ink",
                       )}
                     >
-                      <span className="grid size-4 place-items-center rounded-full bg-secondary text-micro font-extrabold text-ink">
+                      <span className="grid size-4 place-items-center rounded-full bg-secondary text-[12px] font-extrabold text-ink">
                         {done ? <Check className="size-2.5" strokeWidth={3} aria-hidden="true" /> : step.number}
                       </span>
                       {tf(`groups.${step.group}`)}
-                      <span className="font-mono text-caption font-medium text-ink-muted">
+                      <span className="font-mono text-[12px] opacity-70">
                         {step.filled}/{step.fields.length}
                       </span>
                     </button>
@@ -762,7 +762,7 @@ export function DocumentWorkspace({
             <div className="mt-3 flex items-center justify-between gap-3 border-t border-border/70 pt-2.5">
               <p
                 className={cn(
-                  "inline-flex items-center gap-1.5 text-micro font-bold",
+                  "inline-flex items-center gap-1.5 text-[12px] font-bold",
                   hasDraft ? "text-[color:var(--success)]" : "text-ink-muted",
                 )}
                 aria-live="polite"
@@ -776,7 +776,7 @@ export function DocumentWorkspace({
                 )}
                 {statusText}
               </p>
-              <span className="hidden items-center gap-1 text-micro font-bold text-ink-muted sm:inline-flex">
+              <span className="hidden items-center gap-1 text-[12px] font-bold text-ink-muted sm:inline-flex">
                 <LockKeyhole className="size-2.5" aria-hidden="true" />
                 {t("privacyStrong")}
               </span>
@@ -788,8 +788,8 @@ export function DocumentWorkspace({
               <div className="flex min-w-0 items-start gap-2">
                 <Sparkles className="mt-0.5 size-4 shrink-0 text-[color:var(--cat)]" aria-hidden="true" />
                 <div className="min-w-0">
-                  <p className="text-caption font-extrabold text-ink">{t("fillExampleTitle")}</p>
-                  <p className="mt-0.5 text-caption leading-normal text-ink-soft">{t("fillExampleHint")}</p>
+                  <p className="text-[12px] font-extrabold text-ink">{t("fillExampleTitle")}</p>
+                  <p className="mt-0.5 text-[12px] leading-4 text-ink-soft">{t("fillExampleHint")}</p>
                 </div>
               </div>
               <div className="flex flex-wrap gap-2">
@@ -797,7 +797,7 @@ export function DocumentWorkspace({
                   type="button"
                   variant="paper"
                   size="sm"
-                  className="h-9 gap-1.5 border-[color:var(--cat-border)] px-3 text-caption"
+                  className="h-9 gap-1.5 border-[color:var(--cat-border)] px-3 text-[12px]"
                   onClick={fillExample}
                 >
                   <Sparkles className="size-3.5" aria-hidden="true" />
@@ -807,7 +807,7 @@ export function DocumentWorkspace({
                   type="button"
                   variant="ghost"
                   size="sm"
-                  className="h-9 gap-1.5 px-2.5 text-caption"
+                  className="h-9 gap-1.5 px-2.5 text-[12px]"
                   onClick={reset}
                 >
                   <RotateCcw className="size-3.5" aria-hidden="true" />
@@ -831,7 +831,7 @@ export function DocumentWorkspace({
                     <div className="flex items-center gap-2">
                       <span
                         className={cn(
-                          "grid size-6 shrink-0 place-items-center rounded-full text-micro font-extrabold",
+                          "grid size-6 shrink-0 place-items-center rounded-full text-[12px] font-extrabold",
                           done
                             ? "bg-[color:var(--success-soft)] text-[color:var(--success)]"
                             : "bg-secondary text-ink",
@@ -840,13 +840,13 @@ export function DocumentWorkspace({
                         {done ? <Check className="size-3" strokeWidth={3} aria-hidden="true" /> : step.number}
                       </span>
                       <div>
-                        <p className="text-micro font-extrabold uppercase tracking-[0.14em] text-ink-muted">
+                        <p className="text-[12px] font-extrabold uppercase tracking-[0.14em] text-ink-muted">
                           {tf("stepLabel", { number: step.number })}
                         </p>
-                        <h3 className="text-btn font-extrabold text-ink">{tf(`groups.${step.group}`)}</h3>
+                        <h3 className="text-[12.5px] font-extrabold text-ink">{tf(`groups.${step.group}`)}</h3>
                       </div>
                     </div>
-                    <span className="shrink-0 font-mono text-micro font-bold tabular-nums text-ink-muted">
+                    <span className="shrink-0 font-mono text-[12px] font-bold tabular-nums text-ink-muted">
                       {step.required > 0
                         ? tf("stepCount", { filled: step.requiredFilled, total: step.required })
                         : `${step.filled}/${step.fields.length}`}
@@ -861,7 +861,7 @@ export function DocumentWorkspace({
                           type="button"
                           variant="ghost"
                           size="sm"
-                          className="h-9 gap-1.5 px-2 text-caption"
+                          className="h-9 gap-1.5 px-2 text-[12px]"
                           onClick={() => goToStep(steps[index - 1].group)}
                         >
                           <ArrowLeft className="size-3.5" aria-hidden="true" />
@@ -874,7 +874,7 @@ export function DocumentWorkspace({
                         type="button"
                         variant="outline"
                         size="sm"
-                        className="h-9 gap-1.5 px-2.5 text-caption"
+                        className="h-9 gap-1.5 px-2.5 text-[12px]"
                         onClick={() => goToStep(next.group)}
                       >
                         {tf("next")}: {tf(`groups.${next.group}`)}
@@ -890,7 +890,7 @@ export function DocumentWorkspace({
           <div className="border-t border-border bg-surface/60 p-4 sm:p-5">
             <p
               className={cn(
-                "mb-3 flex items-center gap-1.5 text-btn font-bold",
+                "mb-3 flex items-center gap-1.5 text-[12px] font-bold leading-4",
                 validation.valid ? "text-[color:var(--success)]" : "text-ink-muted",
               )}
             >
@@ -903,7 +903,7 @@ export function DocumentWorkspace({
             </p>
             {actions()}
             {error && (
-              <p className="mt-2.5 flex items-start gap-1.5 text-caption font-bold text-destructive" role="alert">
+              <p className="mt-2.5 flex items-start gap-1.5 text-[12px] font-bold text-destructive" role="alert">
                 <AlertCircle className="mt-0.5 size-3.5 shrink-0" aria-hidden="true" />
                 {error}
               </p>
@@ -923,7 +923,7 @@ export function DocumentWorkspace({
             <button
               type="button"
               onClick={() => setMobileView("form")}
-              className="inline-flex items-center justify-center gap-1.5 rounded-md py-2.5 text-caption font-extrabold text-ink-muted"
+              className="inline-flex items-center justify-center gap-1.5 rounded-md py-2.5 text-[12px] font-extrabold text-ink-muted"
             >
               <PenLine className="size-3.5" aria-hidden="true" />
               {t("mobileForm")}
@@ -932,7 +932,7 @@ export function DocumentWorkspace({
               type="button"
               onClick={() => setMobileView("preview")}
               aria-current="page"
-              className="inline-flex items-center justify-center gap-1.5 rounded-md bg-card py-2.5 text-caption font-extrabold text-ink shadow-soft"
+              className="inline-flex items-center justify-center gap-1.5 rounded-md bg-card py-2.5 text-[12px] font-extrabold text-ink shadow-soft"
             >
               <Eye className="size-3.5" aria-hidden="true" />
               {t("mobilePreview")}
@@ -962,13 +962,13 @@ export function DocumentWorkspace({
           <div className="flex items-start gap-2.5">
             <AlertTriangle className="mt-0.5 size-4 shrink-0 text-[color:var(--warning)]" aria-hidden="true" />
             <div className="min-w-0">
-              <h2 id="caveats-title" className="text-body font-extrabold text-ink">{t("caveatsTitle")}</h2>
-              <p className="mt-0.5 text-caption text-ink-soft">{t("caveatsSubtitle")}</p>
+              <h2 id="caveats-title" className="text-[13.5px] font-extrabold text-ink">{t("caveatsTitle")}</h2>
+              <p className="mt-0.5 text-[12px] leading-4 text-ink-soft">{t("caveatsSubtitle")}</p>
             </div>
           </div>
           <ul className="mt-3 grid gap-2 sm:grid-cols-2">
             {caveats.map((item) => (
-              <li key={item.text} className="flex items-start gap-2 text-btn leading-normal text-ink-soft">
+              <li key={item.text} className="flex items-start gap-2 text-[12px] leading-5 text-ink-soft">
                 <span className="mt-[7px] size-1.5 shrink-0 rounded-full bg-[color:var(--warning)]" aria-hidden="true" />
                 <span>
                   {item.text}
@@ -989,12 +989,12 @@ export function DocumentWorkspace({
         <section className="mt-4 rounded-xl border border-border bg-card p-4 shadow-soft sm:p-5" aria-labelledby="next-steps-title">
           <div className="flex items-center gap-2">
             <ListChecks className="size-4 text-[color:var(--finance)]" aria-hidden="true" />
-            <h2 id="next-steps-title" className="text-body font-extrabold text-ink">{t("nextStepsTitle")}</h2>
+            <h2 id="next-steps-title" className="text-[13.5px] font-extrabold text-ink">{t("nextStepsTitle")}</h2>
           </div>
           <ol className="mt-3 grid gap-2.5 sm:grid-cols-2">
             {nextSteps.map((step, index) => (
-              <li key={step} className="flex items-start gap-2.5 text-btn leading-normal text-ink-soft">
-                <span className="grid size-5 shrink-0 place-items-center rounded-full bg-secondary text-micro font-extrabold text-ink">{index + 1}</span>
+              <li key={step} className="flex items-start gap-2.5 text-[12px] leading-5 text-ink-soft">
+                <span className="grid size-5 shrink-0 place-items-center rounded-full bg-secondary text-[12px] font-extrabold text-ink">{index + 1}</span>
                 <span>{step}</span>
               </li>
             ))}

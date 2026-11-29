@@ -330,7 +330,7 @@ export function ResumePaper({ resume, label }: { resume: ResumeData; label: stri
               </footer>
             </div>
           </div>
-          <p className="mt-1 text-center text-micro font-bold text-ink-muted">A4 · {pageIndex + 1} / {pages.length}</p>
+          <p className="mt-1 text-center text-[12px] font-bold text-ink-muted">A4 · {pageIndex + 1} / {pages.length}</p>
         </div>
       ))}
     </div>

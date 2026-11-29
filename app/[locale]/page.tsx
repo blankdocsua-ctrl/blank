@@ -13,7 +13,6 @@ import { heroMessages } from "@/lib/client-messages";
 import { routing, type Locale } from "@/i18n/routing";
 import { DOCUMENTS } from "@/lib/documents";
 import { sortByPopularity } from "@/lib/popularity";
-import { SITUATIONS } from "@/lib/situations";
 import { getTool, INDEX_TOOLS, TOOL_ACCENTS, toolCardKey } from "@/lib/tools";
 import {
   absoluteUrl,
@@ -87,11 +86,6 @@ export default async function HomePage({ params }: PageProps) {
     { id: "appeals" as const, label: tc("appeals") },
   ];
 
-  const situations = SITUATIONS.map((item) => ({
-    href: item.href,
-    text: t(`situations.items.${item.key}`),
-  }));
-
   return (
     <>
       {/* ── Герой ─────────────────────────────────────────────────────── */}
@@ -109,13 +103,13 @@ export default async function HomePage({ params }: PageProps) {
             <p className="lede mt-5 max-w-[54ch]">{t("subtitle")}</p>
 
             <div className="mt-7 flex flex-col gap-3 sm:flex-row sm:items-center">
-              <Button asChild size="lg" className="group h-12 gap-2 px-5 text-sm">
+              <Button asChild size="lg" className="group h-12 gap-2 px-5 text-[14px]">
                 <a href="#documents">
                   {t("primaryCta")}
                   <ArrowRight className="size-4 transition-transform duration-200 group-hover:translate-x-0.5" aria-hidden="true" />
                 </a>
               </Button>
-              <Button asChild variant="outline" size="lg" className="group h-12 gap-2 px-5 text-sm">
+              <Button asChild variant="outline" size="lg" className="group h-12 gap-2 px-5 text-[14px]">
                 <Link href="/tools">
                   {t("secondaryCta")}
                   <ArrowUpRight className="size-4 transition-transform duration-200 group-hover:-translate-y-0.5 group-hover:translate-x-0.5" aria-hidden="true" />
@@ -123,7 +117,7 @@ export default async function HomePage({ params }: PageProps) {
               </Button>
             </div>
 
-            <p className="mt-6 inline-flex items-center gap-2 text-caption font-bold tracking-[0.01em] text-ink-muted">
+            <p className="mt-6 inline-flex items-center gap-2 text-[12px] font-bold tracking-[0.01em] text-ink-muted">
               <span className="size-1.5 rounded-full bg-[color:var(--finance)]" aria-hidden="true" />
               {t("trustLine")}
             </p>
@@ -137,7 +131,7 @@ export default async function HomePage({ params }: PageProps) {
         </div>
       </section>
 
-      {/* ── Два входи + ситуації ──────────────────────────────────────── */}
+      {/* ── Два входи ─────────────────────────────────────────────────── */}
       <section id="start" className="scroll-mt-24 py-12 sm:py-14" aria-labelledby="paths-title">
         <div className="container-page">
           <div className="flex flex-col justify-between gap-2 sm:flex-row sm:items-end">
@@ -145,7 +139,7 @@ export default async function HomePage({ params }: PageProps) {
               <p className="eyebrow">{t("paths.eyebrow")}</p>
               <h2 id="paths-title" className="section-title mt-2">{t("paths.title")}</h2>
             </div>
-            <p className="max-w-md text-caption leading-6 text-ink-soft">{t("paths.subtitle")}</p>
+            <p className="max-w-md text-[13px] leading-6 text-ink-soft">{t("paths.subtitle")}</p>
           </div>
 
           <div className="mt-6 grid gap-4 sm:grid-cols-2">
@@ -157,15 +151,15 @@ export default async function HomePage({ params }: PageProps) {
                 <span className="grid size-12 place-items-center rounded-xl bg-[color:var(--finance-soft)] text-[color:var(--finance)]">
                   <FileText className="size-5" aria-hidden="true" />
                 </span>
-                <span className="font-mono text-caption font-bold tracking-[0.06em] text-ink-muted" aria-hidden="true">
+                <span className="font-mono text-[12px] font-bold tracking-[0.06em] text-ink-muted" aria-hidden="true">
                   {DOCUMENTS.length.toString().padStart(2, "0")}
                 </span>
               </div>
-              <h3 className="mt-5 text-2xl font-extrabold tracking-[-0.03em] text-ink">{t("paths.documentsTitle")}</h3>
-              <p className="mt-2 max-w-[46ch] text-caption leading-6 text-ink-soft">{t("paths.documentsText")}</p>
+              <h3 className="mt-5 text-[22px] font-extrabold tracking-[-0.03em] text-ink">{t("paths.documentsTitle")}</h3>
+              <p className="mt-2 max-w-[46ch] text-[13px] leading-6 text-ink-soft">{t("paths.documentsText")}</p>
               <div className="mt-auto flex flex-wrap items-center justify-between gap-3 border-t border-border/70 pt-4">
-                <span className="text-micro font-bold text-ink-muted">{t("paths.documentsMeta")}</span>
-                <span className="inline-flex items-center gap-1 text-caption font-extrabold text-[color:var(--finance)]">
+                <span className="text-[12px] font-bold text-ink-muted">{t("paths.documentsMeta")}</span>
+                <span className="inline-flex items-center gap-1 text-[12px] font-extrabold text-[color:var(--finance)]">
                   {t("paths.documentsCta")}
                   <ArrowRight className="size-3.5 transition-transform duration-200 group-hover:translate-x-0.5" aria-hidden="true" />
                 </span>
@@ -180,39 +174,20 @@ export default async function HomePage({ params }: PageProps) {
                 <span className="grid size-12 place-items-center rounded-xl bg-[color:var(--work-soft)] text-[color:var(--work)]">
                   <Calculator className="size-5" aria-hidden="true" />
                 </span>
-                <span className="font-mono text-caption font-bold tracking-[0.06em] text-ink-muted" aria-hidden="true">
+                <span className="font-mono text-[12px] font-bold tracking-[0.06em] text-ink-muted" aria-hidden="true">
                   {INDEX_TOOLS.length.toString().padStart(2, "0")}
                 </span>
               </div>
-              <h3 className="mt-5 text-2xl font-extrabold tracking-[-0.03em] text-ink">{t("paths.toolsTitle")}</h3>
-              <p className="mt-2 max-w-[46ch] text-caption leading-6 text-ink-soft">{t("paths.toolsText")}</p>
+              <h3 className="mt-5 text-[22px] font-extrabold tracking-[-0.03em] text-ink">{t("paths.toolsTitle")}</h3>
+              <p className="mt-2 max-w-[46ch] text-[13px] leading-6 text-ink-soft">{t("paths.toolsText")}</p>
               <div className="mt-auto flex flex-wrap items-center justify-between gap-3 border-t border-border/70 pt-4">
-                <span className="text-micro font-bold text-ink-muted">{t("paths.toolsMeta")}</span>
-                <span className="inline-flex items-center gap-1 text-caption font-extrabold text-[color:var(--work)]">
+                <span className="text-[12px] font-bold text-ink-muted">{t("paths.toolsMeta")}</span>
+                <span className="inline-flex items-center gap-1 text-[12px] font-extrabold text-[color:var(--work)]">
                   {t("paths.toolsCta")}
                   <ArrowRight className="size-3.5 transition-transform duration-200 group-hover:translate-x-0.5" aria-hidden="true" />
                 </span>
               </div>
             </Link>
-          </div>
-
-          <div className="mt-4 rounded-xl border border-border/80 bg-surface/50 p-4 sm:p-5">
-            <div className="flex flex-col justify-between gap-1 sm:flex-row sm:items-baseline">
-              <h3 id="situations-title" className="text-caption font-extrabold text-ink">{t("situations.title")}</h3>
-              <p className="text-micro font-bold text-ink-muted">{t("situations.hint")}</p>
-            </div>
-            <div className="mt-3 grid gap-2 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-              {situations.map((item) => (
-                <Link
-                  key={item.href}
-                  href={item.href}
-                  className="group flex min-h-[54px] items-start justify-between gap-3 rounded-lg border border-border bg-card p-2.5 text-caption font-bold leading-[1.45] text-ink transition-colors hover:border-[color:var(--finance-border)] hover:bg-[color:var(--finance-soft)]/50"
-                >
-                  <span>{item.text}</span>
-                  <ArrowUpRight className="mt-0.5 size-3.5 shrink-0 text-ink-muted transition-colors group-hover:text-[color:var(--finance)]" aria-hidden="true" />
-                </Link>
-              ))}
-            </div>
           </div>
         </div>
       </section>
@@ -224,9 +199,9 @@ export default async function HomePage({ params }: PageProps) {
             <div>
               <p className="eyebrow">{t("tools.eyebrow")}</p>
               <h2 id="home-tools-title" className="section-title mt-2">{t("tools.title")}</h2>
-              <p className="mt-2 max-w-xl text-caption leading-6 text-ink-soft">{t("tools.subtitle")}</p>
+              <p className="mt-2 max-w-xl text-[13px] leading-6 text-ink-soft">{t("tools.subtitle")}</p>
             </div>
-            <Button asChild variant="outline" size="sm" className="h-10 shrink-0 gap-1.5 self-start px-3.5 text-caption sm:self-auto">
+            <Button asChild variant="outline" size="sm" className="h-10 shrink-0 gap-1.5 self-start px-3.5 text-[12px] sm:self-auto">
               <Link href="/tools">
                 {t("tools.all")}
                 <ArrowRight className="size-3.5" aria-hidden="true" />
@@ -251,11 +226,11 @@ export default async function HomePage({ params }: PageProps) {
                     </span>
                     <ArrowUpRight className="size-4 text-ink-muted transition-transform duration-200 group-hover:-translate-y-0.5 group-hover:translate-x-0.5" aria-hidden="true" />
                   </div>
-                  <p className="mt-4 text-micro font-extrabold uppercase tracking-[0.14em]" style={{ color: accent.color }}>
+                  <p className="mt-4 text-[12px] font-extrabold uppercase tracking-[0.14em]" style={{ color: accent.color }}>
                     {tt(`categories.${tool.category}`)}
                   </p>
-                  <h3 className="mt-1 text-sm font-extrabold leading-normal text-ink">{tt(`items.${cardKey}.title`)}</h3>
-                  <p className="mt-1.5 line-clamp-2 text-caption leading-[1.5] text-ink-muted">{tt(`items.${cardKey}.short`)}</p>
+                  <h3 className="mt-1 text-[14.5px] font-extrabold leading-5 text-ink">{tt(`items.${cardKey}.title`)}</h3>
+                  <p className="mt-1.5 line-clamp-2 text-[12px] leading-[1.5] text-ink-muted">{tt(`items.${cardKey}.short`)}</p>
                 </Link>
               );
             })}
@@ -270,9 +245,9 @@ export default async function HomePage({ params }: PageProps) {
             <div>
               <p className="eyebrow">{t("catalog.eyebrow")}</p>
               <h2 className="section-title mt-2">{t("catalog.title")}</h2>
-              <p className="mt-2 max-w-xl text-caption leading-6 text-ink-soft">{t("catalog.subtitle")}</p>
+              <p className="mt-2 max-w-xl text-[13px] leading-6 text-ink-soft">{t("catalog.subtitle")}</p>
             </div>
-            <p className="inline-flex shrink-0 items-center gap-1.5 self-start rounded-full border border-[color:var(--finance-border)] bg-[color:var(--finance-soft)] px-3 py-1.5 text-micro font-extrabold text-[color:var(--finance)] sm:self-auto">
+            <p className="inline-flex shrink-0 items-center gap-1.5 self-start rounded-full border border-[color:var(--finance-border)] bg-[color:var(--finance-soft)] px-3 py-1.5 text-[12px] font-extrabold text-[color:var(--finance)] sm:self-auto">
               <span className="size-1.5 rounded-full bg-[color:var(--finance)]" aria-hidden="true" />
               {t("catalog.freeBadge")}
             </p>
@@ -292,7 +267,7 @@ export default async function HomePage({ params }: PageProps) {
             />
           </div>
 
-          <p className="mt-10 max-w-[70ch] border-t border-border/70 pt-4 text-caption text-ink-muted">
+          <p className="mt-10 max-w-3xl border-t border-border/70 pt-4 text-[12px] leading-5 text-ink-muted">
             {t("disclaimer")}
           </p>
         </div>

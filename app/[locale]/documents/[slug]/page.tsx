@@ -154,7 +154,7 @@ export default async function DocumentPage({ params }: PageProps) {
           <div className="container-page">
             <nav
               aria-label={t("breadcrumbLabel")}
-              className="flex flex-wrap items-center gap-1.5 text-micro font-bold text-ink-muted"
+              className="flex flex-wrap items-center gap-1.5 text-[12px] font-bold text-ink-muted"
             >
               <Link href="/" className="transition-colors hover:text-primary">
                 {t("breadcrumbHome")}
@@ -177,25 +177,25 @@ export default async function DocumentPage({ params }: PageProps) {
                     <FileCheck2 className="size-3" aria-hidden="true" />
                     {t("introBadge")}
                   </Badge>
-                  <span className="inline-flex items-center gap-1 rounded-full border border-[color:var(--personal-border)] bg-[color:var(--personal-soft)] px-2.5 py-1 text-micro font-extrabold uppercase tracking-[0.06em] text-[color:var(--personal)]">
+                  <span className="inline-flex items-center gap-1 rounded-full border border-[color:var(--personal-border)] bg-[color:var(--personal-soft)] px-2.5 py-1 text-[12px] font-extrabold uppercase tracking-[0.06em] text-[color:var(--personal)]">
                     <ShieldCheck className="size-2.5" aria-hidden="true" />
                     {tn("local")}
                   </span>
                 </div>
-                <h1 className="mt-4 max-w-[26ch] text-h1 font-extrabold leading-[1.06] tracking-[-0.04em] text-ink sm:text-h1 lg:text-h1">
+                <h1 className="mt-4 max-w-[26ch] text-[1.85rem] font-extrabold leading-[1.06] tracking-[-0.04em] text-ink sm:text-[2.25rem] lg:text-[2.6rem]">
                   {title}
                 </h1>
-                <p className="mt-3 max-w-[68ch] text-body text-ink-soft">
+                <p className="mt-3 max-w-[62ch] text-[13.5px] leading-6 text-ink-soft sm:text-[14.5px] sm:leading-7">
                   {intro}
                 </p>
-                <p className="mt-2 max-w-[68ch] text-caption text-ink-muted">
+                <p className="mt-2 max-w-[62ch] text-[12px] leading-5 text-ink-muted">
                   <span className="font-extrabold text-ink-soft">{t("scenarioLabel")}</span> {scenario}
                 </p>
               </div>
 
               <div className="flex flex-wrap items-center gap-2 lg:justify-end">
                 <ShareButton title={title} />
-                <span className="inline-flex items-center gap-1.5 rounded-md border border-border bg-card/85 px-3 py-2 text-micro font-bold text-ink-muted">
+                <span className="inline-flex items-center gap-1.5 rounded-md border border-border bg-card/85 px-3 py-2 text-[12px] font-bold text-ink-muted">
                   <FileText className="size-3.5" aria-hidden="true" />
                   {t("formatsBadge")}
                 </span>
@@ -209,7 +209,7 @@ export default async function DocumentPage({ params }: PageProps) {
             <DocumentWorkspaceLoader doc={doc} title={title} />
           </NextIntlClientProvider>
 
-          <div className="mt-5 flex flex-col gap-2 rounded-lg border border-border bg-surface/60 px-4 py-3 text-caption leading-normal text-ink-muted sm:flex-row sm:items-center sm:justify-between">
+          <div className="mt-5 flex flex-col gap-2 rounded-lg border border-border bg-surface/60 px-4 py-3 text-[12px] leading-5 text-ink-muted sm:flex-row sm:items-center sm:justify-between">
             <p className="inline-flex items-start gap-2">
               <LockKeyhole className="mt-0.5 size-3.5 shrink-0 text-[color:var(--personal)]" aria-hidden="true" />
               <span>
@@ -228,29 +228,29 @@ export default async function DocumentPage({ params }: PageProps) {
             <div>
               <p className="eyebrow">{t("helpEyebrow")}</p>
               <h2 className="section-title mt-2">{t("helpTitle")}</h2>
-              <p className="mt-3 max-w-sm text-caption leading-6 text-ink-soft">{t("helpSubtitle")}</p>
+              <p className="mt-3 max-w-sm text-[13px] leading-6 text-ink-soft">{t("helpSubtitle")}</p>
             </div>
             <Accordion type="single" collapsible className="w-full">
               {help.map((item, index) => (
                 <AccordionItem key={item.q} value={`help-${index}`}>
-                  <AccordionTrigger className="text-left text-body font-extrabold text-ink hover:no-underline">
+                  <AccordionTrigger className="text-left text-[13px] font-extrabold text-ink hover:no-underline">
                     {item.q}
                   </AccordionTrigger>
-                  <AccordionContent className="max-w-[70ch] text-body text-ink-soft">
+                  <AccordionContent className="text-[12.5px] leading-6 text-ink-soft">
                     {item.a}
                   </AccordionContent>
                 </AccordionItem>
               ))}
               {mistakes.length > 0 && (
                 <AccordionItem value="mistakes">
-                  <AccordionTrigger className="text-left text-body font-extrabold text-ink hover:no-underline">
+                  <AccordionTrigger className="text-left text-[13px] font-extrabold text-ink hover:no-underline">
                     {t("mistakesTitle")}
                   </AccordionTrigger>
                   <AccordionContent>
-                    <p className="mb-2 max-w-[70ch] text-body text-ink-soft">{t("mistakesSubtitle")}</p>
+                    <p className="mb-2 text-[12px] leading-5 text-ink-soft">{t("mistakesSubtitle")}</p>
                     <ul className="space-y-2">
                       {mistakes.map((mistake) => (
-                        <li key={mistake} className="flex items-start gap-2 text-body text-ink-soft">
+                        <li key={mistake} className="flex items-start gap-2 text-[12px] leading-5 text-ink-soft">
                           <span className="mt-[7px] size-1.5 shrink-0 rounded-full bg-[color:var(--warning)]" aria-hidden="true" />
                           <span>{mistake}</span>
                         </li>
@@ -269,7 +269,7 @@ export default async function DocumentPage({ params }: PageProps) {
               <h2 className="text-2xl font-extrabold tracking-[-0.03em] text-ink sm:text-3xl">
                 {t("relatedTitle")}
               </h2>
-              <p className="mt-1 text-caption text-ink-muted">{t("relatedText")}</p>
+              <p className="mt-1 text-[12px] text-ink-muted">{t("relatedText")}</p>
             </div>
             <Link href="/#documents" className="btn-link-arrow">
               {tn("allDocuments")}
@@ -282,7 +282,7 @@ export default async function DocumentPage({ params }: PageProps) {
             ))}
           </div>
 
-          <p className="mt-10 max-w-[70ch] border-t border-border/70 pt-4 text-caption text-ink-muted">
+          <p className="mt-10 max-w-3xl border-t border-border/70 pt-4 text-[12px] leading-5 text-ink-muted">
             {t("disclaimer")}
           </p>
         </section>

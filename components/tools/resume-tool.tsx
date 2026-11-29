@@ -84,7 +84,7 @@ function NativeSelect({
         id={id}
         value={value}
         onChange={(event) => onChange(event.target.value)}
-        className="h-9 w-full appearance-none rounded-md border border-input bg-card px-3 pr-8 text-caption font-bold text-ink outline-none transition-colors focus:border-ring focus:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background"
+        className="h-9 w-full appearance-none rounded-md border border-input bg-card px-3 pr-8 text-[12px] font-bold text-ink outline-none transition-colors focus:border-ring focus:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background"
       >
         {children}
       </select>
@@ -109,7 +109,7 @@ function MiniSwitch({ checked, onChange, label }: { checked: boolean; onChange: 
 }
 
 function SectionTitle({ children }: { children: React.ReactNode }) {
-  return <h3 className="flex items-center gap-2 text-micro font-extrabold uppercase tracking-[0.14em] text-ink-muted"><span className="size-1.5 rounded-full bg-[color:var(--tool-accent)]" aria-hidden="true" />{children}</h3>;
+  return <h3 className="flex items-center gap-2 text-[12px] font-extrabold uppercase tracking-[0.14em] text-ink-muted"><span className="size-1.5 rounded-full bg-[color:var(--tool-accent)]" aria-hidden="true" />{children}</h3>;
 }
 
 function LetterPaper({ resume, letter, label }: { resume: ResumeData; letter: CoverLetterData; label: string }) {
@@ -205,7 +205,7 @@ function ExportActions({
           {t("common.copyText")}
         </Button>
       </div>
-      <p className="mt-2 text-micro font-bold text-ink-muted">
+      <p className="mt-2 text-[12px] font-bold text-ink-muted">
         {t("common.exportMeta", { size: estimate, date })}
       </p>
     </div>
@@ -476,7 +476,7 @@ export function ResumeTool() {
           <div className="mx-auto max-w-[440px]">
             <LetterPaper resume={resume} letter={letter} label={t("letterPreview")} />
           </div>
-          {error && <p role="alert" className="text-caption font-bold text-destructive">{error}</p>}
+          {error && <p role="alert" className="text-[12px] font-bold text-destructive">{error}</p>}
         </div>
       );
     }
@@ -496,7 +496,7 @@ export function ResumeTool() {
         <div className="mx-auto max-w-[460px]">
           <ResumePaper resume={resume} label={t("preview")} />
         </div>
-        {error && <p role="alert" className="text-caption font-bold text-destructive">{error}</p>}
+        {error && <p role="alert" className="text-[12px] font-bold text-destructive">{error}</p>}
       </div>
     );
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -504,7 +504,7 @@ export function ResumeTool() {
 
   const controls = tab === "letter" ? (
     <div className="space-y-5">
-      <p className="rounded-md border border-[color:var(--tool-border)] bg-[color:var(--tool-soft)] px-3 py-2 text-caption leading-hint text-ink-soft">{labels.letterHint}</p>
+      <p className="rounded-md border border-[color:var(--tool-border)] bg-[color:var(--tool-soft)] px-3 py-2 text-[12px] leading-4 text-ink-soft">{labels.letterHint}</p>
       <ToolField label={labels.letterCompany} htmlFor="letter-company">
         <Input id="letter-company" value={letter.company} onChange={(event) => updateLetter((current) => ({ ...current, company: event.target.value }))} />
       </ToolField>
@@ -523,7 +523,7 @@ export function ResumeTool() {
           rows={12}
           value={letter.body}
           onChange={(event) => updateLetter((current) => ({ ...current, body: event.target.value }))}
-          className="min-h-[220px] text-caption leading-normal"
+          className="min-h-[220px] text-[12px] leading-5"
         />
       </ToolField>
       <Button
@@ -550,7 +550,7 @@ export function ResumeTool() {
                 role="radio"
                 aria-checked={resume.template === value}
                 onClick={() => update((current) => ({ ...current, template: value }))}
-                className={cn("rounded-md border px-2 py-2 text-micro font-extrabold transition-colors", resume.template === value ? "border-[color:var(--tool-accent)] bg-[color:var(--tool-soft)] text-[color:var(--tool-accent)]" : "border-border bg-card text-ink-soft hover:border-[color:var(--tool-border)]")}
+                className={cn("rounded-md border px-2 py-2 text-[12px] font-extrabold transition-colors", resume.template === value ? "border-[color:var(--tool-accent)] bg-[color:var(--tool-soft)] text-[color:var(--tool-accent)]" : "border-border bg-card text-ink-soft hover:border-[color:var(--tool-border)]")}
               >
                 {t(`templates.${value}`)}
               </button>
@@ -618,7 +618,7 @@ export function ResumeTool() {
             )}
           </div>
         )}
-        {resume.photoData && <p className="text-micro text-ink-muted">{t("photoHint")}</p>}
+        {resume.photoData && <p className="text-[12px] text-ink-muted">{t("photoHint")}</p>}
       </div>
 
       <div className="space-y-2">
@@ -628,12 +628,12 @@ export function ResumeTool() {
           <option value="en">{t("languages.en")}</option>
           <option value="pl">{t("languages.pl")}</option>
         </NativeSelect>
-        <p className="text-micro leading-hint text-ink-muted">{t("languageHint")}</p>
+        <p className="text-[12px] leading-4 text-ink-muted">{t("languageHint")}</p>
       </div>
 
       <div className="space-y-2">
         <SectionTitle>{t("sections")}</SectionTitle>
-        <p className="text-micro leading-hint text-ink-muted">{t("orderHint")}</p>
+        <p className="text-[12px] leading-4 text-ink-muted">{t("orderHint")}</p>
         <div className="space-y-1.5" role="list" aria-label={t("sections")}>
           {resume.order.map((key, index) => (
             <div
@@ -668,7 +668,7 @@ export function ResumeTool() {
               className="flex items-center gap-1.5 rounded-md border border-border bg-card px-2 py-1.5 focus-visible:border-ring"
             >
               <GripVertical className="size-3.5 shrink-0 cursor-grab text-ink-muted" aria-hidden="true" />
-              <span className="min-w-0 flex-1 truncate text-caption font-bold">{t(`sectionNames.${key}`)}</span>
+              <span className="min-w-0 flex-1 truncate text-[12px] font-bold">{t(`sectionNames.${key}`)}</span>
               <MiniSwitch checked={resume.visible[key]} onChange={(value) => toggleSection(key, value)} label={t(`sectionNames.${key}`)} />
               <button type="button" aria-label={t("moveUp", { name: t(`sectionNames.${key}`) })} disabled={index === 0} onClick={() => reorderSections(index, index - 1)} className="grid size-6 place-items-center rounded text-ink-muted hover:bg-secondary disabled:opacity-30">
                 <ArrowUp className="size-3" aria-hidden="true" />
@@ -703,12 +703,12 @@ export function ResumeTool() {
       <div className="space-y-2">
         <div className="flex items-center justify-between gap-2">
           <SectionTitle>{t("experience")}</SectionTitle>
-          <Button type="button" size="sm" variant="outline" className="h-7 gap-1 px-2 text-micro" onClick={addExperience}><Plus className="size-3" aria-hidden="true" />{t("add")}</Button>
+          <Button type="button" size="sm" variant="outline" className="h-7 gap-1 px-2 text-[12px]" onClick={addExperience}><Plus className="size-3" aria-hidden="true" />{t("add")}</Button>
         </div>
         {resume.experience.map((item, index) => (
           <div key={item.id} className="space-y-2 rounded-md border border-border bg-surface/40 p-2.5">
             <div className="flex items-center justify-between gap-2">
-              <span className="text-micro font-extrabold text-ink-muted">{t("itemNumber", { number: index + 1 })}</span>
+              <span className="text-[12px] font-extrabold text-ink-muted">{t("itemNumber", { number: index + 1 })}</span>
               <button type="button" onClick={() => deleteItem("experience", item.id)} aria-label={t("delete")} className="grid size-6 place-items-center rounded text-destructive hover:bg-destructive/10"><Trash2 className="size-3.5" aria-hidden="true" /></button>
             </div>
             <Input aria-label={t("fields.role")} placeholder={t("fields.role")} value={item.role} onChange={(event) => update((current) => ({ ...current, experience: updateAt(current.experience, index, { ...item, role: event.target.value }) }))} />
@@ -717,7 +717,7 @@ export function ResumeTool() {
               <Input aria-label={t("fields.start")} placeholder={t("fields.start")} value={item.start} onChange={(event) => update((current) => ({ ...current, experience: updateAt(current.experience, index, { ...item, start: event.target.value }) }))} />
               <Input aria-label={t("fields.end")} placeholder={t("fields.end")} value={item.end} disabled={item.current} onChange={(event) => update((current) => ({ ...current, experience: updateAt(current.experience, index, { ...item, end: event.target.value }) }))} />
             </div>
-            <label className="flex items-center gap-2 text-micro font-bold text-ink-soft">
+            <label className="flex items-center gap-2 text-[12px] font-bold text-ink-soft">
               <input type="checkbox" checked={item.current} onChange={(event) => update((current) => ({ ...current, experience: updateAt(current.experience, index, { ...item, current: event.target.checked }) }))} />
               {t("currentJob")}
             </label>
@@ -730,11 +730,11 @@ export function ResumeTool() {
       <div className="space-y-2">
         <div className="flex items-center justify-between gap-2">
           <SectionTitle>{t("education")}</SectionTitle>
-          <Button type="button" size="sm" variant="outline" className="h-7 gap-1 px-2 text-micro" onClick={addEducation}><Plus className="size-3" aria-hidden="true" />{t("add")}</Button>
+          <Button type="button" size="sm" variant="outline" className="h-7 gap-1 px-2 text-[12px]" onClick={addEducation}><Plus className="size-3" aria-hidden="true" />{t("add")}</Button>
         </div>
         {resume.education.map((item, index) => (
           <div key={item.id} className="space-y-2 rounded-md border border-border bg-surface/40 p-2.5">
-            <div className="flex items-center justify-between gap-2"><span className="text-micro font-extrabold text-ink-muted">{t("itemNumber", { number: index + 1 })}</span><button type="button" onClick={() => deleteItem("education", item.id)} aria-label={t("delete")} className="grid size-6 place-items-center rounded text-destructive hover:bg-destructive/10"><Trash2 className="size-3.5" aria-hidden="true" /></button></div>
+            <div className="flex items-center justify-between gap-2"><span className="text-[12px] font-extrabold text-ink-muted">{t("itemNumber", { number: index + 1 })}</span><button type="button" onClick={() => deleteItem("education", item.id)} aria-label={t("delete")} className="grid size-6 place-items-center rounded text-destructive hover:bg-destructive/10"><Trash2 className="size-3.5" aria-hidden="true" /></button></div>
             <Input aria-label={t("fields.institution")} placeholder={t("fields.institution")} value={item.institution} onChange={(event) => update((current) => ({ ...current, education: updateAt(current.education, index, { ...item, institution: event.target.value }) }))} />
             <Input aria-label={t("fields.degree")} placeholder={t("fields.degree")} value={item.degree} onChange={(event) => update((current) => ({ ...current, education: updateAt(current.education, index, { ...item, degree: event.target.value }) }))} />
             <div className="grid grid-cols-2 gap-2">
@@ -746,7 +746,7 @@ export function ResumeTool() {
       </div>
 
       <div className="space-y-2">
-        <div className="flex items-center justify-between gap-2"><SectionTitle>{t("skills")}</SectionTitle><Button type="button" size="sm" variant="outline" className="h-7 gap-1 px-2 text-micro" onClick={addSkill}><Plus className="size-3" aria-hidden="true" />{t("add")}</Button></div>
+        <div className="flex items-center justify-between gap-2"><SectionTitle>{t("skills")}</SectionTitle><Button type="button" size="sm" variant="outline" className="h-7 gap-1 px-2 text-[12px]" onClick={addSkill}><Plus className="size-3" aria-hidden="true" />{t("add")}</Button></div>
         {resume.skills.map((item, index) => (
           <div key={item.id} className="flex items-center gap-1.5">
             <Input aria-label={t("fields.skill")} value={item.name} placeholder={t("fields.skill")} onChange={(event) => update((current) => ({ ...current, skills: updateAt(current.skills, index, { ...item, name: event.target.value }) }))} />
@@ -757,7 +757,7 @@ export function ResumeTool() {
       </div>
 
       <div className="space-y-2">
-        <div className="flex items-center justify-between gap-2"><SectionTitle>{t("languagesTitle")}</SectionTitle><Button type="button" size="sm" variant="outline" className="h-7 gap-1 px-2 text-micro" onClick={addLanguage}><Plus className="size-3" aria-hidden="true" />{t("add")}</Button></div>
+        <div className="flex items-center justify-between gap-2"><SectionTitle>{t("languagesTitle")}</SectionTitle><Button type="button" size="sm" variant="outline" className="h-7 gap-1 px-2 text-[12px]" onClick={addLanguage}><Plus className="size-3" aria-hidden="true" />{t("add")}</Button></div>
         {resume.languages.map((item, index) => (
           <div key={item.id} className="flex items-center gap-1.5">
             <Input aria-label={t("fields.language")} value={item.name} placeholder={t("fields.language")} onChange={(event) => update((current) => ({ ...current, languages: updateAt(current.languages, index, { ...item, name: event.target.value }) }))} />
@@ -768,7 +768,7 @@ export function ResumeTool() {
       </div>
 
       <div className="space-y-2">
-        <div className="flex items-center justify-between gap-2"><SectionTitle>{t("certificates")}</SectionTitle><Button type="button" size="sm" variant="outline" className="h-7 gap-1 px-2 text-micro" onClick={addCertificate}><Plus className="size-3" aria-hidden="true" />{t("add")}</Button></div>
+        <div className="flex items-center justify-between gap-2"><SectionTitle>{t("certificates")}</SectionTitle><Button type="button" size="sm" variant="outline" className="h-7 gap-1 px-2 text-[12px]" onClick={addCertificate}><Plus className="size-3" aria-hidden="true" />{t("add")}</Button></div>
         {resume.certificates.map((item, index) => (
           <div key={item.id} className="space-y-1.5 rounded-md border border-border bg-surface/40 p-2">
             <div className="flex gap-1.5"><Input aria-label={t("fields.certificate")} value={item.name} placeholder={t("fields.certificate")} onChange={(event) => update((current) => ({ ...current, certificates: updateAt(current.certificates, index, { ...item, name: event.target.value }) }))} /><button type="button" onClick={() => deleteItem("certificates", item.id)} aria-label={t("delete")} className="grid size-7 shrink-0 place-items-center rounded text-destructive hover:bg-destructive/10"><Trash2 className="size-3.5" aria-hidden="true" /></button></div>
@@ -778,7 +778,7 @@ export function ResumeTool() {
       </div>
 
       <div className="space-y-2">
-        <div className="flex items-center justify-between gap-2"><SectionTitle>{t("projects")}</SectionTitle><Button type="button" size="sm" variant="outline" className="h-7 gap-1 px-2 text-micro" onClick={addProject}><Plus className="size-3" aria-hidden="true" />{t("add")}</Button></div>
+        <div className="flex items-center justify-between gap-2"><SectionTitle>{t("projects")}</SectionTitle><Button type="button" size="sm" variant="outline" className="h-7 gap-1 px-2 text-[12px]" onClick={addProject}><Plus className="size-3" aria-hidden="true" />{t("add")}</Button></div>
         {resume.projects.map((item, index) => (
           <div key={item.id} className="space-y-1.5 rounded-md border border-border bg-surface/40 p-2">
             <div className="flex gap-1.5"><Input aria-label={t("fields.project")} value={item.name} placeholder={t("fields.project")} onChange={(event) => update((current) => ({ ...current, projects: updateAt(current.projects, index, { ...item, name: event.target.value }) }))} /><button type="button" onClick={() => deleteItem("projects", item.id)} aria-label={t("delete")} className="grid size-7 shrink-0 place-items-center rounded text-destructive hover:bg-destructive/10"><Trash2 className="size-3.5" aria-hidden="true" /></button></div>
@@ -791,7 +791,7 @@ export function ResumeTool() {
       <div className="space-y-2 border-t border-border pt-3">
         {confirmReset ? (
           <div className="rounded-md border border-destructive/30 bg-destructive/5 p-2.5">
-            <p className="text-caption font-bold text-destructive">{t("resetConfirm")}</p>
+            <p className="text-[12px] font-bold text-destructive">{t("resetConfirm")}</p>
             <div className="mt-2 flex gap-2">
               <Button type="button" size="sm" variant="destructive" className="h-8" onClick={resetAll}>{t("resetYes")}</Button>
               <Button type="button" size="sm" variant="outline" className="h-8" onClick={() => setConfirmReset(false)}>{t("cancel")}</Button>
@@ -810,14 +810,14 @@ export function ResumeTool() {
 
   const tabs = (
     <div className="inline-flex rounded-lg border border-border bg-card p-1" role="tablist" aria-label={t("modes")}>
-      <button type="button" role="tab" aria-selected={tab === "resume"} onClick={() => setTab("resume")} className={cn("inline-flex h-8 items-center gap-1.5 rounded-md px-3 text-caption font-extrabold transition-colors", tab === "resume" ? "bg-ink text-card" : "text-ink-soft hover:bg-secondary")}>
+      <button type="button" role="tab" aria-selected={tab === "resume"} onClick={() => setTab("resume")} className={cn("inline-flex h-8 items-center gap-1.5 rounded-md px-3 text-[12px] font-extrabold transition-colors", tab === "resume" ? "bg-ink text-card" : "text-ink-soft hover:bg-secondary")}>
         <UserRound className="size-3.5" aria-hidden="true" />
         {t("resumeTab")}
       </button>
       <button type="button" role="tab" aria-selected={tab === "letter"} onClick={() => {
         setTab("letter");
         if (!letter.body) setLetter((current) => ({ ...current, body: buildCoverLetterBody(resume, current, resume.language) }));
-      }} className={cn("inline-flex h-8 items-center gap-1.5 rounded-md px-3 text-caption font-extrabold transition-colors", tab === "letter" ? "bg-ink text-card" : "text-ink-soft hover:bg-secondary")}>
+      }} className={cn("inline-flex h-8 items-center gap-1.5 rounded-md px-3 text-[12px] font-extrabold transition-colors", tab === "letter" ? "bg-ink text-card" : "text-ink-soft hover:bg-secondary")}>
         <Mail className="size-3.5" aria-hidden="true" />
         {t("letterTab")}
       </button>
@@ -825,7 +825,7 @@ export function ResumeTool() {
   );
 
   const statusBadge = (
-    <p className={cn("flex items-center gap-1.5 text-micro font-bold", status === "saved" ? "text-[color:var(--success)]" : "text-ink-muted")} aria-live="polite">
+    <p className={cn("flex items-center gap-1.5 text-[12px] font-bold", status === "saved" ? "text-[color:var(--success)]" : "text-ink-muted")} aria-live="polite">
       {status === "saving" ? <Loader2 className="size-3 animate-spin" aria-hidden="true" /> : <Check className="size-3" strokeWidth={3} aria-hidden="true" />}
       {statusText}
       {hasDraft && <span className="hidden text-ink-muted sm:inline">· {t("localOnly")}</span>}

@@ -319,21 +319,21 @@ const PreviewPane = forwardRef<DocumentPreviewHandle, {
       <button type="button" onClick={() => { setFitMode("custom"); setZoom((value) => Math.max(MIN_ZOOM, value - 10)); }} className="preview-control" aria-label={t("zoomOut")}>
         <Minus className="size-3.5" aria-hidden="true" />
       </button>
-      <output aria-live="polite" className="min-w-[46px] text-center font-mono text-caption font-extrabold tabular-nums text-ink">{zoom}%</output>
+      <output aria-live="polite" className="min-w-[46px] text-center font-mono text-[12px] font-extrabold tabular-nums text-ink">{zoom}%</output>
       <button type="button" onClick={() => { setFitMode("custom"); setZoom((value) => Math.min(MAX_ZOOM, value + 10)); }} className="preview-control" aria-label={t("zoomIn")}>
         <Plus className="size-3.5" aria-hidden="true" />
       </button>
       <span className="mx-0.5 h-5 w-px shrink-0 bg-border" aria-hidden="true" />
-      <button type="button" aria-pressed={fitMode === "width"} aria-label={t("fitWidth")} onClick={() => setFitMode("width")} className={cn("preview-control gap-1 px-2 text-micro font-bold", fitMode === "width" && "is-active")}>
+      <button type="button" aria-pressed={fitMode === "width"} aria-label={t("fitWidth")} onClick={() => setFitMode("width")} className={cn("preview-control gap-1 px-2 text-[12px] font-bold", fitMode === "width" && "is-active")}>
         <MoveHorizontal className="size-3.5 sm:hidden" aria-hidden="true" />
         <span className="hidden sm:inline">{t("fitWidth")}</span>
       </button>
-      <button type="button" aria-pressed={zoom === 100 && fitMode === "custom"} onClick={() => { setFitMode("custom"); setZoom(100); }} className={cn("preview-control px-2 text-micro font-bold", zoom === 100 && fitMode === "custom" && "is-active")}>100%</button>
-      <button type="button" aria-pressed={fitMode === "page"} aria-label={t("fitPage")} onClick={() => setFitMode("page")} className={cn("preview-control gap-1 px-2 text-micro font-bold", fitMode === "page" && "is-active")}>
+      <button type="button" aria-pressed={zoom === 100 && fitMode === "custom"} onClick={() => { setFitMode("custom"); setZoom(100); }} className={cn("preview-control px-2 text-[12px] font-bold", zoom === 100 && fitMode === "custom" && "is-active")}>100%</button>
+      <button type="button" aria-pressed={fitMode === "page"} aria-label={t("fitPage")} onClick={() => setFitMode("page")} className={cn("preview-control gap-1 px-2 text-[12px] font-bold", fitMode === "page" && "is-active")}>
         <Scan className="size-3.5" aria-hidden="true" />
         <span className="hidden sm:inline">{t("fitPage")}</span>
       </button>
-      <button type="button" onClick={onFullscreen} className="preview-control gap-1 px-2 text-micro font-bold" aria-label={fullscreen ? t("close") : t("fullscreen")}>
+      <button type="button" onClick={onFullscreen} className="preview-control gap-1 px-2 text-[12px] font-bold" aria-label={fullscreen ? t("close") : t("fullscreen")}>
         {fullscreen ? <Minimize2 className="size-3.5" aria-hidden="true" /> : <Maximize2 className="size-3.5" aria-hidden="true" />}
         <span className="hidden sm:inline">{fullscreen ? t("close") : t("fullscreen")}</span>
       </button>
@@ -343,7 +343,7 @@ const PreviewPane = forwardRef<DocumentPreviewHandle, {
       <button type="button" onClick={() => goToPage(page - 1)} disabled={page <= 1} className="preview-control disabled:opacity-35" aria-label={t("previousPage")}>
         <ChevronLeft className="size-3.5" aria-hidden="true" />
       </button>
-      <span className="shrink-0 whitespace-nowrap px-1 font-mono text-micro font-bold text-ink-soft">
+      <span className="shrink-0 whitespace-nowrap px-1 font-mono text-[12px] font-bold text-ink-soft">
         <span className="sm:hidden">{page} / {total}</span>
         <span className="hidden sm:inline">{t("pageOf", { current: page, total })}</span>
       </span>
@@ -481,11 +481,11 @@ export const DocumentPreview = forwardRef<DocumentPreviewHandle, Props>(function
   const actions = (compact = false) => (
     <div className={cn("flex flex-wrap items-center gap-1.5", compact && "justify-end")}> 
       <DocumentDownloadActions busy={busy} onDownload={onDownload} layout="inline" compact />
-      <Button type="button" variant="outline" size="sm" className="h-8 gap-1.5 bg-card px-2 text-micro" onClick={onCopyText}>
+      <Button type="button" variant="outline" size="sm" className="h-8 gap-1.5 bg-card px-2 text-[12px]" onClick={onCopyText}>
         {copied ? <Check className="size-3.5" aria-hidden="true" /> : <Copy className="size-3.5" aria-hidden="true" />}
         {t("copyText")}
       </Button>
-      <Button type="button" variant="outline" size="sm" className="h-8 gap-1.5 bg-card px-2 text-micro" onClick={onPrint}>
+      <Button type="button" variant="outline" size="sm" className="h-8 gap-1.5 bg-card px-2 text-[12px]" onClick={onPrint}>
         <Printer className="size-3.5" aria-hidden="true" />
         {t("print")}
       </Button>
@@ -497,13 +497,13 @@ export const DocumentPreview = forwardRef<DocumentPreviewHandle, Props>(function
       <div className={cn("paper-panel overflow-hidden lg:sticky lg:top-[84px]", fill && "max-lg:flex max-lg:h-full max-lg:flex-col max-lg:rounded-none max-lg:border-0 max-lg:shadow-none")}>
         <div className="flex flex-wrap items-center justify-between gap-2 border-b border-border bg-surface/60 px-4 py-3">
           <div>
-            <h2 className="flex items-center gap-1.5 text-caption font-extrabold text-ink">
+            <h2 className="flex items-center gap-1.5 text-[13.5px] font-extrabold text-ink">
               <Eye className="size-4 text-[color:var(--cat)]" aria-hidden="true" />
               {tw("previewTitle")}
             </h2>
-            <p className="mt-0.5 text-micro text-ink-muted">{t("liveHint")}</p>
+            <p className="mt-0.5 text-[12px] text-ink-muted">{t("liveHint")}</p>
           </div>
-          <span className="inline-flex items-center gap-1 rounded-full border border-border bg-card px-2.5 py-1 font-sans text-micro font-extrabold uppercase tracking-[0.08em] text-ink-muted">
+          <span className="inline-flex items-center gap-1 rounded-full border border-border bg-card px-2.5 py-1 font-sans text-[12px] font-extrabold uppercase tracking-[0.08em] text-ink-muted">
             A4
           </span>
         </div>
@@ -523,12 +523,12 @@ export const DocumentPreview = forwardRef<DocumentPreviewHandle, Props>(function
           <div ref={dialogRef} role="dialog" aria-modal="true" aria-label={t("dialogTitle")} className="mx-auto flex h-full w-full max-w-[1500px] flex-col overflow-hidden rounded-xl border border-border bg-card shadow-lift">
             <div className="flex flex-wrap items-start justify-between gap-2 border-b border-border px-3 py-2.5">
               <div>
-                <h2 className="text-sm font-extrabold text-ink">{t("dialogTitle")}</h2>
-                <p className="text-micro text-ink-muted">{label}</p>
+                <h2 className="text-[14px] font-extrabold text-ink">{t("dialogTitle")}</h2>
+                <p className="text-[12px] text-ink-muted">{label}</p>
               </div>
               <div className="flex flex-wrap items-center gap-1.5">
                 {actions(true)}
-                <Button ref={closeRef} type="button" variant="secondary" size="sm" className="h-8 gap-1.5 px-2 text-micro" onClick={() => setFullscreen(false)} aria-label={t("close")}>
+                <Button ref={closeRef} type="button" variant="secondary" size="sm" className="h-8 gap-1.5 px-2 text-[12px]" onClick={() => setFullscreen(false)} aria-label={t("close")}>
                   <X className="size-3.5" aria-hidden="true" />
                   {t("close")}
                 </Button>

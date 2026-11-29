@@ -33,7 +33,7 @@ function Block({ block, field }: { block: DocumentBlock; field?: string }) {
               <p key={index} className="break-words text-[10pt] leading-[1.35] text-[color:var(--doc-soft)]">
                 {item.text}
                 {item.hint && (
-                  <span className="ml-1 align-baseline text-[8pt] italic text-[color:var(--doc-hint)]">{item.hint}</span>
+                  <span className="ml-1 align-baseline text-[9pt] italic text-[color:var(--doc-hint)]">{item.hint}</span>
                 )}
               </p>
             ))}

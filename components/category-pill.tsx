@@ -14,7 +14,7 @@ export function CategoryPill({
     <span
       data-category={category}
       className={cn(
-        "inline-flex items-center gap-1.5 rounded-full border px-2.5 py-1 text-micro font-extrabold uppercase tracking-[0.08em] cat-bg cat-text cat-border",
+        "inline-flex items-center gap-1.5 rounded-full border px-2.5 py-1 text-[12px] font-extrabold uppercase tracking-[0.08em] cat-bg cat-text cat-border",
         className,
       )}
     >
