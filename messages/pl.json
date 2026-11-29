@@ -15,6 +15,14 @@
     "drafts": "Wersje robocze",
     "brand": "Dokumenty i narzędzia"
   },
+  "Theme": {
+    "label": "Zmień motyw",
+    "toDark": "Ciemny motyw",
+    "toLight": "Jasny motyw",
+    "menu": "Wygląd",
+    "light": "Jasny",
+    "dark": "Ciemny"
+  },
   "Language": {
     "label": "Język",
     "switch": "Zmień język",
@@ -48,82 +56,72 @@
     "secondaryCta": "Otwórz narzędzia",
     "privacyPill": "Dane pozostają w przeglądarce",
     "preview": {
-      "badge": "Dokument na żywo",
-      "title": "РОЗПИСКА",
-      "city": "м. Київ, 26 листопада 2026 р.",
-      "fieldName": "Pożyczkobiorca",
-      "name": "Олена Коваленко",
-      "amount": "25 000,00 грн",
-      "amountWords": "двадцять п’ять тисяч гривень 00 копійок",
-      "due": "Повернути до 20 грудня 2026 р.",
-      "signature": "Podpis",
+      "badge": "Żywy dokument",
+      "formats": "6 formatów · A4",
+      "example": "Przykład",
+      "title": "ЗАЯВА",
+      "autoCount": "Automatyczne liczenie",
+      "daysShort": "dni",
+      "signedBy": "Podpisano",
+      "signature": "podpis",
       "secure": "Generowanie w przeglądarce",
-      "servers": "0 serwerów",
-      "formats": "PDF · DOCX"
+      "servers": "0 serwerów"
     },
     "catalog": {
       "eyebrow": "Katalog",
       "title": "Wybierz potrzebny dokument",
-      "subtitle": "Dwanaście szablonów na typowe sytuacje. Wyszukiwanie i filtry działają od razu.",
-      "searchLabel": "Szukaj dokumentów",
-      "searchPlaceholder": "Na przykład pokwitowanie, reklamacja, zgoda…",
+      "subtitle": "Dwadzieścia szablonów na codzienne sytuacje. Filtry kategorii działają od razu.",
       "all": "Wszystkie",
       "found": "Znaleziono: {count}",
-      "emptyTitle": "Nic nie znaleziono",
-      "emptyText": "Spróbuj innej nazwy lub wyczyść filtr.",
       "clear": "Wyczyść wyszukiwanie",
       "create": "Utwórz",
-      "freeBadge": "12 szablonów · 3 języki"
+      "freeBadge": "20 szablonów · 3 języki"
     },
     "trustLine": "bezpłatnie • bez rejestracji • dane pozostają w przeglądarce",
     "disclaimer": "Szablony są udostępniane w celach informacyjnych i nie stanowią porady prawnej.",
     "situations": {
       "eyebrow": "Szybki start",
       "title": "Albo wybierz sytuację",
-      "subtitle": "Wybierz zdanie najbliższe Twojej sprawie — otworzy się właściwy szablon.",
-      "hint": "8 typowych sytuacji",
-      "items": [
-        {
-          "text": "Pożyczyłem pieniądze — potrzebuję pokwitowania",
-          "href": "/documents/rozpyska-otrymannya-koshtiv"
-        },
-        {
-          "text": "Spłacam dług — chcę potwierdzenia",
-          "href": "/documents/rozpyska-povernennya-borgu"
-        },
-        {
-          "text": "Chcę się zwolnić",
-          "href": "/documents/zayava-pro-zvilnennya"
-        },
-        {
-          "text": "Nie chcą dać mi urlopu",
-          "href": "/documents/zayava-na-vidpustku"
-        },
-        {
-          "text": "Wynajmuję mieszkanie",
-          "href": "/documents/akt-pryjomu-peredachi-kvartyry"
-        },
-        {
-          "text": "Sklep nie przyjmuje towaru",
-          "href": "/documents/pretenziya-tovar-nalezhnoi-yakosti"
-        },
-        {
-          "text": "Kupiłem wadliwy towar",
-          "href": "/documents/pretenziya-tovar-nenalezhnoi-yakosti"
-        },
-        {
-          "text": "Potrzebuję zgody na przetwarzanie danych",
-          "href": "/documents/zgoda-na-obrobku-personalnyh-danyh"
-        }
-      ]
+      "subtitle": "Wybierz zdanie najbliższe Twojej sytuacji — otworzy się właściwy dokument lub narzędzie.",
+      "hint": "28 sytuacji — 20 dokumentów i 8 narzędzi",
+      "items": {
+        "vacationDenied": "Nie chcą mi dać urlopu",
+        "quitJob": "Chcę się zwolnić",
+        "lentMoney": "Pożyczyłem pieniądze — potrzebuję pokwitowania",
+        "storeRefuses": "Sklep nie przyjmuje zwrotu",
+        "unpaidLeave": "Potrzebuję urlopu bezpłatnego",
+        "explainLate": "Szef żąda wyjaśnień na piśmie",
+        "repayDebt": "Oddaję dług — potrzebuję potwierdzenia",
+        "rentApartment": "Przyjmuję mieszkanie — protokół przekazania",
+        "brokenGoods": "Kupiłem wadliwy towar",
+        "collectParcel": "Chcę odebrać przesyłkę za kogoś",
+        "workReference": "Potrzebuję referencji z pracy",
+        "incomeProof": "Potrzebuję zaświadczenia o dochodach",
+        "employmentCopy": "Potrzebuję kopii dokumentacji pracy",
+        "partTime": "Chcę pracować na część etatu",
+        "remoteWork": "Chcę pracować zdalnie",
+        "dataConsent": "Potrzebuję zgody na przetwarzanie danych",
+        "revokeConsent": "Chcę wycofać zgodę na dane",
+        "publicInfo": "Potrzebuję informacji od urzędu",
+        "newJob": "Zaczynam pracę — potrzebuję podania",
+        "transferJob": "Chcę przejść na inne stanowisko",
+        "countDays": "Policz dni między datami",
+        "checkCalendar": "Sprawdź dni robocze i święta",
+        "makeQr": "Utwórz kod QR",
+        "makePassword": "Wygeneruj silne hasło",
+        "checkIban": "Sprawdź IBAN",
+        "checkCard": "Sprawdź numer karty",
+        "makeResume": "Zbuduj CV",
+        "makeInvoice": "Wystaw fakturę"
+      }
     },
     "paths": {
       "eyebrow": "Nawigacja",
       "title": "Od czego zacząć?",
       "subtitle": "Dwa działy: gotowe dokumenty do sytuacji prawnych i praktyczne narzędzia do codziennych obliczeń.",
       "documentsTitle": "Dokumenty",
-      "documentsText": "12 szablonów: pokwitowania, wnioski, reklamacje, protokoły i zgody. Wypełnij formularz i pobierz PDF lub Word.",
-      "documentsMeta": "12 szablonów · PDF i Word",
+      "documentsText": "20 szablonów: pokwitowania, podania, reklamacje, protokoły, pełnomocnictwa i wnioski. Wypełnij formularz i pobierz PDF lub Word.",
+      "documentsMeta": "20 szablonów · 6 formatów",
       "documentsCta": "Przejdź do dokumentów",
       "toolsTitle": "Narzędzia",
       "toolsText": "8 kalkulatorów i generatorów: daty, urlop, kod QR, hasło, IBAN, karta, CV i faktura.",
@@ -143,16 +141,18 @@
     "work": "Praca",
     "housing": "Mieszkanie",
     "consumer": "Prawa konsumenta",
-    "personal": "Dane osobowe"
+    "personal": "Dane osobowe",
+    "household": "Życie codzienne",
+    "appeals": "Wnioski"
   },
   "Form": {
-    "required": "To pole jest wymagane",
-    "amountInvalid": "Wpisz kwotę w formacie 1234,56",
-    "amountPositive": "Kwota musi być większa niż 0",
-    "amountTooLarge": "Kwota jest zbyt duża",
-    "positiveInteger": "Wpisz liczbę całkowitą większą niż 0",
-    "invalidDate": "Wpisz poprawną datę",
-    "dateOrder": "Data końcowa nie może być wcześniejsza niż data początkowa",
+    "required": "Wypełnij to pole — bez niego dokument nie powstanie.",
+    "amountInvalid": "Wpisz kwotę cyframi, na przykład 1250,50. Grosze po przecinku.",
+    "amountPositive": "Kwota musi być większa od zera. Usuń znak minus.",
+    "amountTooLarge": "Kwota jest zbyt duża. Sprawdź liczbę zer.",
+    "positiveInteger": "Wpisz liczbę całkowitą większą od zera, na przykład 14.",
+    "invalidDate": "Wybierz datę w kalendarzu lub wpisz ją jako dd.mm.rrrr.",
+    "dateOrder": "Data końcowa jest wcześniejsza niż początkowa. Zamień daty.",
     "selectPlaceholder": "Wybierz opcję",
     "amountPlaceholder": "0,00",
     "textPlaceholder": "Wpisz wartość",
@@ -163,15 +163,23 @@
       "dates": "Daty",
       "details": "Szczegóły"
     },
-    "futureDate": "Data nie może być w przyszłości",
+    "futureDate": "Ta data jeszcze nie nadeszła. Podaj dzisiejszą lub przeszłą.",
     "daysTooLarge": "Liczba dni nie może przekraczać zakresu kalendarzowego między datami. Sprawdź daty lub liczbę dni; dni świąteczne nie są wliczane.",
     "nameCaseHint": "Imiona i nazwiska nie odmieniają się automatycznie. Wpisz wymaganą formę ręcznie: „Do: Iwanenko I. I.”, „Od: Iwanenki I. I.”.",
-    "qualityWindowWarning": "Od daty odniesienia minęło ponad 14 dni. To ostrzeżenie, a nie błąd: PDF i DOCX nadal można wygenerować. Sprawdź, czy sprzedawca nie ustalił dłuższego terminu.",
-    "dateTooLate": "Ta data jest późniejsza niż powiązana data. Sprawdź kolejność dat."
+    "qualityWindowWarning": "Minęło ponad 14 dni od początku liczenia. To ostrzeżenie, nie błąd: pliki można utworzyć. Sprawdź, czy sprzedawca nie ustalił dłuższego terminu.",
+    "dateTooLate": "Ta data jest późniejsza niż powiązana. Sprawdź kolejność.",
+    "dateTooEarly": "Ta data jest wcześniejsza niż powiązana. Sprawdź kolejność.",
+    "requiredField": "Wymagane",
+    "optionalField": "Opcjonalne",
+    "example": "Przykład",
+    "stepLabel": "Krok {number}",
+    "stepCount": "{filled} z {total} wymaganych",
+    "back": "Wstecz",
+    "next": "Dalej"
   },
   "Workspace": {
     "formTitle": "Wypełnij formularz",
-    "formSubtitle": "Pola wymagane oznaczono *.",
+    "formSubtitle": "Kroki następują po sobie. Pola wymagane oznaczono *, opcjonalne podpisano słowem.",
     "previewTitle": "Podgląd dokumentu",
     "previewSubtitle": "Aktualizuje się podczas wpisywania",
     "previewCaption": "A4 · dokładna kopia przyszłego pliku",
@@ -202,17 +210,46 @@
     "fillExample": "Wypełnij przykładem",
     "copyText": "Kopiuj tekst",
     "copied": "Tekst skopiowany",
-    "exportMeta": "PDF · A4 · ~40 KB · szablon zaktualizowany {date}",
+    "exportMeta": "6 formatów · A4 · szablon zaktualizowano {date}",
     "caveatsTitle": "Kiedy ten szablon nie pasuje",
     "caveatsSubtitle": "Sprawdź swoją sytuację — być może potrzebujesz innego dokumentu.",
     "nextStepsTitle": "Co zrobić dalej",
-    "dateSpan": "{count, plural, one {Przedział kalendarzowy: # dzień} few {Przedział kalendarzowy: # dni} many {Przedział kalendarzowy: # dni} other {Przedział kalendarzowy: # dnia}}"
+    "dateSpan": "{count, plural, one {Przedział kalendarzowy: # dzień} few {Przedział kalendarzowy: # dni} many {Przedział kalendarzowy: # dni} other {Przedział kalendarzowy: # dnia}}",
+    "downloadOther": "Inne formaty",
+    "formats": {
+      "docx": {
+        "title": "Word (.docx)",
+        "hint": "Do edycji w Wordzie lub Google Docs"
+      },
+      "txt": {
+        "title": "Tekst (.txt)",
+        "hint": "Zwykły tekst bez formatowania"
+      },
+      "rtf": {
+        "title": "RTF (.rtf)",
+        "hint": "Otwiera się w Wordzie, LibreOffice i WordPadzie"
+      },
+      "html": {
+        "title": "HTML (.html)",
+        "hint": "Jeden plik gotowy do wydruku w przeglądarce"
+      },
+      "odt": {
+        "title": "ODT (.odt)",
+        "hint": "Otwarty format LibreOffice"
+      }
+    },
+    "progress": "Wypełniono {filled} z {total} wymaganych",
+    "progressLabel": "Postęp wypełniania formularza",
+    "stepsLabel": "Kroki formularza",
+    "fillExampleTitle": "Nie chcesz zaczynać od zera?",
+    "fillExampleHint": "Wstawimy realistyczny przykład do wszystkich pól — potem zamienisz go na swoje dane."
   },
   "DocumentPage": {
     "breadcrumbLabel": "Ścieżka nawigacji",
     "breadcrumbHome": "Strona główna",
     "breadcrumbDocuments": "Dokumenty",
     "introBadge": "Bezpłatny szablon",
+    "scenarioLabel": "Kiedy będzie potrzebne:",
     "helpEyebrow": "Krótko",
     "helpTitle": "Pomoc",
     "helpSubtitle": "Odpowiedzi na najczęstsze pytania o ten dokument.",
@@ -220,7 +257,8 @@
     "relatedText": "Inne szablony na typowe sytuacje.",
     "disclaimer": "Szablony są udostępniane w celach informacyjnych i nie stanowią porady prawnej. Sprawdź aktualne wymagania i w razie potrzeby skonsultuj się z prawnikiem.",
     "mistakesTitle": "Typowe błędy",
-    "mistakesSubtitle": "Najczęstsze błędy, przez które dokument trzeba przerabiać."
+    "mistakesSubtitle": "Najczęstsze błędy, przez które dokument trzeba przerabiać.",
+    "formatsBadge": "A4 · 6 formatów"
   },
   "TemplateNotice": {
     "title": "Tekst prawny jest w języku ukraińskim",
@@ -305,7 +343,8 @@
         "Podpisz odręcznie; pożyczkobiorca podpisuje oba egzemplarze.",
         "Przekaż pieniądze dopiero po podpisaniu i zachowaj jeden egzemplarz.",
         "Zachowaj kopię i dowód przelewu, jeśli pieniądze trafiły na kartę."
-      ]
+      ],
+      "scenario": "Pożyczasz pieniądze i chcesz pisemnego potwierdzenia."
     },
     "rozpyska-povernennya-borgu": {
       "title": "Pokwitowanie zwrotu długu",
@@ -370,7 +409,8 @@
         "Pożyczkodawca podpisuje odręcznie.",
         "Zwróć pożyczkobiorcy oryginał poprzedniego pokwitowania lub opisz przyczynę.",
         "Zachowaj kopię i potwierdzenie przelewu."
-      ]
+      ],
+      "scenario": "Oddajesz dług i chcesz zamknąć zobowiązanie."
     },
     "zayava-na-vidpustku": {
       "title": "Wniosek o urlop wypoczynkowy",
@@ -431,7 +471,8 @@
         "days": "Liczba dni kalendarzowych urlopu. Dni świąteczne przypadające w tym okresie nie są wliczane.",
         "vacationYear": "Na przykład: 2026–2027 albo od 01.04.2026 do 31.03.2027.",
         "applicantPosition": "Opcjonalnie. Na przykład: menedżer sprzedaży. Stanowisko pojawi się w nagłówku po „Od”."
-      }
+      },
+      "scenario": "Planujesz urlop i potrzebujesz pisemnego podania."
     },
     "zayava-vidpustka-za-vlasnyi-rakhunok": {
       "title": "Wniosek o urlop bezpłatny",
@@ -496,7 +537,8 @@
       "hints": {
         "days": "Liczba dni kalendarzowych urlopu. Dni świąteczne przypadające w tym okresie nie są wliczane.",
         "applicantPosition": "Opcjonalnie. Na przykład: menedżer sprzedaży. Stanowisko pojawi się w nagłówku po „Od”."
-      }
+      },
+      "scenario": "Potrzebujesz urlopu bezpłatnego."
     },
     "zayava-pro-zvilnennya": {
       "title": "Wniosek o rozwiązanie umowy o pracę",
@@ -547,7 +589,8 @@
         "Uzyskaj oznaczenie przyjęcia.",
         "Zachowaj kopię wniosku.",
         "W ostatnim dniu odbierz zarządzenie, dokumenty stażowe i pełne rozliczenie."
-      ]
+      ],
+      "scenario": "Postanawiasz się zwolnić."
     },
     "poyasnyuvalna-zapyska": {
       "title": "Wyjaśnienie pisemne",
@@ -603,7 +646,8 @@
       ],
       "hints": {
         "applicantPosition": "Opcjonalnie. Na przykład: menedżer sprzedaży. Stanowisko pojawi się w nagłówku po „Od”."
-      }
+      },
+      "scenario": "Musisz pisemnie wyjaśnić zdarzenie w pracy."
     },
     "zayava-na-pryjom-na-robotu": {
       "title": "Wniosek o zatrudnienie",
@@ -614,7 +658,7 @@
       "fields": {
         "company": "Nazwa firmy",
         "managerName": "Imię i nazwisko kierownika (celownik)",
-        "applicantPosition": "Stanowisko wnioskodawcy (dopełniacz, opcjonalnie)",
+        "applicantPosition": "Stanowisko (dopełniacz, opcjonalnie)",
         "applicantName": "Imię i nazwisko wnioskodawcy (dopełniacz)",
         "position": "Stanowisko (dopełniacz)",
         "startDate": "Data rozpoczęcia pracy"
@@ -656,7 +700,11 @@
         "Złóż wniosek kierownikowi.",
         "Podpisz umowę o pracę i zapoznaj się z zarządzeniem.",
         "Zachowaj kopię wniosku."
-      ]
+      ],
+      "scenario": "Zaczynasz pracę i potrzebujesz podania.",
+      "hints": {
+        "applicantPosition": "Opcjonalnie. Stanowisko pojawi się w nagłówku po „od”."
+      }
     },
     "zayava-pro-perevedennya": {
       "title": "Wniosek o przeniesienie",
@@ -670,7 +718,8 @@
         "applicantName": "Imię i nazwisko pracownika (dopełniacz)",
         "currentPosition": "Obecne stanowisko (dopełniacz)",
         "newPosition": "Nowe stanowisko (dopełniacz)",
-        "date": "Data przeniesienia"
+        "date": "Data przeniesienia",
+        "applicantPosition": "Stanowisko (dopełniacz, opcjonalnie)"
       },
       "help": [
         {
@@ -707,7 +756,11 @@
         "Złóż wniosek do kierownika.",
         "Poczekaj na zarządzenie i zapoznaj się z nim.",
         "Zachowaj kopię wniosku."
-      ]
+      ],
+      "scenario": "Przechodzisz na inne stanowisko.",
+      "hints": {
+        "applicantPosition": "Opcjonalnie. Stanowisko pojawi się w nagłówku po „od”."
+      }
     },
     "akt-pryjomu-peredachi-kvartyry": {
       "title": "Protokół przekazania mieszkania",
@@ -763,7 +816,8 @@
         "Sfotografuj liczniki i usterki.",
         "Podpisz dwa egzemplarze.",
         "Zachowaj kopię protokołu i zdjęcia."
-      ]
+      ],
+      "scenario": "Przekazujesz lub przyjmujesz mieszkanie."
     },
     "pretenziya-tovar-nalezhnoi-yakosti": {
       "title": "Wniosek o wymianę towaru pełnowartościowego",
@@ -861,7 +915,8 @@
         "receiptDetails": "Jeśli nie masz paragonu, pozostaw pole puste — wzmianka nie pojawi się w dokumencie.",
         "purchasedOnline": "Włącz, jeśli towar zamówiono online. Wtedy 14 dni liczymy od daty otrzymania, a nie od daty zakupu.",
         "receivedDate": "Data faktycznego otrzymania towaru. Przy zakupie online rozpoczyna liczenie 14 dni."
-      }
+      },
+      "scenario": "Kupiłeś rzecz, która nie pasuje."
     },
     "pretenziya-tovar-nenalezhnoi-yakosti": {
       "title": "Reklamacja dotycząca towaru wadliwego",
@@ -940,7 +995,8 @@
         "Złóż reklamację za podpisem.",
         "Zażądaj pisemnej odpowiedzi.",
         "W razie odmowy zwróć się do inspekcji handlowej lub do sądu."
-      ]
+      ],
+      "scenario": "Towar okazał się wadliwy."
     },
     "zgoda-na-obrobku-personalnyh-danyh": {
       "title": "Zgoda na przetwarzanie danych osobowych",
@@ -954,7 +1010,8 @@
         "dataList": "Wykaz danych osobowych",
         "purpose": "Cel przetwarzania",
         "term": "Okres przetwarzania",
-        "ownerAddress": "Adres administratora danych"
+        "ownerAddress": "Adres administratora danych",
+        "date": "Data zgody"
       },
       "help": [
         {
@@ -991,7 +1048,585 @@
         "Ustal wykaz danych i cel.",
         "Podpisz dwa egzemplarze.",
         "Zachowaj kopię z potwierdzeniem odbioru."
-      ]
+      ],
+      "scenario": "Potrzebujesz pisemnej zgody na przetwarzanie danych."
+    },
+    "dovirenist-na-otrymannya-korespondentsiyi": {
+      "title": "Pełnomocnictwo do odbioru poczty i dokumentów",
+      "short": "Pozwala zaufanej osobie odebrać za Ciebie listy, paczki i dokumenty.",
+      "intro": "Sporządź proste pisemne pełnomocnictwo — bez notariusza, jeśli chodzi tylko o pocztę i dokumenty.",
+      "metaTitle": "Pełnomocnictwo do odbioru korespondencji — bezpłatny szablon",
+      "metaDescription": "Pełnomocnictwo do odbioru listów, paczek i dokumentów: prosta forma pisemna, bezpłatne PDF i Word.",
+      "fields": {
+        "city": "Miejscowość",
+        "date": "Data pełnomocnictwa",
+        "principalName": "Imię i nazwisko mocodawcy",
+        "principalPassport": "Paszport mocodawcy",
+        "principalAddress": "Adres mocodawcy",
+        "representativeName": "Imię i nazwisko pełnomocnika",
+        "representativePassport": "Paszport pełnomocnika",
+        "representativeAddress": "Adres pełnomocnika",
+        "documents": "Co dokładnie może odebrać",
+        "institution": "Placówka lub oddział",
+        "validUntil": "Ważne do"
+      },
+      "hints": {
+        "documents": "Napisz konkretnie: „przesyłki pocztowe, listy polecone i dokumenty adresowane do …”.",
+        "institution": "Na przykład: oddział nr 12 Ukrposhty, ul. Antonowicza 24, Kijów.",
+        "validUntil": "Data, do której pełnomocnik może odbierać pocztę. Można podać przyszłą datę.",
+        "principalPassport": "Seria i numer lub numer ID-karty i data wydania.",
+        "representativePassport": "Seria i numer lub numer ID-karty i data wydania."
+      },
+      "help": [
+        {
+          "q": "Czy potrzebny jest notariusz?",
+          "a": "Nie, do listów, paczek i dokumentów wystarczy prosta forma pisemna. Samochody, nieruchomości, operacje bankowe i inne czynności wymagają notarialnego poświadczenia."
+        },
+        {
+          "q": "Kto może być pełnomocnikiem?",
+          "a": "Każda zdolna do czynności prawnych osoba, której ufasz. Podaj jej dane, paszport i adres."
+        },
+        {
+          "q": "Jak długo jest ważne?",
+          "a": "Decydujesz sam. Lepiej wskazać konkretną datę końcową."
+        },
+        {
+          "q": "Co zrobić, jeśli zmienisz zdanie?",
+          "a": "Odwołaj pełnomocnictwo pisemnie i poinformuj pełnomocnika oraz placówkę."
+        },
+        {
+          "q": "Czy można odebrać przekaz pieniężny?",
+          "a": "Operacje bankowe i przekazy wymagają pełnomocnictwa notarialnego."
+        }
+      ],
+      "caveats": [
+        {
+          "text": "Samochody, nieruchomości i operacje bankowe wymagają notarialnego poświadczenia."
+        },
+        {
+          "text": "Odbiór poczty firmowej może wymagać pełnomocnictwa od firmy."
+        },
+        {
+          "text": "Niektóre placówki mają własny formularz — sprawdź wcześniej."
+        }
+      ],
+      "mistakes": [
+        "Brak wskazania, co można odebrać.",
+        "Brak danych paszportowych pełnomocnika.",
+        "Przekonanie, że prosta forma wystarczy w banku lub do samochodu.",
+        "Brak daty ważności."
+      ],
+      "nextSteps": [
+        "Wydrukuj dwa egzemplarze.",
+        "Podpisz odręcznie.",
+        "Przekaż pełnomocnikowi kopię swojego paszportu.",
+        "Sprawdź, czy placówka akceptuje prostą formę."
+      ],
+      "scenario": "Nie możesz osobiście odebrać poczty."
+    },
+    "zapyt-na-publichnu-informatsiyu": {
+      "title": "Wniosek o udostępnienie informacji publicznej",
+      "short": "Oficjalny wniosek do urzędu, odpowiedź w ciągu 5 dni roboczych.",
+      "intro": "Poproś urząd o informację — ustawa daje 5 dni roboczych na odpowiedź.",
+      "metaTitle": "Wniosek o informację publiczną — bezpłatny szablon",
+      "metaDescription": "Wniosek o udostępnienie informacji publicznej: formularz, terminy odpowiedzi, bezpłatne PDF i Word.",
+      "fields": {
+        "authorityName": "Nazwa urzędu (dysponenta)",
+        "authorityAddress": "Adres urzędu",
+        "applicantName": "Imię i nazwisko wnioskodawcy",
+        "applicantAddress": "Adres wnioskodawcy",
+        "applicantEmail": "E-mail do odpowiedzi",
+        "applicantPhone": "Telefon (opcjonalnie)",
+        "infoRequested": "Jakiej informacji potrzebujesz",
+        "preferredForm": "W jakiej formie",
+        "deliveryMethod": "Jak odebrać odpowiedź",
+        "date": "Data wniosku"
+      },
+      "options": {
+        "preferredForm": {
+          "electronic": "Elektroniczna",
+          "paper": "Papierowa",
+          "copy": "Kopie dokumentów"
+        },
+        "deliveryMethod": {
+          "email": "E-mail",
+          "post": "Pocztą",
+          "inPerson": "Osobiście"
+        }
+      },
+      "hints": {
+        "infoRequested": "Opisz konkretnie: jakie dokumenty, za jaki okres, dotyczące jakiego obiektu.",
+        "applicantEmail": "Najszybszy sposób otrzymania odpowiedzi. Opcjonalny, jeśli podasz adres pocztowy.",
+        "date": "Data złożenia wniosku. Może być dzisiejsza."
+      },
+      "help": [
+        {
+          "q": "Ile czasu ma urząd?",
+          "a": "5 dni roboczych. Przy skomplikowanym wniosku termin można przedłużyć do 20 dni roboczych z pisemnym powiadomieniem."
+        },
+        {
+          "q": "O jaką informację można prosić?",
+          "a": "O każdą publiczną, z wyjątkiem informacji o ograniczonym dostępie: poufnych, tajnych i służbowych."
+        },
+        {
+          "q": "Czy trzeba podawać powód?",
+          "a": "Nie. Urząd nie może żądać uzasadnienia."
+        },
+        {
+          "q": "Jak złożyć wniosek?",
+          "a": "Osobiście, pocztą lub e-mailem. Zachowaj potwierdzenie wysłania."
+        },
+        {
+          "q": "Co zrobić przy odmowie?",
+          "a": "Odmowa musi być pisemna i uzasadniona. Można się odwołać do kierownika urzędu lub do sądu."
+        }
+      ],
+      "caveats": [
+        {
+          "text": "Nie proś o dane osobowe innych osób — to informacja o ograniczonym dostępie."
+        },
+        {
+          "text": "Dostęp do własnych danych wymaga odrębnego wniosku."
+        },
+        {
+          "text": "Jeśli potrzebujesz porady, a nie dokumentu, to zapytanie, nie wniosek."
+        }
+      ],
+      "mistakes": [
+        "Brak wskazania, jakiej informacji potrzebujesz.",
+        "Brak adresu lub e-maila do odpowiedzi.",
+        "Prośba o informację o ograniczonym dostępie.",
+        "Brak dowodu wysłania."
+      ],
+      "nextSteps": [
+        "Wyślij listem poleconym lub e-mailem.",
+        "Zapisz datę złożenia.",
+        "Poczekaj 5 dni roboczych.",
+        "Odwołaj się od odmowy na piśmie."
+      ],
+      "scenario": "Potrzebujesz danych lub dokumentów od urzędu."
+    },
+    "zayava-pro-vydachu-kharakterystyky": {
+      "title": "Podanie o referencje z pracy",
+      "short": "Prośba do pracodawcy o referencje dla sądu, wojska lub szkoły.",
+      "intro": "Poproś pracodawcę o przygotowanie referencji i wskaż, gdzie je złożysz.",
+      "metaTitle": "Podanie o referencje z pracy — bezpłatny szablon",
+      "metaDescription": "Podanie o referencje z pracy dla sądu, wojska lub szkoły: bezpłatne PDF i Word.",
+      "fields": {
+        "company": "Nazwa firmy",
+        "managerName": "Imię i nazwisko kierownika (celownik)",
+        "applicantPosition": "Stanowisko",
+        "applicantName": "Imię i nazwisko wnioskodawcy (dopełniacz)",
+        "purpose": "Gdzie będą złożone",
+        "purposeDetails": "Wskaż instytucję",
+        "deliveryMethod": "Jak odebrać",
+        "date": "Data podania"
+      },
+      "options": {
+        "purpose": {
+          "court": "Sąd",
+          "military": "Wojsko",
+          "study": "Szkoła lub uczelnia",
+          "other": "Inne"
+        },
+        "deliveryMethod": {
+          "inPerson": "Osobiście",
+          "post": "Pocztą",
+          "email": "E-mail"
+        }
+      },
+      "hints": {
+        "purposeDetails": "Na przykład: „do działu kadr sądu rejonowego” lub „do komisji rekrutacyjnej kolegium”.",
+        "applicantPosition": "Stanowisko, które zajmujesz. Pojawi się w treści."
+      },
+      "help": [
+        {
+          "q": "Czy pracodawca musi wydać referencje?",
+          "a": "Nie ma ogólnego obowiązku wydawania samych referencji. Na pisemne żądanie pracownika pracodawca wydaje jednak dokumenty dotyczące pracy (art. 47 Kodeksu pracy)."
+        },
+        {
+          "q": "Co powinny zawierać?",
+          "a": "Stanowisko, okres pracy, obowiązki, ocenę pracy i dane potrzebne instytucji."
+        },
+        {
+          "q": "Gdzie najczęściej się je składa?",
+          "a": "W sądzie, wojsku, szkole lub tam, gdzie jest wymagane."
+        },
+        {
+          "q": "Ile trzeba czekać?",
+          "a": "Zwykle kilka dni. Dokładny termin ustal z kadrami."
+        }
+      ],
+      "caveats": [
+        {
+          "text": "Jeśli potrzebujesz zaświadczenia o dochodach, użyj odrębnego podania.",
+          "linkText": "Zaświadczenie o dochodach",
+          "href": "/documents/zayava-pro-vydachu-dovidky-pro-dokhody"
+        },
+        {
+          "text": "Sąd może wymagać poświadczonej kopii, a nie oryginału."
+        },
+        {
+          "text": "Dokument wojskowy to nie referencje."
+        }
+      ],
+      "mistakes": [
+        "Brak wskazania, gdzie będą złożone referencje.",
+        "Prośba o „referencje” bez celu.",
+        "Brak stanowiska i okresu pracy.",
+        "Brak sprawdzenia, czy potrzebne jest poświadczenie."
+      ],
+      "nextSteps": [
+        "Złóż podanie w kadrach.",
+        "Sprawdź wymagania instytucji.",
+        "Przejrzyj gotowy dokument.",
+        "Zachowaj kopię."
+      ],
+      "scenario": "Sąd, wojsko lub szkoła proszą o referencje."
+    },
+    "zayava-pro-vydachu-dovidky-pro-dokhody": {
+      "title": "Podanie o zaświadczenie o dochodach",
+      "short": "Prośba o zaświadczenie o wynagrodzeniu dla banku, opieki społecznej lub dotacji.",
+      "intro": "Podaj okres, miejsce złożenia i liczbę potrzebnych egzemplarzy.",
+      "metaTitle": "Podanie o zaświadczenie o dochodach — bezpłatny szablon",
+      "metaDescription": "Podanie o zaświadczenie o dochodach dla banku, opieki społecznej lub dotacji: bezpłatne PDF i Word.",
+      "fields": {
+        "company": "Nazwa firmy",
+        "managerName": "Imię i nazwisko kierownika (celownik)",
+        "applicantPosition": "Stanowisko (opcjonalnie)",
+        "applicantName": "Imię i nazwisko wnioskodawcy (dopełniacz)",
+        "period": "Okres",
+        "purpose": "Gdzie będzie złożone",
+        "copies": "Liczba egzemplarzy",
+        "date": "Data podania"
+      },
+      "options": {
+        "purpose": {
+          "bank": "Bank",
+          "social": "Opieka społeczna",
+          "subsidy": "Dotacja",
+          "other": "Inne"
+        }
+      },
+      "hints": {
+        "period": "Na przykład: „styczeń — październik 2026” lub „ostatnie 12 miesięcy”.",
+        "copies": "Ile oryginałów potrzebujesz. Zwykle jeden lub dwa.",
+        "applicantPosition": "Opcjonalnie. Stanowisko pojawi się w nagłówku po „od”."
+      },
+      "help": [
+        {
+          "q": "Czy pracodawca musi je wydać?",
+          "a": "Tak, na pisemne żądanie pracodawca wydaje dokumenty dotyczące pracy i dochodów (art. 47 Kodeksu pracy)."
+        },
+        {
+          "q": "Za jaki okres?",
+          "a": "Zwykle 6 lub 12 miesięcy. Sprawdź wymagania instytucji."
+        },
+        {
+          "q": "Ile egzemplarzy?",
+          "a": "Tyle, ile wymaga instytucja. Często wystarczy jeden."
+        },
+        {
+          "q": "Kto podpisuje?",
+          "a": "Kierownik i główna księgowa, zwykle z pieczęcią."
+        }
+      ],
+      "caveats": [
+        {
+          "text": "Jeśli pracodawca odmawia, poproś o pisemną odmowę z uzasadnieniem."
+        },
+        {
+          "text": "Zaświadczenie do dotacji może mieć odrębny formularz — sprawdź w opiece społecznej."
+        },
+        {
+          "text": "Nie podawaj okresu niezgodnego z wymaganiem instytucji."
+        }
+      ],
+      "mistakes": [
+        "Brak wskazania okresu.",
+        "Błędna instytucja.",
+        "Brak liczby egzemplarzy.",
+        "Brak sprawdzenia kwot i pieczęci."
+      ],
+      "nextSteps": [
+        "Złóż podanie w księgowości lub kadrach.",
+        "Sprawdź wymagany formularz.",
+        "Zweryfikuj okres i kwoty.",
+        "Zachowaj kopię."
+      ],
+      "scenario": "Bank, opieka społeczna lub dotacja wymagają dochodów."
+    },
+    "zayava-pro-vydachu-kopiyi-trudovoyi-knyzhky": {
+      "title": "Podanie o kopię dokumentacji pracy",
+      "short": "Poświadczone kopie dokumentacji pracy i świadectwa pracy.",
+      "intro": "Poproś o poświadczone kopie dokumentów dotyczących pracy — to Twoje prawo z art. 47 Kodeksu pracy.",
+      "metaTitle": "Podanie o kopię dokumentacji pracy — bezpłatny szablon",
+      "metaDescription": "Podanie o poświadczoną kopię dokumentacji pracy i świadectwa pracy: bezpłatne PDF i Word.",
+      "fields": {
+        "company": "Nazwa firmy",
+        "managerName": "Imię i nazwisko kierownika (celownik)",
+        "applicantName": "Imię i nazwisko wnioskodawcy (dopełniacz)",
+        "dismissalDate": "Data rozwiązania umowy",
+        "whatToIssue": "Co wydać",
+        "date": "Data podania"
+      },
+      "options": {
+        "whatToIssue": {
+          "employment": "Kopia dokumentacji pracy",
+          "order": "Kopia świadectwa pracy",
+          "both": "Obie kopie"
+        }
+      },
+      "hints": {
+        "dismissalDate": "Data, w której rozwiązano lub rozwiążesz umowę.",
+        "whatToIssue": "Sądy i fundusz emerytalny często potrzebują obu kopii."
+      },
+      "help": [
+        {
+          "q": "Czy pracownik ma prawo do kopii?",
+          "a": "Tak. Zgodnie z art. 47 Kodeksu pracy pracodawca musi wydać poświadczone kopie dokumentów dotyczących pracy."
+        },
+        {
+          "q": "Czy można je otrzymać po zwolnieniu?",
+          "a": "Tak, napisz do byłego pracodawcy."
+        },
+        {
+          "q": "Czy trzeba płacić?",
+          "a": "Nie, kopie dokumentów dotyczących pracy są bezpłatne."
+        },
+        {
+          "q": "Kto poświadcza?",
+          "a": "Kadry lub kierownik. Na kopii musi być adnotacja „zgodne z oryginałem”."
+        }
+      ],
+      "caveats": [
+        {
+          "text": "Oryginał dokumentacji pracy przechowuje pracodawca lub wydaje przy zwolnieniu."
+        },
+        {
+          "text": "Sąd może wymagać notarialnego poświadczenia kopii."
+        },
+        {
+          "text": "Jeśli firma została zlikwidowana, zwróć się do archiwum."
+        }
+      ],
+      "mistakes": [
+        "Prośba o kopię bez wskazania dokumentu.",
+        "Brak daty rozwiązania umowy.",
+        "Brak sprawdzenia poświadczenia.",
+        "Brak zachowania kopii dla siebie."
+      ],
+      "nextSteps": [
+        "Złóż podanie w kadrach.",
+        "Sprawdź, czy potrzebne jest poświadczenie notarialne.",
+        "Przejrzyj wszystkie strony kopii.",
+        "Zachowaj jeden egzemplarz."
+      ],
+      "scenario": "Kopie są potrzebne do sądu, pracy lub funduszu emerytalnego."
+    },
+    "zayava-pro-nepovnyi-robochyi-chas": {
+      "title": "Podanie o pracę w niepełnym wymiarze",
+      "short": "Prośba o krótszy dzień lub tydzień pracy.",
+      "intro": "Podaj pożądany grafik i datę rozpoczęcia — pracodawca musi zatwierdzić zmianę.",
+      "metaTitle": "Podanie o pracę w niepełnym wymiarze — bezpłatny szablon",
+      "metaDescription": "Podanie o niepełny wymiar czasu pracy: godziny, dni, data rozpoczęcia, bezpłatne PDF i Word.",
+      "fields": {
+        "company": "Nazwa firmy",
+        "managerName": "Imię i nazwisko kierownika (celownik)",
+        "applicantPosition": "Stanowisko",
+        "applicantName": "Imię i nazwisko wnioskodawcy (dopełniacz)",
+        "hoursPerDay": "Godzin dziennie",
+        "daysPerWeek": "Dni roboczych w tygodniu",
+        "startDate": "Od kiedy",
+        "reason": "Powód (opcjonalnie)",
+        "date": "Data podania"
+      },
+      "hints": {
+        "hoursPerDay": "Na przykład: 4 lub 6 godzin. Pełny etat to zwykle 8 godzin.",
+        "daysPerWeek": "Na przykład: 3 lub 5 dni.",
+        "reason": "Na przykład: opieka nad dzieckiem, nauka, zdrowie. Można zostawić puste.",
+        "startDate": "Kiedy ma zacząć obowiązywać nowy grafik. Można podać przyszłą datę."
+      },
+      "help": [
+        {
+          "q": "Kto może o to poprosić?",
+          "a": "Każdy za zgodą pracodawcy. Niektóre grupy, m.in. kobiety w ciąży i rodzice dzieci do 14 lat, mają prawo do pracy w niepełnym wymiarze."
+        },
+        {
+          "q": "Czy wynagrodzenie się zmniejszy?",
+          "a": "Tak, wynagrodzenie jest proporcjonalne do przepracowanego czasu."
+        },
+        {
+          "q": "Czy zmieni się urlop?",
+          "a": "Nie, długość urlopu wypoczynkowego nie zmniejsza się."
+        },
+        {
+          "q": "Czy można wrócić do pełnego etatu?",
+          "a": "Tak, za zgodą stron lub w przypadkach przewidzianych prawem."
+        }
+      ],
+      "caveats": [
+        {
+          "text": "Pracodawca może odmówić, jeśli nie ma podstawy prawnej do obowiązkowego niepełnego wymiaru."
+        },
+        {
+          "text": "Zmianę formalizuje się zarządzeniem i aneksem do umowy."
+        },
+        {
+          "text": "Przy opiece nad dzieckiem lepszy może być urlop niż niepełny etat."
+        }
+      ],
+      "mistakes": [
+        "Brak wskazania godzin i dni.",
+        "Brak daty rozpoczęcia.",
+        "Oczekiwanie zmiany grafiku bez zarządzenia.",
+        "Brak sprawdzenia nowych warunków wynagrodzenia."
+      ],
+      "nextSteps": [
+        "Złóż podanie u kierownika.",
+        "Poczekaj na zarządzenie i aneks.",
+        "Sprawdź nowy grafik w ewidencji czasu pracy.",
+        "Zachowaj kopię podania."
+      ],
+      "scenario": "Potrzebujesz więcej czasu dla dziecka, nauki lub opieki."
+    },
+    "zayava-pro-dystantsiynu-robotu": {
+      "title": "Podanie o pracę zdalną",
+      "short": "Przejście na pracę z domu z uzgodnionym miejscem i kontaktem.",
+      "intro": "Podaj datę przejścia, faktyczne miejsce pracy i sposób kontaktu.",
+      "metaTitle": "Podanie o pracę zdalną — bezpłatny szablon",
+      "metaDescription": "Podanie o przejście na pracę zdalną: miejsce pracy, kontakt, bezpłatne PDF i Word.",
+      "fields": {
+        "company": "Nazwa firmy",
+        "managerName": "Imię i nazwisko kierownika (celownik)",
+        "applicantPosition": "Stanowisko",
+        "applicantName": "Imię i nazwisko wnioskodawcy (dopełniacz)",
+        "startDate": "Od kiedy",
+        "workplace": "Miejsce pracy",
+        "communication": "Sposób kontaktu",
+        "date": "Data podania"
+      },
+      "hints": {
+        "workplace": "Adres, z którego faktycznie będziesz pracować: miasto, ulica, budynek, mieszkanie.",
+        "communication": "E-mail, telefon lub komunikator używany w pracy.",
+        "startDate": "Data rozpoczęcia pracy zdalnej. Można podać przyszłą."
+      },
+      "help": [
+        {
+          "q": "Czy potrzebna jest zgoda pracodawcy?",
+          "a": "Tak, praca zdalna jest ustalana za zgodą stron. W niektórych przypadkach może jej żądać pracownik."
+        },
+        {
+          "q": "Co podać jako miejsce pracy?",
+          "a": "Adres, z którego faktycznie będziesz pracować. Ma to znaczenie dla bezpieczeństwa pracy."
+        },
+        {
+          "q": "Jak będzie kontrolowana praca?",
+          "a": "Przez uzgodnione kanały kontaktu i sprawozdawczość. Podaj e-mail, telefon lub komunikator."
+        },
+        {
+          "q": "Czy można wrócić do biura?",
+          "a": "Tak, za porozumieniem stron."
+        }
+      ],
+      "caveats": [
+        {
+          "text": "Stała praca zdalna wymaga pisemnego porozumienia z pracodawcą."
+        },
+        {
+          "text": "Praca związana z tajemnicą państwową może być niemożliwa zdalnie."
+        },
+        {
+          "text": "Ustal, kto zapewnia sprzęt i łączność."
+        }
+      ],
+      "mistakes": [
+        "Brak faktycznego miejsca pracy.",
+        "Brak danych kontaktowych.",
+        "Brak uzgodnienia grafiku i sprawozdawczości.",
+        "Oczekiwanie przejścia bez zarządzenia."
+      ],
+      "nextSteps": [
+        "Złóż podanie u kierownika.",
+        "Uzgodnij grafik, sprawozdawczość i sprzęt.",
+        "Poczekaj na zarządzenie.",
+        "Zachowaj kopie podania i zarządzenia."
+      ],
+      "scenario": "Chcesz pracować z domu lub z innego miasta."
+    },
+    "zayava-pro-vidklykannya-zhody-na-obrobku-danyh": {
+      "title": "Wycofanie zgody na przetwarzanie danych",
+      "short": "Wycofuje zgodę na przetwarzanie Twoich danych osobowych.",
+      "intro": "Wycofaj zgodę pisemnie i żądaj zaprzestania przetwarzania oraz usunięcia danych.",
+      "metaTitle": "Wycofanie zgody na przetwarzanie danych — bezpłatny szablon",
+      "metaDescription": "Podanie o wycofanie zgody na przetwarzanie danych osobowych: bezpłatne PDF i Word.",
+      "fields": {
+        "subjectName": "Imię i nazwisko osoby, której dane dotyczą",
+        "owner": "Administrator danych",
+        "ownerAddress": "Adres administratora (opcjonalnie)",
+        "consentDate": "Data pierwotnej zgody",
+        "dataList": "Jakich danych dotyczy wycofanie",
+        "action": "Czego żądasz",
+        "date": "Data podania"
+      },
+      "options": {
+        "action": {
+          "stop": "Zaprzestać przetwarzania",
+          "delete": "Zaprzestać i usunąć",
+          "both": "Zaprzestać, usunąć i potwierdzić"
+        }
+      },
+      "hints": {
+        "consentDate": "Data podpisania zgody. Przybliżona data jest akceptowalna.",
+        "dataList": "Na przykład: imię i nazwisko, telefon, e-mail, adres. Nie trzeba wymieniać wszystkiego.",
+        "owner": "Firma lub instytucja, której udzieliłeś zgody."
+      },
+      "help": [
+        {
+          "q": "Czy można wycofać zgodę?",
+          "a": "Tak, to prawo osoby, której dane dotyczą, zgodnie z art. 8 ustawy o ochronie danych osobowych."
+        },
+        {
+          "q": "Co się stanie?",
+          "a": "Administrator musi zaprzestać przetwarzania i usunąć dane, jeśli nie ma innej podstawy prawnej."
+        },
+        {
+          "q": "Czy mogą odmówić?",
+          "a": "Mogą, jeśli przetwarzanie jest wymagane przez prawo lub umowę. Odmowa musi być uzasadniona."
+        },
+        {
+          "q": "Ile to trwa?",
+          "a": "Zwykle do 10 dni roboczych. Dokładny termin ustal z administratorem."
+        },
+        {
+          "q": "A rejestry państwowe?",
+          "a": "Rejestry państwowe mają odrębną procedurę — skontaktuj się z ich administratorem."
+        }
+      ],
+      "caveats": [
+        {
+          "text": "Wycofanie nie unieważnia przetwarzania sprzed jego złożenia."
+        },
+        {
+          "text": "Jeśli dane są potrzebne do umowy, zaprzestanie przetwarzania może wpłynąć na jej wykonanie."
+        },
+        {
+          "text": "Usuwanie danych z rejestrów państwowych ma odrębną procedurę."
+        }
+      ],
+      "mistakes": [
+        "Brak wskazania, jakich danych dotyczy wycofanie.",
+        "Wysłanie bez potwierdzenia odbioru.",
+        "Oczekiwanie natychmiastowego usunięcia.",
+        "Brak wskazania administratora lub jego adresu."
+      ],
+      "nextSteps": [
+        "Wyślij listem poleconym lub osobiście.",
+        "Zachowaj potwierdzenie odbioru.",
+        "Poczekaj na pisemną odpowiedź.",
+        "W razie odmowy zwróć się do Rzecznika lub do sądu."
+      ],
+      "scenario": "Nie chcesz już, aby firma przetwarzała Twoje dane."
     }
   },
   "A11y": {
@@ -1495,20 +2130,6 @@
         "short": "Różnica dat, dodawanie dni, urlop i wiek — w jednym kalkulatorze."
       }
     }
-  },
-  "Search": {
-    "open": "Szukaj na stronie",
-    "placeholderShort": "Szukaj",
-    "title": "Szukaj dokumentów i narzędzi",
-    "placeholder": "Zacznij wpisywać nazwę lub temat…",
-    "close": "Zamknij wyszukiwanie",
-    "emptyQuery": "Czego szukasz?",
-    "emptyHint": "Wpisz nazwę dokumentu, narzędzia lub temat.",
-    "noResults": "Nic nie znaleziono",
-    "noResultsHint": "Spróbuj krótszego zapytania lub innego słowa.",
-    "hint": "↑↓ wybór · Enter otwórz",
-    "documents": "Dokumenty",
-    "tools": "Narzędzia"
   },
   "Resume": {
     "draftTitle": "CV — {name}",

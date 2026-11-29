@@ -21,6 +21,7 @@ import { Link } from "@/i18n/navigation";
 import { documentPageMessages } from "@/lib/client-messages";
 import { routing, type Locale } from "@/i18n/routing";
 import { DOCUMENTS, documentsByCategory, getDocument } from "@/lib/documents";
+import { sortByPopularity } from "@/lib/popularity";
 import {
   absoluteUrl,
   localeAlternates,
@@ -91,6 +92,7 @@ export default async function DocumentPage({ params }: PageProps) {
 
   const title = td(`${slug}.title`);
   const intro = td(`${slug}.intro`);
+  const scenario = td(`${slug}.scenario`);
   const help = td.raw(`${slug}.help`) as { q: string; a: string }[];
   const mistakes = (td.raw(`${slug}.mistakes`) ?? []) as string[];
 
@@ -122,13 +124,16 @@ export default async function DocumentPage({ params }: PageProps) {
     })),
   };
 
-  const sameCategory = documentsByCategory(doc.category).filter((item) => item.slug !== doc.slug);
-  const similar = [...sameCategory, ...DOCUMENTS.filter((item) => item.category !== doc.category)]
+  const sameCategory = sortByPopularity(
+    documentsByCategory(doc.category).filter((item) => item.slug !== doc.slug),
+  );
+  const similar = [...sameCategory, ...sortByPopularity(DOCUMENTS.filter((item) => item.category !== doc.category))]
     .slice(0, 3)
     .map((item) => ({
       doc: item,
       title: td(`${item.slug}.title`),
       short: td(`${item.slug}.short`),
+      scenario: td(`${item.slug}.scenario`),
       categoryLabel: tc(item.category),
     }));
 
@@ -183,13 +188,16 @@ export default async function DocumentPage({ params }: PageProps) {
                 <p className="mt-3 max-w-[62ch] text-[13.5px] leading-6 text-ink-soft sm:text-[14.5px] sm:leading-7">
                   {intro}
                 </p>
+                <p className="mt-2 max-w-[62ch] text-[11.5px] leading-5 text-ink-muted">
+                  <span className="font-extrabold text-ink-soft">{t("scenarioLabel")}</span> {scenario}
+                </p>
               </div>
 
               <div className="flex flex-wrap items-center gap-2 lg:justify-end">
                 <ShareButton title={title} />
                 <span className="inline-flex items-center gap-1.5 rounded-md border border-border bg-card/85 px-3 py-2 text-[10.5px] font-bold text-ink-muted">
                   <FileText className="size-3.5" aria-hidden="true" />
-                  A4 · PDF · DOCX
+                  {t("formatsBadge")}
                 </span>
               </div>
             </div>

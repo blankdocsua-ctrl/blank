@@ -9,6 +9,7 @@ export type DocumentCardData = {
   doc: DocumentDefinition;
   title: string;
   short: string;
+  scenario?: string;
   categoryLabel: string;
 };
 
@@ -26,7 +27,7 @@ export function DocumentCard({
   createLabel: string;
   className?: string;
 }) {
-  const { doc, title, short, categoryLabel } = data;
+  const { doc, title, short, scenario, categoryLabel } = data;
   return (
     <Link
       href={`/documents/${doc.slug}`}
@@ -49,11 +50,14 @@ export function DocumentCard({
           {title}
         </h3>
         <p className="mt-1.5 line-clamp-2 text-[12.5px] leading-[1.55] text-ink-soft">{short}</p>
+        {scenario && (
+          <p className="mt-1.5 line-clamp-1 text-[10.5px] leading-4 text-ink-muted">{scenario}</p>
+        )}
 
         <div className="mt-auto flex items-end justify-between gap-3 pt-5">
           <span className="inline-flex items-center gap-1.5 font-mono text-[9px] uppercase tracking-[0.08em] text-ink-muted">
             <FileText className="size-3" aria-hidden="true" />
-            PDF · DOCX
+            PDF · DOCX · TXT · RTF
           </span>
           <span className="inline-flex shrink-0 items-center gap-1 text-[11.5px] font-extrabold text-[color:var(--cat)]">
             {createLabel}

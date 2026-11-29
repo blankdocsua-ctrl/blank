@@ -28,7 +28,7 @@ export function globalClientMessages(messages: Messages): Messages {
 
   return {
     Nav: messages.Nav,
-    Search: messages.Search,
+    Theme: messages.Theme,
     Language: messages.Language,
     Footer: messages.Footer,
     Common: messages.Common,

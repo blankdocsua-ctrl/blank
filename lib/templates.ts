@@ -426,6 +426,229 @@ export function buildDocumentModel(
       };
     }
 
+    case "dovirenist-na-otrymannya-korespondentsiyi": {
+      const representative = valueOr(values.representativeName);
+      return {
+        blocks: [
+          { kind: "title", text: "ДОВІРЕНІСТЬ" },
+          { kind: "meta", text: `м. ${city}, ${date}` },
+          {
+            kind: "paragraph",
+            text: `Я, ${valueOr(values.principalName)} (документ, що посвідчує особу: ${valueOr(values.principalPassport)}), зареєстрований(а) за адресою ${noTrailingDot(valueOr(values.principalAddress, LONG_LINE))}, цим уповноважую ${representative} (документ, що посвідчує особу: ${valueOr(values.representativePassport)}), зареєстрованого(а) за адресою ${noTrailingDot(valueOr(values.representativeAddress, LONG_LINE))}, отримувати від мого імені: ${noTrailingDot(values.documents)}. Отримання здійснюється в ${noTrailingDot(valueOr(values.institution))}. Довіреність дійсна до ${formatUADateProse(values.validUntil ?? "")}. Довіреність видана без права передоручення.`,
+          },
+          {
+            kind: "signatures",
+            items: [{ text: `${valueOr(values.principalName)} ____________`, hint: "(підпис)" }],
+          },
+        ],
+      };
+    }
+
+    case "zapyt-na-publichnu-informatsiyu": {
+      const email = clean(values.applicantEmail);
+      const phone = clean(values.applicantPhone);
+      const form =
+        values.preferredForm === "paper"
+          ? "у паперовій формі"
+          : values.preferredForm === "copy"
+            ? "у вигляді копій документів"
+            : "в електронній формі";
+      const delivery =
+        values.deliveryMethod === "post"
+          ? "поштою на вказану адресу"
+          : values.deliveryMethod === "inPerson"
+            ? "особисто"
+            : "на електронну пошту";
+      return {
+        blocks: [
+          {
+            kind: "header",
+            lines: [
+              `Розпоряднику: ${valueOr(values.authorityName)}`,
+              `Адреса: ${valueOr(values.authorityAddress, LONG_LINE)}`,
+              `Від: ${valueOr(values.applicantName)}`,
+              `Адреса: ${valueOr(values.applicantAddress, LONG_LINE)}`,
+              ...(email ? [`E-mail: ${email}`] : []),
+              ...(phone ? [`Телефон: ${phone}`] : []),
+            ],
+          },
+          { kind: "title", text: "ЗАПИТ на отримання публічної інформації" },
+          {
+            kind: "paragraph",
+            text: `Відповідно до ст. 19 Закону України «Про доступ до публічної інформації» прошу надати таку публічну інформацію: ${noTrailingDot(values.infoRequested)}. Бажана форма надання інформації: ${form}. Спосіб отримання відповіді: ${delivery}. Відповідь прошу надати у строк, встановлений законом.`,
+          },
+          {
+            kind: "signatures",
+            items: [{ text: `${values.date ? formatUADate(values.date) : signatureDate()} ____________`, hint: "(підпис)" }],
+          },
+        ],
+      };
+    }
+
+    case "zayava-pro-vydachu-kharakterystyky": {
+      const purpose =
+        values.purpose === "court"
+          ? "суду"
+          : values.purpose === "military"
+            ? "територіального центру комплектування та соціальної підтримки"
+            : values.purpose === "study"
+              ? "закладу освіти"
+              : noTrailingDot(values.purposeDetails, "за місцем вимоги");
+      const delivery =
+        values.deliveryMethod === "post"
+          ? "надіслати поштою"
+          : values.deliveryMethod === "email"
+            ? "надіслати електронною поштою"
+            : "видати особисто";
+      return {
+        blocks: [
+          applicationHeader(values.company, values.managerName, values.applicantName),
+          { kind: "title", text: "ЗАЯВА" },
+          {
+            kind: "paragraph",
+            text: `Прошу видати мені характеристику з місця роботи на посаді ${noTrailingDot(valueOr(values.applicantPosition))} для подання до ${purpose}. Характеристику прошу ${delivery}.`,
+          },
+          {
+            kind: "signatures",
+            items: [{ text: `${values.date ? formatUADate(values.date) : signatureDate()} ____________`, hint: "(підпис)" }],
+          },
+        ],
+      };
+    }
+
+    case "zayava-pro-vydachu-dovidky-pro-dokhody": {
+      const purpose =
+        values.purpose === "bank"
+          ? "банку"
+          : values.purpose === "social"
+            ? "органу соціального захисту населення"
+            : values.purpose === "subsidy"
+              ? "для оформлення субсидії"
+              : "за місцем вимоги";
+      const copiesValue = Number(clean(values.copies));
+      const copies = Number.isInteger(copiesValue) && copiesValue > 0 ? copiesValue : 1;
+      return {
+        blocks: [
+          applicationHeader(
+            values.company,
+            values.managerName,
+            values.applicantName,
+            values.applicantPosition,
+          ),
+          { kind: "title", text: "ЗАЯВА" },
+          {
+            kind: "paragraph",
+            text: `Прошу видати довідку про доходи за період ${noTrailingDot(valueOr(values.period))} для подання до ${purpose} у кількості ${copies} ${pluralUk(copies, "примірник", "примірники", "примірників")}.`,
+          },
+          {
+            kind: "signatures",
+            items: [{ text: `${values.date ? formatUADate(values.date) : signatureDate()} ____________`, hint: "(підпис)" }],
+          },
+        ],
+      };
+    }
+
+    case "zayava-pro-vydachu-kopiyi-trudovoyi-knyzhky": {
+      const what =
+        values.whatToIssue === "order"
+          ? "засвідчену копію наказу про звільнення"
+          : values.whatToIssue === "both"
+            ? "засвідчену копію трудової книжки та засвідчену копію наказу про звільнення"
+            : "засвідчену копію трудової книжки";
+      const dismissal = values.dismissalDate
+        ? ` у зв'язку зі звільненням ${formatUADateProse(values.dismissalDate)}`
+        : "";
+      return {
+        blocks: [
+          applicationHeader(values.company, values.managerName, values.applicantName),
+          { kind: "title", text: "ЗАЯВА" },
+          {
+            kind: "paragraph",
+            text: `Відповідно до ст. 47 Кодексу законів про працю України прошу видати мені${dismissal} ${what}.`,
+          },
+          {
+            kind: "signatures",
+            items: [{ text: `${values.date ? formatUADate(values.date) : signatureDate()} ____________`, hint: "(підпис)" }],
+          },
+        ],
+      };
+    }
+
+    case "zayava-pro-nepovnyi-robochyi-chas": {
+      const hours = clean(values.hoursPerDay);
+      const days = clean(values.daysPerWeek);
+      const schedule = `${
+        hours ? `${hours} ${pluralUk(Number(hours), "година", "години", "годин")}` : "____ годин"
+      } на день і ${
+        days ? `${days} ${pluralUk(Number(days), "робочий день", "робочі дні", "робочих днів")}` : "____ днів"
+      } на тиждень`;
+      const reason = clean(values.reason);
+      return {
+        blocks: [
+          applicationHeader(
+            values.company,
+            values.managerName,
+            values.applicantName,
+            values.applicantPosition,
+          ),
+          { kind: "title", text: "ЗАЯВА" },
+          {
+            kind: "paragraph",
+            text: `Відповідно до ст. 56 Кодексу законів про працю України прошу встановити мені неповний робочий час: ${schedule}, з ${formatUADateProse(values.startDate ?? "")}.${reason ? ` Підстава: ${noTrailingDot(reason)}.` : ""}`,
+          },
+          {
+            kind: "signatures",
+            items: [{ text: `${values.date ? formatUADate(values.date) : signatureDate()} ____________`, hint: "(підпис)" }],
+          },
+        ],
+      };
+    }
+
+    case "zayava-pro-dystantsiynu-robotu": {
+      return {
+        blocks: [
+          applicationHeader(
+            values.company,
+            values.managerName,
+            values.applicantName,
+            values.applicantPosition,
+          ),
+          { kind: "title", text: "ЗАЯВА" },
+          {
+            kind: "paragraph",
+            text: `Відповідно до ст. 60-2 Кодексу законів про працю України прошу перевести мене на дистанційну роботу з ${formatUADateProse(values.startDate ?? "")}. Місце виконання роботи: ${noTrailingDot(valueOr(values.workplace))}. Засоби зв'язку для координації роботи: ${noTrailingDot(valueOr(values.communication))}.`,
+          },
+          {
+            kind: "signatures",
+            items: [{ text: `${values.date ? formatUADate(values.date) : signatureDate()} ____________`, hint: "(підпис)" }],
+          },
+        ],
+      };
+    }
+
+    case "zayava-pro-vidklykannya-zhody-na-obrobku-danyh": {
+      const ownerAddress = clean(values.ownerAddress);
+      const action =
+        values.action === "delete"
+          ? "припинити обробку та знищити ці персональні дані"
+          : values.action === "both"
+            ? "припинити обробку цих даних, знищити їх та повідомити мене про виконання"
+            : "припинити обробку цих персональних даних";
+      return {
+        blocks: [
+          { kind: "title", text: "ЗАЯВА про відкликання згоди на обробку персональних даних" },
+          {
+            kind: "paragraph",
+            text: `Я, ${valueOr(values.subjectName)}, відкликаю свою згоду на обробку персональних даних, надану ${formatUADateProse(values.consentDate ?? "")} володільцю персональних даних: ${valueOr(values.owner)}${ownerAddress ? ` (адреса: ${noTrailingDot(ownerAddress)})` : ""}. Перелік даних, згоду на обробку яких відкликано: ${noTrailingDot(values.dataList)}. Відповідно до ст. 8 Закону України «Про захист персональних даних» вимагаю ${action}.`,
+          },
+          {
+            kind: "signatures",
+            items: [{ text: `${values.date ? formatUADate(values.date) : signatureDate()} ____________`, hint: "(підпис)" }],
+          },
+        ],
+      };
+    }
+
     default:
       return { blocks: [] };
   }

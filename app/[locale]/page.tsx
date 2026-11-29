@@ -12,6 +12,8 @@ import { Link } from "@/i18n/navigation";
 import { pickMessages } from "@/lib/client-messages";
 import { routing, type Locale } from "@/i18n/routing";
 import { DOCUMENTS } from "@/lib/documents";
+import { sortByPopularity } from "@/lib/popularity";
+import { SITUATIONS } from "@/lib/situations";
 import { getTool, INDEX_TOOLS, TOOL_ACCENTS, toolCardKey } from "@/lib/tools";
 import {
   absoluteUrl,
@@ -67,22 +69,28 @@ export default async function HomePage({ params }: PageProps) {
     .map((slug) => getTool(slug))
     .flatMap((tool) => (tool ? [tool] : []));
 
-  const documents = DOCUMENTS.map((doc) => ({
+  const documents = sortByPopularity(DOCUMENTS).map((doc) => ({
     doc,
     title: td(`${doc.slug}.title`),
     short: td(`${doc.slug}.short`),
+    scenario: td(`${doc.slug}.scenario`),
     categoryLabel: tc(doc.category),
   }));
 
   const categories = [
-    { id: "finance" as const, label: tc("finance") },
     { id: "work" as const, label: tc("work") },
+    { id: "finance" as const, label: tc("finance") },
     { id: "housing" as const, label: tc("housing") },
     { id: "consumer" as const, label: tc("consumer") },
     { id: "personal" as const, label: tc("personal") },
+    { id: "household" as const, label: tc("household") },
+    { id: "appeals" as const, label: tc("appeals") },
   ];
 
-  const situations = t.raw("situations.items") as { text: string; href: string }[];
+  const situations = SITUATIONS.map((item) => ({
+    href: item.href,
+    text: t(`situations.items.${item.key}`),
+  }));
 
   return (
     <>
@@ -193,12 +201,12 @@ export default async function HomePage({ params }: PageProps) {
               <h3 id="situations-title" className="text-[13.5px] font-extrabold text-ink">{t("situations.title")}</h3>
               <p className="text-[10.5px] font-bold text-ink-muted">{t("situations.hint")}</p>
             </div>
-            <div className="mt-3 grid gap-2 sm:grid-cols-2 lg:grid-cols-4">
+            <div className="mt-3 grid gap-2 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
               {situations.map((item) => (
                 <Link
                   key={item.href}
                   href={item.href}
-                  className="group flex min-h-[60px] items-start justify-between gap-3 rounded-lg border border-border bg-card p-3 text-[12px] font-bold leading-5 text-ink transition-colors hover:border-[color:var(--finance-border)] hover:bg-[color:var(--finance-soft)]/50"
+                  className="group flex min-h-[54px] items-start justify-between gap-3 rounded-lg border border-border bg-card p-2.5 text-[12px] font-bold leading-[1.45] text-ink transition-colors hover:border-[color:var(--finance-border)] hover:bg-[color:var(--finance-soft)]/50"
                 >
                   <span>{item.text}</span>
                   <ArrowUpRight className="mt-0.5 size-3.5 shrink-0 text-ink-muted transition-colors group-hover:text-[color:var(--finance)]" aria-hidden="true" />
@@ -275,12 +283,8 @@ export default async function HomePage({ params }: PageProps) {
               documents={documents}
               categories={categories}
               labels={{
-                searchLabel: t("catalog.searchLabel"),
-                searchPlaceholder: t("catalog.searchPlaceholder"),
                 all: t("catalog.all"),
                 found: t("catalog.found", { count: "{count}" }),
-                emptyTitle: t("catalog.emptyTitle"),
-                emptyText: t("catalog.emptyText"),
                 clear: t("catalog.clear"),
                 create: t("catalog.create"),
               }}

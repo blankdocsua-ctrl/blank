@@ -8,6 +8,8 @@ export type ValidationResult = {
   errors: ValidationErrors;
   warnings: ValidationErrors;
   missingRequired: number;
+  requiredTotal: number;
+  requiredFilled: number;
   errorCount: number;
   warningCount: number;
 };
@@ -22,11 +24,18 @@ export function validateDocument(
   const errors: ValidationErrors = {};
   const warnings: ValidationErrors = {};
   let missingRequired = 0;
+  let requiredTotal = 0;
+  let requiredFilled = 0;
 
   for (const field of doc.fields) {
     if (!isFieldVisible(field, values)) continue;
     const raw = values[field.name] ?? "";
     const value = raw.trim();
+
+    if (field.required) {
+      requiredTotal += 1;
+      if (value) requiredFilled += 1;
+    }
 
     if (!value) {
       if (field.required) {
@@ -46,7 +55,7 @@ export function validateDocument(
       continue;
     }
 
-    // Відносне обмеження: початок не пізніше кінця, купівля не пізніше дати документа.
+    // Відносне обмеження: початок не пізніше кінця, отримання не раніше купівлі.
     if (field.type === "date" && field.notAfter) {
       const later = field.notAfter.find((name) => {
         const other = values[name] ?? "";
@@ -54,6 +63,17 @@ export function validateDocument(
       });
       if (later) {
         errors[field.name] = "dateTooLate";
+        continue;
+      }
+    }
+
+    if (field.type === "date" && field.notBefore) {
+      const earlier = field.notBefore.find((name) => {
+        const other = values[name] ?? "";
+        return isValidIsoDate(other) && isValidIsoDate(value) && value < other;
+      });
+      if (earlier) {
+        errors[field.name] = "dateTooEarly";
         continue;
       }
     }
@@ -122,6 +142,8 @@ export function validateDocument(
     errors,
     warnings,
     missingRequired,
+    requiredTotal,
+    requiredFilled,
     errorCount,
     warningCount: Object.keys(warnings).length,
   };

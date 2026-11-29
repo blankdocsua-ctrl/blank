@@ -16,7 +16,7 @@ const PATHS = [
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const lastModified = new Date("2026-11-12T00:00:00.000Z");
+  const lastModified = new Date("2026-11-29T00:00:00.000Z");
   return routing.locales.flatMap((locale) =>
     PATHS.map((path) => ({
       url: absoluteUrl(localePath(locale, path)),

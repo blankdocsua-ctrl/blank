@@ -2,12 +2,13 @@
 
 import { useEffect, useState } from "react";
 import { useTranslations } from "next-intl";
-import { ArrowUpRight, FileText, Menu, X } from "lucide-react";
+import { ArrowUpRight, FileText, Menu, Moon, Sun, X } from "lucide-react";
 import { Brand } from "@/components/brand";
 import { LanguageSwitcher } from "@/components/language-switcher";
-import { UniversalSearch } from "@/components/search/universal-search";
+import { ThemeToggle } from "@/components/theme-toggle";
 import { Button } from "@/components/ui/button";
 import { Link, usePathname } from "@/i18n/navigation";
+import { applyTheme } from "@/lib/theme";
 import { cn } from "@/lib/utils";
 
 const NAV = [
@@ -18,6 +19,7 @@ const NAV = [
 
 export function SiteHeader() {
   const t = useTranslations("Nav");
+  const tTheme = useTranslations("Theme");
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
@@ -92,7 +94,7 @@ export function SiteHeader() {
         </nav>
 
         <div className="flex items-center gap-1.5">
-          <UniversalSearch />
+          <ThemeToggle label={tTheme("label")} toDark={tTheme("toDark")} toLight={tTheme("toLight")} />
           <LanguageSwitcher />
           <Button asChild size="sm" className="hidden h-9 gap-1.5 rounded-md px-3.5 sm:inline-flex">
             <Link href="/#documents">
@@ -137,6 +139,24 @@ export function SiteHeader() {
             </Link>
           ))}
         </nav>
+        <button
+          type="button"
+          onClick={() => {
+            const dark = document.documentElement.classList.contains("dark");
+            applyTheme(dark ? "light" : "dark");
+          }}
+          className="mt-1 flex w-full items-center justify-between border-b border-border/70 py-3.5 text-[16px] font-bold text-ink-soft transition-colors hover:text-primary"
+        >
+          <span className="inline-flex items-center gap-2">
+            <Sun className="size-4 dark:hidden" aria-hidden="true" />
+            <Moon className="hidden size-4 dark:block" aria-hidden="true" />
+            {tTheme("menu")}
+          </span>
+          <span className="inline-flex items-center gap-1.5 text-[11px] font-extrabold uppercase tracking-[0.08em] text-ink-muted">
+            <span className="dark:hidden">{tTheme("light")}</span>
+            <span className="hidden dark:inline">{tTheme("dark")}</span>
+          </span>
+        </button>
         <Button asChild size="lg" className="mt-4 w-full">
           <Link href="/#documents" onClick={() => setOpen(false)}>
             <FileText className="size-4" aria-hidden="true" />

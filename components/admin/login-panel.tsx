@@ -2,6 +2,7 @@
 
 import { useState, type FormEvent } from "react";
 import { Eye, EyeOff, LoaderCircle, LockKeyhole, ShieldCheck } from "lucide-react";
+import { ThemeToggle } from "@/components/theme-toggle";
 
 type Props = {
   onSuccess: () => void;
@@ -54,12 +55,20 @@ export function LoginPanel({ onSuccess, checking }: Props) {
   return (
     <main className="admin-login">
       <section className="admin-login-card" aria-labelledby="admin-login-title">
-        <div className="admin-login-brand">
-          <span className="admin-brand-mark" aria-hidden="true">Б</span>
-          <div>
-            <p className="admin-eyebrow">Бланк · Аналітика</p>
-            <p className="admin-login-owner">Панель власника</p>
+        <div className="admin-login-top">
+          <div className="admin-login-brand">
+            <span className="admin-brand-mark" aria-hidden="true">Б</span>
+            <div>
+              <p className="admin-eyebrow">Бланк · Аналітика</p>
+              <p className="admin-login-owner">Панель власника</p>
+            </div>
           </div>
+          <ThemeToggle
+            label="Змінити тему оформлення"
+            toDark="Темна тема"
+            toLight="Світла тема"
+            className="admin-theme-toggle"
+          />
         </div>
         <div className="admin-login-lock" aria-hidden="true">
           <LockKeyhole />

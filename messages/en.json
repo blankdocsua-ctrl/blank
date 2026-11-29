@@ -15,6 +15,14 @@
     "drafts": "Drafts",
     "brand": "Documents and tools"
   },
+  "Theme": {
+    "label": "Change colour theme",
+    "toDark": "Dark theme",
+    "toLight": "Light theme",
+    "menu": "Appearance",
+    "light": "Light",
+    "dark": "Dark"
+  },
   "Language": {
     "label": "Language",
     "switch": "Change language",
@@ -49,81 +57,71 @@
     "privacyPill": "Your data stays in the browser",
     "preview": {
       "badge": "Live document",
-      "title": "РОЗПИСКА",
-      "city": "м. Київ, 26 листопада 2026 р.",
-      "fieldName": "Borrower",
-      "name": "Олена Коваленко",
-      "amount": "25 000,00 грн",
-      "amountWords": "двадцять п'ять тисяч гривень 00 копійок",
-      "due": "Повернути до 20 грудня 2026 р.",
-      "signature": "Підпис",
+      "formats": "6 formats · A4",
+      "example": "Example",
+      "title": "ЗАЯВА",
+      "autoCount": "Auto count",
+      "daysShort": "days",
+      "signedBy": "Signed",
+      "signature": "signature",
       "secure": "Generated in your browser",
-      "servers": "0 servers",
-      "formats": "PDF · DOCX"
+      "servers": "0 servers"
     },
     "catalog": {
       "eyebrow": "Catalogue",
       "title": "Choose the document you need",
-      "subtitle": "Twelve templates for common situations. Search and filters work instantly.",
-      "searchLabel": "Search documents",
-      "searchPlaceholder": "For example, receipt, claim, consent…",
+      "subtitle": "Twenty templates for everyday situations. Category filters work instantly.",
       "all": "All",
       "found": "Found: {count}",
-      "emptyTitle": "Nothing found",
-      "emptyText": "Try another name or clear the filter.",
       "clear": "Clear search",
       "create": "Create",
-      "freeBadge": "12 templates · 3 languages"
+      "freeBadge": "20 templates · 3 languages"
     },
     "trustLine": "free • no registration • data stays in your browser",
     "disclaimer": "Templates are provided for information only and are not legal advice.",
     "situations": {
       "eyebrow": "Quick start",
       "title": "Or pick a situation",
-      "subtitle": "Choose the phrase closest to your case — the right template will open.",
-      "hint": "8 common situations",
-      "items": [
-        {
-          "text": "I lent money — I need a receipt",
-          "href": "/documents/rozpyska-otrymannya-koshtiv"
-        },
-        {
-          "text": "I am repaying a debt — I need proof",
-          "href": "/documents/rozpyska-povernennya-borgu"
-        },
-        {
-          "text": "I want to resign",
-          "href": "/documents/zayava-pro-zvilnennya"
-        },
-        {
-          "text": "My leave request is refused",
-          "href": "/documents/zayava-na-vidpustku"
-        },
-        {
-          "text": "I am renting a flat",
-          "href": "/documents/akt-pryjomu-peredachi-kvartyry"
-        },
-        {
-          "text": "The shop will not take goods back",
-          "href": "/documents/pretenziya-tovar-nalezhnoi-yakosti"
-        },
-        {
-          "text": "I bought defective goods",
-          "href": "/documents/pretenziya-tovar-nenalezhnoi-yakosti"
-        },
-        {
-          "text": "I need data processing consent",
-          "href": "/documents/zgoda-na-obrobku-personalnyh-danyh"
-        }
-      ]
+      "subtitle": "Pick the phrase closest to yours — the right document or tool will open.",
+      "hint": "28 situations — 20 documents and 8 tools",
+      "items": {
+        "vacationDenied": "My holiday request is refused",
+        "quitJob": "I want to resign",
+        "lentMoney": "I lent money — need a receipt",
+        "storeRefuses": "The shop won't take the item back",
+        "unpaidLeave": "I need unpaid leave",
+        "explainLate": "My manager wants a written explanation",
+        "repayDebt": "I'm repaying a debt — need proof",
+        "rentApartment": "I'm taking a flat — handover act",
+        "brokenGoods": "I bought a faulty item",
+        "collectParcel": "I need to collect someone else's parcel",
+        "workReference": "I need a reference from work",
+        "incomeProof": "I need proof of income",
+        "employmentCopy": "I need a copy of my employment record",
+        "partTime": "I want to work part-time",
+        "remoteWork": "I want to work from home",
+        "dataConsent": "I need a data-processing consent",
+        "revokeConsent": "I want to withdraw my data consent",
+        "publicInfo": "I need information from a public body",
+        "newJob": "I'm starting a job — need an application",
+        "transferJob": "I want to move to another position",
+        "countDays": "Count the days between dates",
+        "checkCalendar": "Check working days and holidays",
+        "makeQr": "Create a QR code",
+        "makePassword": "Generate a strong password",
+        "checkIban": "Check an IBAN",
+        "checkCard": "Check a card number",
+        "makeResume": "Build a CV",
+        "makeInvoice": "Create an invoice"
+      }
     },
     "paths": {
       "eyebrow": "Navigation",
       "title": "Where to start?",
       "subtitle": "Two sections: ready documents for legal situations and practical tools for everyday calculations.",
       "documentsTitle": "Documents",
-      "documentsText": "12 templates: receipts, applications, claims, handover acts and consents. Fill in the form and download PDF or Word.",
-      "documentsMeta": "12 templates · PDF and Word",
+      "documentsText": "20 templates: receipts, applications, claims, handover acts, powers of attorney and requests. Fill in the form and download PDF or Word.",
+      "documentsMeta": "20 templates · 6 formats",
       "documentsCta": "Browse documents",
       "toolsTitle": "Tools",
       "toolsText": "8 calculators and generators: dates, leave, QR code, password, IBAN, card, CV and invoice.",
@@ -143,16 +141,18 @@
     "work": "Work",
     "housing": "Housing",
     "consumer": "Consumer rights",
-    "personal": "Personal data"
+    "personal": "Personal data",
+    "household": "Everyday life",
+    "appeals": "Requests"
   },
   "Form": {
-    "required": "This field is required",
-    "amountInvalid": "Enter an amount such as 1234.56",
-    "amountPositive": "The amount must be greater than 0",
-    "amountTooLarge": "The amount is too large",
-    "positiveInteger": "Enter a whole number greater than 0",
-    "invalidDate": "Enter a valid date",
-    "dateOrder": "The end date cannot be earlier than the start date",
+    "required": "Fill in this field — the document cannot be created without it.",
+    "amountInvalid": "Enter the amount in digits, for example 1250.50. Use a dot or comma for cents.",
+    "amountPositive": "The amount must be greater than zero. Remove the minus sign.",
+    "amountTooLarge": "The amount is too large. Check the number of zeros.",
+    "positiveInteger": "Enter a whole number greater than zero, for example 14.",
+    "invalidDate": "Pick a date in the calendar or type it as dd.mm.yyyy.",
+    "dateOrder": "The end date is earlier than the start date. Swap the dates.",
     "selectPlaceholder": "Select an option",
     "amountPlaceholder": "0.00",
     "textPlaceholder": "Enter a value",
@@ -163,15 +163,23 @@
       "dates": "Dates",
       "details": "Details"
     },
-    "futureDate": "The date cannot be in the future",
+    "futureDate": "This date has not arrived yet. Use today or a past date.",
     "daysTooLarge": "The number of days cannot exceed the calendar span between the dates. Check the dates or the day count; public holidays are not counted.",
     "nameCaseHint": "Names are not inflected automatically. Enter the required form manually: “To: Ivanenko I. I.”, “From: Ivanenka I. I.”.",
-    "qualityWindowWarning": "More than 14 days since the reference date. This is a warning, not an error: PDF and DOCX can still be generated. Check whether the seller offers a longer period.",
-    "dateTooLate": "This date is later than the related date. Check the order of dates."
+    "qualityWindowWarning": "More than 14 days from the starting point. This is a warning, not an error: you can still create the files. Check whether the seller set a longer period.",
+    "dateTooLate": "This date is later than the related one. Check the order.",
+    "dateTooEarly": "This date is earlier than the related one. Check the order.",
+    "requiredField": "Required",
+    "optionalField": "Optional",
+    "example": "Example",
+    "stepLabel": "Step {number}",
+    "stepCount": "{filled} of {total} required",
+    "back": "Back",
+    "next": "Next"
   },
   "Workspace": {
     "formTitle": "Fill in the form",
-    "formSubtitle": "Required fields are marked *.",
+    "formSubtitle": "Steps go in order. Required fields are marked *, optional ones are labelled.",
     "previewTitle": "Document preview",
     "previewSubtitle": "Updates as you type",
     "previewCaption": "A4 · exact copy of the upcoming file",
@@ -202,17 +210,46 @@
     "fillExample": "Fill with example",
     "copyText": "Copy text",
     "copied": "Text copied",
-    "exportMeta": "PDF · A4 · ~40 KB · template updated {date}",
+    "exportMeta": "6 formats · A4 · template updated {date}",
     "caveatsTitle": "When this template is not suitable",
     "caveatsSubtitle": "Check your situation — you may need a different document.",
     "nextStepsTitle": "What to do next",
-    "dateSpan": "{count, plural, one {Calendar span between the dates: # day} other {Calendar span between the dates: # days}}"
+    "dateSpan": "{count, plural, one {Calendar span between the dates: # day} other {Calendar span between the dates: # days}}",
+    "downloadOther": "Other formats",
+    "formats": {
+      "docx": {
+        "title": "Word (.docx)",
+        "hint": "Editable in Word or Google Docs"
+      },
+      "txt": {
+        "title": "Text (.txt)",
+        "hint": "Plain text without formatting"
+      },
+      "rtf": {
+        "title": "RTF (.rtf)",
+        "hint": "Opens in Word, LibreOffice and WordPad"
+      },
+      "html": {
+        "title": "HTML (.html)",
+        "hint": "One file, ready to print in a browser"
+      },
+      "odt": {
+        "title": "ODT (.odt)",
+        "hint": "Open format for LibreOffice"
+      }
+    },
+    "progress": "{filled} of {total} required fields filled",
+    "progressLabel": "Form completion progress",
+    "stepsLabel": "Form steps",
+    "fillExampleTitle": "Do not want to start from scratch?",
+    "fillExampleHint": "We will put a realistic example into every field — replace it with your own data later."
   },
   "DocumentPage": {
     "breadcrumbLabel": "Breadcrumb",
     "breadcrumbHome": "Home",
     "breadcrumbDocuments": "Documents",
     "introBadge": "Free template",
+    "scenarioLabel": "When you need it:",
     "helpEyebrow": "Quick guide",
     "helpTitle": "Help",
     "helpSubtitle": "Answers to common questions about this document.",
@@ -220,7 +257,8 @@
     "relatedText": "Other templates for common situations.",
     "disclaimer": "Templates are provided for information only and are not legal advice. Check current requirements and consult a lawyer if needed.",
     "mistakesTitle": "Common mistakes",
-    "mistakesSubtitle": "The mistakes that most often force people to redo the document."
+    "mistakesSubtitle": "The mistakes that most often force people to redo the document.",
+    "formatsBadge": "A4 · 6 formats"
   },
   "TemplateNotice": {
     "title": "The legal text is in Ukrainian",
@@ -305,7 +343,8 @@
         "Sign by hand; the borrower signs both copies.",
         "Hand over the money only after signing and keep one copy.",
         "Keep a copy and proof of transfer if the money was sent to a card."
-      ]
+      ],
+      "scenario": "You lend money and want written proof."
     },
     "rozpyska-povernennya-borgu": {
       "title": "Debt repayment receipt",
@@ -370,7 +409,8 @@
         "The lender signs by hand.",
         "Return the original receipt to the borrower or record why that is impossible.",
         "Keep a copy and proof of transfer."
-      ]
+      ],
+      "scenario": "You repay a debt and want to close the obligation."
     },
     "zayava-na-vidpustku": {
       "title": "Annual leave application",
@@ -431,7 +471,8 @@
         "days": "Number of calendar days of leave. Public holidays falling within the period are not counted.",
         "vacationYear": "For example: 2026–2027 or 01.04.2026–31.03.2027.",
         "applicantPosition": "Optional. For example: sales manager. The position will appear in the header after “From”."
-      }
+      },
+      "scenario": "You are planning a holiday and need a written request."
     },
     "zayava-vidpustka-za-vlasnyi-rakhunok": {
       "title": "Unpaid leave application",
@@ -496,7 +537,8 @@
       "hints": {
         "days": "Number of calendar days of leave. Public holidays falling within the period are not counted.",
         "applicantPosition": "Optional. For example: sales manager. The position will appear in the header after “From”."
-      }
+      },
+      "scenario": "You need unpaid leave."
     },
     "zayava-pro-zvilnennya": {
       "title": "Resignation application",
@@ -547,7 +589,8 @@
         "Get an acceptance mark.",
         "Keep a copy of the application.",
         "On the last day collect the order, service record and full payment."
-      ]
+      ],
+      "scenario": "You have decided to resign."
     },
     "poyasnyuvalna-zapyska": {
       "title": "Written explanation",
@@ -603,7 +646,8 @@
       ],
       "hints": {
         "applicantPosition": "Optional. For example: sales manager. The position will appear in the header after “From”."
-      }
+      },
+      "scenario": "You must explain a workplace incident in writing."
     },
     "zayava-na-pryjom-na-robotu": {
       "title": "Job application",
@@ -614,7 +658,7 @@
       "fields": {
         "company": "Company name",
         "managerName": "Manager’s full name (dative case)",
-        "applicantPosition": "Applicant’s position (genitive, optional)",
+        "applicantPosition": "Your position (genitive, optional)",
         "applicantName": "Applicant’s full name (genitive case)",
         "position": "Position (genitive case)",
         "startDate": "Start date"
@@ -656,7 +700,11 @@
         "Submit the application to the manager.",
         "Sign the employment contract and read the order.",
         "Keep a copy of the application."
-      ]
+      ],
+      "scenario": "You are starting a job and need an application.",
+      "hints": {
+        "applicantPosition": "Optional. The position appears in the header after “from”."
+      }
     },
     "zayava-pro-perevedennya": {
       "title": "Application for transfer",
@@ -670,7 +718,8 @@
         "applicantName": "Employee’s full name (genitive case)",
         "currentPosition": "Current position (genitive case)",
         "newPosition": "New position (genitive case)",
-        "date": "Transfer date"
+        "date": "Transfer date",
+        "applicantPosition": "Your position (genitive, optional)"
       },
       "help": [
         {
@@ -707,7 +756,11 @@
         "Submit the application to the manager.",
         "Wait for the order and read it.",
         "Keep a copy of the application."
-      ]
+      ],
+      "scenario": "You are moving to another position.",
+      "hints": {
+        "applicantPosition": "Optional. The position appears in the header after “from”."
+      }
     },
     "akt-pryjomu-peredachi-kvartyry": {
       "title": "Apartment handover protocol",
@@ -763,7 +816,8 @@
         "Photograph the meters and defects.",
         "Sign two copies.",
         "Keep a copy of the act and the photos."
-      ]
+      ],
+      "scenario": "You hand over or take over a flat."
     },
     "pretenziya-tovar-nalezhnoi-yakosti": {
       "title": "Application to exchange goods of proper quality",
@@ -861,7 +915,8 @@
         "receiptDetails": "If you do not have a receipt, leave this blank — the document will not mention it.",
         "purchasedOnline": "Turn on if the goods were ordered online. The 14-day count then starts from the delivery date, not the purchase date.",
         "receivedDate": "The date you actually received the goods. For an online purchase, this starts the 14-day count."
-      }
+      },
+      "scenario": "You bought an item that does not fit."
     },
     "pretenziya-tovar-nenalezhnoi-yakosti": {
       "title": "Claim regarding goods of improper quality",
@@ -940,7 +995,8 @@
         "Submit the claim against a signature.",
         "Ask for a written reply.",
         "If refused, contact the consumer protection service or a court."
-      ]
+      ],
+      "scenario": "The item turned out to be faulty."
     },
     "zgoda-na-obrobku-personalnyh-danyh": {
       "title": "Consent to personal data processing",
@@ -954,7 +1010,8 @@
         "dataList": "List of personal data",
         "purpose": "Purpose of processing",
         "term": "Processing period",
-        "ownerAddress": "Data controller’s address"
+        "ownerAddress": "Data controller’s address",
+        "date": "Date of consent"
       },
       "help": [
         {
@@ -991,7 +1048,585 @@
         "Confirm the list of data and the purpose.",
         "Sign two copies.",
         "Keep a copy with a receipt mark."
-      ]
+      ],
+      "scenario": "You need written consent to process data."
+    },
+    "dovirenist-na-otrymannya-korespondentsiyi": {
+      "title": "Power of attorney to collect mail and documents",
+      "short": "Lets someone you trust collect letters, parcels and documents for you.",
+      "intro": "Create a simple written power of attorney — no notary needed for mail and documents only.",
+      "metaTitle": "Power of attorney to collect correspondence — free template",
+      "metaDescription": "Power of attorney to collect letters, parcels and documents: simple written form, free PDF and Word.",
+      "fields": {
+        "city": "City",
+        "date": "Date of the power of attorney",
+        "principalName": "Principal’s full name",
+        "principalPassport": "Principal’s passport",
+        "principalAddress": "Principal’s address",
+        "representativeName": "Representative’s full name",
+        "representativePassport": "Representative’s passport",
+        "representativeAddress": "Representative’s address",
+        "documents": "What exactly may be collected",
+        "institution": "Office or branch",
+        "validUntil": "Valid until"
+      },
+      "hints": {
+        "documents": "Be specific: “postal items, registered letters and documents addressed to …”.",
+        "institution": "For example: branch No. 12 of Ukrposhta, 24 Antonovycha St, Kyiv.",
+        "validUntil": "The date until which the representative may collect your mail. A future date is fine.",
+        "principalPassport": "Series and number, or ID card number and issue date.",
+        "representativePassport": "Series and number, or ID card number and issue date."
+      },
+      "help": [
+        {
+          "q": "Do I need a notary?",
+          "a": "No, for letters, parcels and documents a simple written form is enough. Cars, real estate, banking and other transactions require notarisation."
+        },
+        {
+          "q": "Who can be the representative?",
+          "a": "Any capable adult you trust. Include their full name, passport and address."
+        },
+        {
+          "q": "How long is it valid?",
+          "a": "You decide. It is safer to state a specific end date."
+        },
+        {
+          "q": "What if I change my mind?",
+          "a": "Revoke it in writing and notify the representative and the office."
+        },
+        {
+          "q": "Can they collect a money transfer?",
+          "a": "Banking operations and transfers require a notarised power of attorney."
+        }
+      ],
+      "caveats": [
+        {
+          "text": "Cars, real estate and banking operations require notarisation."
+        },
+        {
+          "text": "Collecting company mail may require a power of attorney from the company."
+        },
+        {
+          "text": "Some offices have their own form — check in advance."
+        }
+      ],
+      "mistakes": [
+        "Not stating what may be collected.",
+        "Leaving out the representative’s passport details.",
+        "Expecting a simple form to work at a bank or for a car.",
+        "Not stating the validity period."
+      ],
+      "nextSteps": [
+        "Print two copies.",
+        "Sign it by hand.",
+        "Give the representative a copy of your passport.",
+        "Check whether the office accepts a simple form."
+      ],
+      "scenario": "You cannot collect your mail in person."
+    },
+    "zapyt-na-publichnu-informatsiyu": {
+      "title": "Request for public information",
+      "short": "An official request to a public body, answered within 5 working days.",
+      "intro": "Ask a public body for information — the law allows 5 working days to reply.",
+      "metaTitle": "Request for public information — free template",
+      "metaDescription": "Request for public information: form, response deadlines, free PDF and Word.",
+      "fields": {
+        "authorityName": "Public body (holder)",
+        "authorityAddress": "Body’s address",
+        "applicantName": "Applicant’s full name",
+        "applicantAddress": "Applicant’s address",
+        "applicantEmail": "Email for the reply",
+        "applicantPhone": "Phone (optional)",
+        "infoRequested": "Information requested",
+        "preferredForm": "Preferred form",
+        "deliveryMethod": "How to receive the reply",
+        "date": "Request date"
+      },
+      "options": {
+        "preferredForm": {
+          "electronic": "Electronic",
+          "paper": "Paper",
+          "copy": "Document copies"
+        },
+        "deliveryMethod": {
+          "email": "Email",
+          "post": "Post",
+          "inPerson": "In person"
+        }
+      },
+      "hints": {
+        "infoRequested": "Be specific: which documents, for which period, about which object.",
+        "applicantEmail": "The fastest way to receive a reply. Optional if you give a postal address.",
+        "date": "Date of submission. Today’s date is fine."
+      },
+      "help": [
+        {
+          "q": "How long may a reply take?",
+          "a": "5 working days. For complex requests the period may be extended to 20 working days with written notice."
+        },
+        {
+          "q": "What information can I request?",
+          "a": "Any public information except restricted information: confidential, secret or official."
+        },
+        {
+          "q": "Must I explain why?",
+          "a": "No. The body may not require you to justify your request."
+        },
+        {
+          "q": "How do I submit it?",
+          "a": "In person, by post or by email. Keep proof of sending."
+        },
+        {
+          "q": "What if it is refused?",
+          "a": "A refusal must be in writing with reasons. You can appeal to the head of the body or to court."
+        }
+      ],
+      "caveats": [
+        {
+          "text": "Do not request other people’s personal data — it is restricted information."
+        },
+        {
+          "text": "Access to your own data requires a separate request."
+        },
+        {
+          "text": "If you need advice rather than a document, that is an enquiry, not an information request."
+        }
+      ],
+      "mistakes": [
+        "Not saying exactly what information you need.",
+        "Leaving no address or email for the reply.",
+        "Requesting restricted information.",
+        "Not keeping proof of sending."
+      ],
+      "nextSteps": [
+        "Send it by registered mail or email.",
+        "Record the submission date.",
+        "Wait 5 working days.",
+        "Appeal a refusal in writing."
+      ],
+      "scenario": "You need data or documents from a public body."
+    },
+    "zayava-pro-vydachu-kharakterystyky": {
+      "title": "Application for a work reference",
+      "short": "Ask your employer for a reference for court, the recruitment office or school.",
+      "intro": "Ask your employer to prepare a reference and state where it will be submitted.",
+      "metaTitle": "Application for a work reference — free template",
+      "metaDescription": "Application for a reference from work for court, the recruitment office or school: free PDF and Word.",
+      "fields": {
+        "company": "Company name",
+        "managerName": "Manager’s name (dative)",
+        "applicantPosition": "Your position",
+        "applicantName": "Applicant’s name (genitive)",
+        "purpose": "Where it will be submitted",
+        "purposeDetails": "Specify the institution",
+        "deliveryMethod": "How to receive it",
+        "date": "Application date"
+      },
+      "options": {
+        "purpose": {
+          "court": "Court",
+          "military": "Recruitment office",
+          "study": "School or university",
+          "other": "Other"
+        },
+        "deliveryMethod": {
+          "inPerson": "In person",
+          "post": "By post",
+          "email": "Email"
+        }
+      },
+      "hints": {
+        "purposeDetails": "For example: “to the HR department of the district court” or “to the college admissions office”.",
+        "applicantPosition": "The position you hold. It will appear in the text."
+      },
+      "help": [
+        {
+          "q": "Must the employer provide a reference?",
+          "a": "There is no general duty to provide a reference as such. But on a written request the employer must issue documents about your work (Article 47 of the Labour Code)."
+        },
+        {
+          "q": "What should it contain?",
+          "a": "Position, period of work, duties, performance assessment and the details the institution needs."
+        },
+        {
+          "q": "Where is it usually submitted?",
+          "a": "To court, the recruitment office, a school or wherever required."
+        },
+        {
+          "q": "How long does it take?",
+          "a": "Usually a few days. Ask HR for the exact timing."
+        }
+      ],
+      "caveats": [
+        {
+          "text": "If you need proof of income, use a separate application.",
+          "linkText": "Proof of income",
+          "href": "/documents/zayava-pro-vydachu-dovidky-pro-dokhody"
+        },
+        {
+          "text": "A court may require a certified copy rather than the original."
+        },
+        {
+          "text": "A military registration document is not a work reference."
+        }
+      ],
+      "mistakes": [
+        "Not stating where the reference will be submitted.",
+        "Asking for “a reference” with no purpose.",
+        "Leaving out the position and period of work.",
+        "Not checking whether certification is required."
+      ],
+      "nextSteps": [
+        "Submit the application to HR.",
+        "Check the institution’s requirements.",
+        "Review the finished document.",
+        "Keep a copy."
+      ],
+      "scenario": "A court, recruitment office or school asks for a reference."
+    },
+    "zayava-pro-vydachu-dovidky-pro-dokhody": {
+      "title": "Application for proof of income",
+      "short": "Ask for a salary statement for a bank, social service or subsidy.",
+      "intro": "State the period, where the statement goes and how many copies you need.",
+      "metaTitle": "Application for proof of income — free template",
+      "metaDescription": "Application for an income statement for a bank, social service or subsidy: free PDF and Word.",
+      "fields": {
+        "company": "Company name",
+        "managerName": "Manager’s name (dative)",
+        "applicantPosition": "Position (optional)",
+        "applicantName": "Applicant’s name (genitive)",
+        "period": "Period covered",
+        "purpose": "Where it will be submitted",
+        "copies": "Number of copies",
+        "date": "Application date"
+      },
+      "options": {
+        "purpose": {
+          "bank": "Bank",
+          "social": "Social service",
+          "subsidy": "Subsidy",
+          "other": "Other"
+        }
+      },
+      "hints": {
+        "period": "For example: “January — October 2026” or “the last 12 months”.",
+        "copies": "How many originals you need. Usually one or two.",
+        "applicantPosition": "Optional. The position will appear in the header after “from”."
+      },
+      "help": [
+        {
+          "q": "Must the employer provide it?",
+          "a": "Yes, on a written request the employer must issue documents about work and income (Article 47 of the Labour Code)."
+        },
+        {
+          "q": "For which period?",
+          "a": "Usually 6 or 12 months. Check the requirement of the institution receiving it."
+        },
+        {
+          "q": "How many copies?",
+          "a": "As many as the institution requires. One is often enough."
+        },
+        {
+          "q": "Who signs it?",
+          "a": "The manager and the chief accountant, usually with a company stamp."
+        }
+      ],
+      "caveats": [
+        {
+          "text": "If the employer refuses, ask for a written refusal with reasons."
+        },
+        {
+          "text": "A subsidy statement may have a separate form — check with the social service."
+        },
+        {
+          "text": "Do not choose a period that does not match the institution’s requirement."
+        }
+      ],
+      "mistakes": [
+        "Not stating the period.",
+        "Naming the wrong institution.",
+        "Forgetting the number of copies.",
+        "Not checking the amounts and stamp."
+      ],
+      "nextSteps": [
+        "Submit it to accounting or HR.",
+        "Check the required form with the institution.",
+        "Verify the period and amounts.",
+        "Keep a copy for yourself."
+      ],
+      "scenario": "A bank, social service or subsidy needs proof of income."
+    },
+    "zayava-pro-vydachu-kopiyi-trudovoyi-knyzhky": {
+      "title": "Application for a copy of the employment record",
+      "short": "Certified copies of your employment record and dismissal order.",
+      "intro": "Ask for certified copies of work documents — this is your right under Article 47 of the Labour Code.",
+      "metaTitle": "Application for a copy of the employment record — free template",
+      "metaDescription": "Application for a certified copy of the employment record and dismissal order: free PDF and Word.",
+      "fields": {
+        "company": "Company name",
+        "managerName": "Manager’s name (dative)",
+        "applicantName": "Applicant’s name (genitive)",
+        "dismissalDate": "Dismissal date",
+        "whatToIssue": "What to issue",
+        "date": "Application date"
+      },
+      "options": {
+        "whatToIssue": {
+          "employment": "Employment record copy",
+          "order": "Dismissal order copy",
+          "both": "Both copies"
+        }
+      },
+      "hints": {
+        "dismissalDate": "The date you were or will be dismissed.",
+        "whatToIssue": "Courts and the pension fund often need both copies."
+      },
+      "help": [
+        {
+          "q": "Does an employee have a right to a copy?",
+          "a": "Yes. Under Article 47 of the Labour Code the employer must issue certified copies of documents about your work."
+        },
+        {
+          "q": "Can I get it after dismissal?",
+          "a": "Yes, write to your former employer."
+        },
+        {
+          "q": "Is there a fee?",
+          "a": "No, copies of work documents are issued free of charge."
+        },
+        {
+          "q": "Who certifies it?",
+          "a": "HR or the manager. The copy must say “True to the original”."
+        }
+      ],
+      "caveats": [
+        {
+          "text": "The original employment record is kept by the employer or handed over on dismissal."
+        },
+        {
+          "text": "A court may require a notarised copy."
+        },
+        {
+          "text": "If the company was liquidated, contact the archive."
+        }
+      ],
+      "mistakes": [
+        "Asking for a copy without saying which document.",
+        "Leaving out the dismissal date.",
+        "Not checking that the copy is certified.",
+        "Not keeping a copy for yourself."
+      ],
+      "nextSteps": [
+        "Submit the application to HR.",
+        "Check whether notarisation is needed.",
+        "Review every page of the copy.",
+        "Keep one copy for yourself."
+      ],
+      "scenario": "Copies are needed for court, a new job or the pension fund."
+    },
+    "zayava-pro-nepovnyi-robochyi-chas": {
+      "title": "Application for part-time work",
+      "short": "Ask to work a shorter day or week.",
+      "intro": "State the schedule you want and the start date — the employer must agree to the change.",
+      "metaTitle": "Application for part-time work — free template",
+      "metaDescription": "Application to establish part-time work: hours, days, start date, free PDF and Word.",
+      "fields": {
+        "company": "Company name",
+        "managerName": "Manager’s name (dative)",
+        "applicantPosition": "Your position",
+        "applicantName": "Applicant’s name (genitive)",
+        "hoursPerDay": "Hours per day",
+        "daysPerWeek": "Working days per week",
+        "startDate": "Start date",
+        "reason": "Reason (optional)",
+        "date": "Application date"
+      },
+      "hints": {
+        "hoursPerDay": "For example: 4 or 6 hours. Full time is usually 8 hours.",
+        "daysPerWeek": "For example: 3 or 5 days.",
+        "reason": "For example: childcare, study, health. You may leave it empty.",
+        "startDate": "When the new schedule should start. A future date is fine."
+      },
+      "help": [
+        {
+          "q": "Who can ask?",
+          "a": "Anyone with the employer’s consent. Some categories, including pregnant women and parents of children under 14, have a right to part-time work."
+        },
+        {
+          "q": "Will my salary decrease?",
+          "a": "Yes, pay is proportional to the time worked."
+        },
+        {
+          "q": "Does annual leave change?",
+          "a": "No, the length of annual leave is not reduced."
+        },
+        {
+          "q": "Can I return to full time?",
+          "a": "Yes, by agreement or in cases provided by law."
+        }
+      ],
+      "caveats": [
+        {
+          "text": "The employer may refuse if there is no legal ground requiring part-time work."
+        },
+        {
+          "text": "The change is formalised by an order and an addendum to the employment contract."
+        },
+        {
+          "text": "For childcare, leave may be a better fit than part-time work."
+        }
+      ],
+      "mistakes": [
+        "Not stating the desired hours and days.",
+        "Not stating the start date.",
+        "Expecting the schedule to change without an order.",
+        "Not checking the new pay terms."
+      ],
+      "nextSteps": [
+        "Submit the application to your manager.",
+        "Wait for the order and addendum.",
+        "Check the new schedule in the timesheet.",
+        "Keep a copy of the application."
+      ],
+      "scenario": "You need more time for a child, study or care."
+    },
+    "zayava-pro-dystantsiynu-robotu": {
+      "title": "Application for remote work",
+      "short": "Switch to working from home with an agreed place and contact channel.",
+      "intro": "State the start date, the actual workplace and how you will stay in touch.",
+      "metaTitle": "Application for remote work — free template",
+      "metaDescription": "Application to switch to remote work: workplace, contact channels, free PDF and Word.",
+      "fields": {
+        "company": "Company name",
+        "managerName": "Manager’s name (dative)",
+        "applicantPosition": "Your position",
+        "applicantName": "Applicant’s name (genitive)",
+        "startDate": "Start date",
+        "workplace": "Workplace",
+        "communication": "Contact channels",
+        "date": "Application date"
+      },
+      "hints": {
+        "workplace": "The address you will actually work from: city, street, building, flat.",
+        "communication": "Email, phone or messenger you will use for work.",
+        "startDate": "When remote work starts. A future date is fine."
+      },
+      "help": [
+        {
+          "q": "Is the employer’s consent required?",
+          "a": "Yes, remote work is established by agreement. In certain cases it can be required by the employee."
+        },
+        {
+          "q": "What should I say about the workplace?",
+          "a": "The address you will actually work from. This matters for occupational safety."
+        },
+        {
+          "q": "How will work be monitored?",
+          "a": "Through agreed contact channels and reporting. Give an email, phone or messenger."
+        },
+        {
+          "q": "Can I return to the office?",
+          "a": "Yes, by agreement between the parties."
+        }
+      ],
+      "caveats": [
+        {
+          "text": "Permanent remote work requires a written agreement with the employer."
+        },
+        {
+          "text": "Work involving state secrets may not be possible remotely."
+        },
+        {
+          "text": "Clarify who provides equipment and connectivity."
+        }
+      ],
+      "mistakes": [
+        "Not stating the actual workplace.",
+        "Leaving no contact channel.",
+        "Not agreeing on schedule and reporting.",
+        "Expecting the switch without an order."
+      ],
+      "nextSteps": [
+        "Submit the application to your manager.",
+        "Agree on schedule, reporting and equipment.",
+        "Wait for the order.",
+        "Keep copies of the application and order."
+      ],
+      "scenario": "You want to work from home or another city."
+    },
+    "zayava-pro-vidklykannya-zhody-na-obrobku-danyh": {
+      "title": "Withdrawal of consent to data processing",
+      "short": "Withdraws your permission to process your personal data.",
+      "intro": "Withdraw consent in writing and demand that processing stops and the data is destroyed.",
+      "metaTitle": "Withdrawal of consent to data processing — free template",
+      "metaDescription": "Application to withdraw consent to personal data processing: free PDF and Word.",
+      "fields": {
+        "subjectName": "Data subject’s full name",
+        "owner": "Data controller",
+        "ownerAddress": "Controller’s address (optional)",
+        "consentDate": "Date of the original consent",
+        "dataList": "Data covered by the withdrawal",
+        "action": "What you demand",
+        "date": "Application date"
+      },
+      "options": {
+        "action": {
+          "stop": "Stop processing",
+          "delete": "Stop and destroy",
+          "both": "Stop, destroy and confirm"
+        }
+      },
+      "hints": {
+        "consentDate": "The date you signed the consent. An approximate date is acceptable.",
+        "dataList": "For example: name, phone, email, address. You do not need to list everything.",
+        "owner": "The company or institution you gave consent to."
+      },
+      "help": [
+        {
+          "q": "Can consent be withdrawn?",
+          "a": "Yes, this is the data subject’s right under Article 8 of the Personal Data Protection Act."
+        },
+        {
+          "q": "What happens next?",
+          "a": "The controller must stop processing and destroy the data unless another legal ground exists."
+        },
+        {
+          "q": "Can they refuse?",
+          "a": "They may if processing is required by law or contract. A refusal must be justified in writing."
+        },
+        {
+          "q": "How long does it take?",
+          "a": "Usually up to 10 working days. Check the exact term with the controller."
+        },
+        {
+          "q": "What about state registers?",
+          "a": "State registers have a separate procedure — contact the register administrator."
+        }
+      ],
+      "caveats": [
+        {
+          "text": "Withdrawal does not undo processing carried out before it."
+        },
+        {
+          "text": "If the data is needed for a contract, stopping processing may affect performance."
+        },
+        {
+          "text": "Removing data from state registers follows a separate procedure."
+        }
+      ],
+      "mistakes": [
+        "Not saying which data the withdrawal covers.",
+        "Sending it without proof of receipt.",
+        "Expecting the data to disappear immediately.",
+        "Not naming the controller or their address."
+      ],
+      "nextSteps": [
+        "Send it by registered mail or in person.",
+        "Keep proof of receipt.",
+        "Wait for a written reply.",
+        "If refused, contact the Ombudsman or a court."
+      ],
+      "scenario": "You no longer want a company to process your data."
     }
   },
   "A11y": {
@@ -1495,20 +2130,6 @@
         "short": "Date difference, adding days, vacation and age — in one calculator."
       }
     }
-  },
-  "Search": {
-    "open": "Search the site",
-    "placeholderShort": "Search",
-    "title": "Search documents and tools",
-    "placeholder": "Start typing a title or topic…",
-    "close": "Close search",
-    "emptyQuery": "What are you looking for?",
-    "emptyHint": "Type a document title, tool name or topic.",
-    "noResults": "Nothing found",
-    "noResultsHint": "Try a shorter query or a different word.",
-    "hint": "↑↓ select · Enter open",
-    "documents": "Documents",
-    "tools": "Tools"
   },
   "Resume": {
     "draftTitle": "Résumé — {name}",

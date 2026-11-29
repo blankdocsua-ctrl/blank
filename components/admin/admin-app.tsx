@@ -16,6 +16,7 @@ import { PagesTable, type SortDir, type SortKey } from "./pages-table";
 import { AudiencePanel, ChannelsPanel, CountriesPanel, DevicesPanel } from "./panels";
 import { TrendChart } from "./trend-chart";
 import { EmptyState, Panel } from "./ui";
+import { ThemeToggle } from "@/components/theme-toggle";
 import { makeDemo } from "@/lib/admin/demo";
 import { downloadCsv } from "@/lib/admin/csv";
 import { addDays, daysBetween, formatDate, formatDateFull, todayIso } from "@/lib/admin/format";
@@ -348,6 +349,12 @@ export function AdminApp() {
           {generatedLabel ? <span className="admin-header-updated">оновлено {generatedLabel}</span> : null}
         </div>
         <div className="admin-header-actions">
+          <ThemeToggle
+            label="Змінити тему оформлення"
+            toDark="Темна тема"
+            toLight="Світла тема"
+            className="admin-theme-toggle"
+          />
           <button type="button" className="admin-icon-button" onClick={() => void loadStats()} aria-label="Оновити статистику" title="Оновити">
             <RefreshCw className={loading ? "admin-spin" : ""} aria-hidden="true" />
           </button>

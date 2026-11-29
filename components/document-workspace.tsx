@@ -5,12 +5,11 @@ import { useTranslations } from "next-intl";
 import {
   AlertCircle,
   AlertTriangle,
+  ArrowLeft,
   ArrowRight,
   Check,
   Copy,
   Eye,
-  FileDown,
-  FileText,
   ListChecks,
   Loader2,
   LockKeyhole,
@@ -19,6 +18,7 @@ import {
   RotateCcw,
   Sparkles,
 } from "lucide-react";
+import { DocumentDownloadActions } from "@/components/document-download-actions";
 import { DocumentPaper } from "@/components/document-paper";
 import { DocumentPreview, type DocumentPreviewHandle } from "@/components/document-preview";
 import { Link } from "@/i18n/navigation";
@@ -46,12 +46,13 @@ import {
 } from "@/lib/documents";
 import { exampleFor } from "@/lib/document-examples";
 import { buildDocumentModel, documentToText } from "@/lib/templates";
+import type { ExportFormat } from "@/lib/export-formats";
 import { validateDocument } from "@/lib/validation";
 import { amountInWordsUAH, formatUAHAmount, parseAmount } from "@/lib/words";
 import { cn } from "@/lib/utils";
 
 type DraftNotice = "restored" | "removed" | null;
-type Busy = "pdf" | "docx" | null;
+type Busy = ExportFormat | null;
 
 function draftKey(slug: string): string {
   return `blank:draft:v1:${slug}`;
@@ -119,6 +120,49 @@ export function DocumentWorkspace({
       })).filter((item) => item.fields.length > 0),
     [doc, values],
   );
+
+  const examples = useMemo(() => exampleFor(doc.slug), [doc.slug]);
+
+  const steps = useMemo(
+    () =>
+      groups.map((item, index) => ({
+        ...item,
+        number: index + 1,
+        filled: item.fields.filter((field) => Boolean(values[field.name]?.trim())).length,
+        requiredFilled: item.fields.filter(
+          (field) => field.required && Boolean(values[field.name]?.trim()),
+        ).length,
+        required: item.fields.filter((field) => field.required).length,
+      })),
+    [groups, values],
+  );
+
+  const progressPercent =
+    validation.requiredTotal > 0
+      ? Math.round((validation.requiredFilled / validation.requiredTotal) * 100)
+      : 100;
+
+  function goToStep(group: string) {
+    const element = document.getElementById(`step-${group}`);
+    if (!element) return;
+    const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    element.scrollIntoView({ behavior: reduced ? "auto" : "smooth", block: "start" });
+  }
+
+  function exampleText(field: DocumentField): string {
+    const raw = examples[field.name];
+    if (!raw) return "";
+    if (field.type === "toggle") return "";
+    if (field.type === "select") {
+      return td(`${doc.slug}.options.${field.name}.${raw}`);
+    }
+    if (field.type === "date") return formatUADate(raw);
+    if (field.type === "money") {
+      const amount = parseAmount(raw);
+      return amount !== null && amount > 0 ? `${formatUAHAmount(amount)} грн` : raw;
+    }
+    return raw;
+  }
 
   // Відновлення чернетки лише з відомих полів документа.
   // Відкладаємо на наступний такт, щоб не робити синхронний setState в effect.
@@ -269,7 +313,7 @@ export function DocumentWorkspace({
     }
   }
 
-  async function download(kind: "pdf" | "docx") {
+  async function download(kind: ExportFormat) {
     if (!validation.valid) {
       markAllTouched();
       return;
@@ -277,13 +321,25 @@ export function DocumentWorkspace({
     setBusy(kind);
     setError(null);
     try {
-      const filename = `${doc.slug}-${fileNameDate()}.${kind === "pdf" ? "pdf" : "docx"}`;
+      const filename = `${doc.slug}-${fileNameDate()}.${kind}`;
       if (kind === "pdf") {
         const { generatePdfBlob } = await import("@/lib/pdf");
         downloadBlob(await generatePdfBlob(model), filename);
-      } else {
+      } else if (kind === "docx") {
         const { generateDocxBlob } = await import("@/lib/docx");
         downloadBlob(await generateDocxBlob(model), filename);
+      } else {
+        // Легкі формати теж вантажаться лише за потреби.
+        const formats = await import("@/lib/export-formats");
+        const blob =
+          kind === "txt"
+            ? formats.generateTxtBlob(model)
+            : kind === "rtf"
+              ? formats.generateRtfBlob(model)
+              : kind === "html"
+                ? formats.generateHtmlBlob(model)
+                : formats.generateOdtBlob(model);
+        downloadBlob(blob, filename);
       }
     } catch (caught) {
       console.error(caught);
@@ -309,71 +365,47 @@ export function DocumentWorkspace({
       ? t("validHint", { count: validation.missingRequired })
       : t("invalidHint");
 
-  const actions = (compact = false) => (
-    <div className={cn("grid grid-cols-2 gap-2", compact && "gap-2")}>
-      <Button
-        type="button"
-        size={compact ? "sm" : "default"}
-        className="col-span-2 h-11 gap-2 px-3 text-[12px] sm:text-[13px]"
-        disabled={busy !== null}
-        onClick={() => download("pdf")}
+  const actions = () => (
+    <div className="space-y-2">
+      <DocumentDownloadActions
+        busy={busy}
+        onDownload={(format) => void download(format)}
         title={!validation.valid ? remainingHint : undefined}
-      >
-        {busy === "pdf" ? (
-          <Loader2 className="size-4 animate-spin" aria-hidden="true" />
-        ) : (
-          <FileDown className="size-4" aria-hidden="true" />
-        )}
-        {busy === "pdf" ? t("generatingPdf") : t("downloadPdf")}
-      </Button>
-      <Button
-        type="button"
-        variant="outline"
-        size={compact ? "sm" : "default"}
-        className="h-10 gap-1.5 border-[color:var(--input)] px-3 text-[11.5px]"
-        disabled={busy !== null}
-        onClick={() => download("docx")}
-        title={!validation.valid ? remainingHint : undefined}
-      >
-        {busy === "docx" ? (
-          <Loader2 className="size-4 animate-spin" aria-hidden="true" />
-        ) : (
-          <FileText className="size-4" aria-hidden="true" />
-        )}
-        {busy === "docx" ? t("generatingWord") : t("downloadWord")}
-      </Button>
-      <Button
-        type="button"
-        variant="outline"
-        size={compact ? "sm" : "default"}
-        className="h-10 gap-1.5 px-3 text-[11.5px]"
-        onClick={copyText}
-      >
-        {copied ? <Check className="size-4" strokeWidth={3} aria-hidden="true" /> : <Copy className="size-4" aria-hidden="true" />}
-        {copied ? t("copied") : t("copyText")}
-      </Button>
-      <Button
-        type="button"
-        variant="ghost"
-        size={compact ? "sm" : "default"}
-        className="h-9 gap-1.5 border border-border bg-card/50 px-3 text-[11.5px]"
-        disabled={busy !== null}
-        onClick={() => window.print()}
-      >
-        <Printer className="size-4" aria-hidden="true" />
-        {t("print")}
-      </Button>
-      <Button
-        type="button"
-        variant="ghost"
-        size={compact ? "sm" : "default"}
-        className="h-9 gap-1.5 border border-border bg-card/50 px-3 text-[11.5px]"
-        onClick={reset}
-      >
-        <RotateCcw className="size-4" aria-hidden="true" />
-        {t("reset")}
-      </Button>
-      <p className="col-span-2 mt-0.5 text-center text-[9.5px] font-bold leading-4 text-ink-muted">
+      />
+      <div className="grid grid-cols-2 gap-2">
+        <Button
+          type="button"
+          variant="outline"
+          size="sm"
+          className="h-9 gap-1.5 px-2 text-[11px]"
+          onClick={copyText}
+        >
+          {copied ? <Check className="size-3.5" strokeWidth={3} aria-hidden="true" /> : <Copy className="size-3.5" aria-hidden="true" />}
+          {copied ? t("copied") : t("copyText")}
+        </Button>
+        <Button
+          type="button"
+          variant="ghost"
+          size="sm"
+          className="h-9 gap-1.5 border border-border bg-card/50 px-2 text-[11px]"
+          disabled={busy !== null}
+          onClick={() => window.print()}
+        >
+          <Printer className="size-3.5" aria-hidden="true" />
+          {t("print")}
+        </Button>
+        <Button
+          type="button"
+          variant="ghost"
+          size="sm"
+          className="col-span-2 h-9 gap-1.5 border border-border bg-card/50 px-2 text-[11px]"
+          onClick={reset}
+        >
+          <RotateCcw className="size-3.5" aria-hidden="true" />
+          {t("reset")}
+        </Button>
+      </div>
+      <p className="text-center text-[9.5px] font-bold leading-4 text-ink-muted">
         {t("exportMeta", { date: formatUADate(doc.revisionDate) })}
       </p>
     </div>
@@ -383,6 +415,8 @@ export function DocumentWorkspace({
     const errorCode = validation.errors[field.name];
     const showError = isFieldErrorVisible(field, validation.errors, touched, values);
     const label = td(`${doc.slug}.fields.${field.name}`);
+    const example = exampleText(field);
+    const current = values[field.name]?.trim() ?? "";
     // ПІБ не відмінюємо автоматично: підказуємо потрібний відмінок, але лишаємо текст редагованим.
     const nameHint =
       field.name === "managerName" || field.name === "applicantName" ? tf("nameCaseHint") : "";
@@ -435,12 +469,28 @@ export function DocumentWorkspace({
               </span>
             )}
           </Label>
-          {field.required && <span className="sr-only">{tf("required")}</span>}
+          <span
+            className={cn(
+              "shrink-0 rounded-full border px-1.5 py-0.5 text-[8.5px] font-extrabold uppercase tracking-[0.05em]",
+              field.required
+                ? "border-[color:var(--work-border)] bg-[color:var(--work-soft)] text-[color:var(--work)]"
+                : "border-border bg-surface text-ink-muted",
+            )}
+          >
+            {field.required ? tf("requiredField") : tf("optionalField")}
+          </span>
         </div>
 
         {hint && (
           <p id={hintId} className="mb-1.5 text-[10.5px] leading-4 text-ink-muted">
             {hint}
+          </p>
+        )}
+
+        {example && example !== current && (
+          <p className="mb-1.5 line-clamp-2 text-[10px] leading-4 text-ink-muted">
+            <span className="font-extrabold uppercase tracking-[0.04em]">{tf("example")}:</span>{" "}
+            <span className="font-document text-[10.5px] text-ink-soft">{example}</span>
           </p>
         )}
 
@@ -656,27 +706,57 @@ export function DocumentWorkspace({
                   <p className="mt-1 text-[11.5px] text-ink-muted">{t("formSubtitle")}</p>
                 </div>
               </div>
-              <div className="flex flex-wrap items-center gap-1.5">
-                <Button
-                  type="button"
-                  variant="outline"
-                  size="sm"
-                  className="h-8 gap-1.5 px-2.5 text-[11px]"
-                  onClick={fillExample}
+
+              <div className="rounded-lg border border-border bg-card p-3">
+                <div className="flex items-center justify-between gap-3 text-[11px] font-bold">
+                  <span className="text-ink-soft">
+                    {t("progress", {
+                      filled: validation.requiredFilled,
+                      total: validation.requiredTotal,
+                    })}
+                  </span>
+                  <span className="font-mono tabular-nums text-ink-muted">{progressPercent}%</span>
+                </div>
+                <div
+                  className="mt-1.5 h-1.5 overflow-hidden rounded-full bg-secondary"
+                  role="progressbar"
+                  aria-valuenow={progressPercent}
+                  aria-valuemin={0}
+                  aria-valuemax={100}
+                  aria-label={t("progressLabel")}
                 >
-                  <Sparkles className="size-3.5" aria-hidden="true" />
-                  {t("fillExample")}
-                </Button>
-                <Button
-                  type="button"
-                  variant="ghost"
-                  size="sm"
-                  className="h-8 gap-1.5 px-2.5 text-[11px]"
-                  onClick={reset}
-                >
-                  <RotateCcw className="size-3.5" aria-hidden="true" />
-                  {t("reset")}
-                </Button>
+                  <span
+                    className="block h-full rounded-full bg-[color:var(--cat)] transition-[width] duration-300 motion-reduce:transition-none"
+                    style={{ width: `${progressPercent}%` }}
+                  />
+                </div>
+              </div>
+
+              <div className="-mx-1 flex gap-1.5 overflow-x-auto px-1 pb-1" role="group" aria-label={t("stepsLabel")}>
+                {steps.map((step) => {
+                  const done = step.required > 0 && step.requiredFilled === step.required;
+                  return (
+                    <button
+                      key={step.group}
+                      type="button"
+                      onClick={() => goToStep(step.group)}
+                      className={cn(
+                        "inline-flex shrink-0 items-center gap-1.5 rounded-full border px-2.5 py-1.5 text-[10.5px] font-bold transition-colors",
+                        done
+                          ? "border-[color:var(--success)] bg-[color:var(--success-soft)] text-[color:var(--success)]"
+                          : "border-border bg-card text-ink-soft hover:border-[color:var(--input)] hover:text-ink",
+                      )}
+                    >
+                      <span className="grid size-4 place-items-center rounded-full bg-secondary text-[8.5px] font-extrabold text-ink">
+                        {done ? <Check className="size-2.5" strokeWidth={3} aria-hidden="true" /> : step.number}
+                      </span>
+                      {tf(`groups.${step.group}`)}
+                      <span className="font-mono text-[9px] opacity-70">
+                        {step.filled}/{step.fields.length}
+                      </span>
+                    </button>
+                  );
+                })}
               </div>
             </div>
             <div className="mt-3 flex items-center justify-between gap-3 border-t border-border/70 pt-2.5">
@@ -703,16 +783,108 @@ export function DocumentWorkspace({
             </div>
           </div>
 
+          <div className="border-b border-border bg-[color:var(--cat-soft)]/35 px-4 py-3 sm:px-5">
+            <div className="flex flex-col gap-2.5">
+              <div className="flex min-w-0 items-start gap-2">
+                <Sparkles className="mt-0.5 size-4 shrink-0 text-[color:var(--cat)]" aria-hidden="true" />
+                <div className="min-w-0">
+                  <p className="text-[11.5px] font-extrabold text-ink">{t("fillExampleTitle")}</p>
+                  <p className="mt-0.5 text-[10.5px] leading-4 text-ink-soft">{t("fillExampleHint")}</p>
+                </div>
+              </div>
+              <div className="flex flex-wrap gap-2">
+                <Button
+                  type="button"
+                  variant="paper"
+                  size="sm"
+                  className="h-9 gap-1.5 border-[color:var(--cat-border)] px-3 text-[11.5px]"
+                  onClick={fillExample}
+                >
+                  <Sparkles className="size-3.5" aria-hidden="true" />
+                  {t("fillExample")}
+                </Button>
+                <Button
+                  type="button"
+                  variant="ghost"
+                  size="sm"
+                  className="h-9 gap-1.5 px-2.5 text-[11px]"
+                  onClick={reset}
+                >
+                  <RotateCcw className="size-3.5" aria-hidden="true" />
+                  {t("reset")}
+                </Button>
+              </div>
+            </div>
+          </div>
+
           <div className="divide-y divide-border/70">
-            {groups.map(({ group, fields }) => (
-              <section key={group} className="p-4 sm:p-5">
-                <h3 className="mb-3 flex items-center gap-2 text-[10.5px] font-extrabold uppercase tracking-[0.15em] text-ink-muted">
-                  <span className="size-1.5 rounded-full cat-dot" aria-hidden="true" />
-                  {tf(`groups.${group}`)}
-                </h3>
-                <div className="grid gap-x-4 gap-y-4 sm:grid-cols-2">{fields.map(renderField)}</div>
-              </section>
-            ))}
+            {steps.map((step, index) => {
+              const done = step.required > 0 && step.requiredFilled === step.required;
+              const next = steps[index + 1];
+              return (
+                <section
+                  key={step.group}
+                  id={`step-${step.group}`}
+                  className="scroll-mt-[150px] p-4 sm:p-5"
+                >
+                  <div className="mb-3 flex items-center justify-between gap-3">
+                    <div className="flex items-center gap-2">
+                      <span
+                        className={cn(
+                          "grid size-6 shrink-0 place-items-center rounded-full text-[10px] font-extrabold",
+                          done
+                            ? "bg-[color:var(--success-soft)] text-[color:var(--success)]"
+                            : "bg-secondary text-ink",
+                        )}
+                      >
+                        {done ? <Check className="size-3" strokeWidth={3} aria-hidden="true" /> : step.number}
+                      </span>
+                      <div>
+                        <p className="text-[8.5px] font-extrabold uppercase tracking-[0.14em] text-ink-muted">
+                          {tf("stepLabel", { number: step.number })}
+                        </p>
+                        <h3 className="text-[12.5px] font-extrabold text-ink">{tf(`groups.${step.group}`)}</h3>
+                      </div>
+                    </div>
+                    <span className="shrink-0 font-mono text-[9.5px] font-bold tabular-nums text-ink-muted">
+                      {step.required > 0
+                        ? tf("stepCount", { filled: step.requiredFilled, total: step.required })
+                        : `${step.filled}/${step.fields.length}`}
+                    </span>
+                  </div>
+                  <div className="grid gap-x-4 gap-y-4 sm:grid-cols-2">{step.fields.map(renderField)}</div>
+
+                  {next && (
+                    <div className="mt-4 flex items-center justify-between gap-2 border-t border-border/70 pt-3 sm:hidden">
+                      {index > 0 ? (
+                        <Button
+                          type="button"
+                          variant="ghost"
+                          size="sm"
+                          className="h-9 gap-1.5 px-2 text-[11px]"
+                          onClick={() => goToStep(steps[index - 1].group)}
+                        >
+                          <ArrowLeft className="size-3.5" aria-hidden="true" />
+                          {tf("back")}
+                        </Button>
+                      ) : (
+                        <span />
+                      )}
+                      <Button
+                        type="button"
+                        variant="outline"
+                        size="sm"
+                        className="h-9 gap-1.5 px-2.5 text-[11px]"
+                        onClick={() => goToStep(next.group)}
+                      >
+                        {tf("next")}: {tf(`groups.${next.group}`)}
+                        <ArrowRight className="size-3.5" aria-hidden="true" />
+                      </Button>
+                    </div>
+                  )}
+                </section>
+              );
+            })}
           </div>
 
           <div className="border-t border-border bg-surface/60 p-4 sm:p-5">
@@ -776,8 +948,7 @@ export function DocumentWorkspace({
               pristine={pristine}
               busy={busy}
               copied={copied}
-              onDownloadPdf={() => void download("pdf")}
-              onDownloadWord={() => void download("docx")}
+              onDownload={(format) => void download(format)}
               onCopyText={() => void copyText()}
               onPrint={() => window.print()}
               fill={mobileView === "preview"}

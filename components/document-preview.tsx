@@ -17,8 +17,6 @@ import {
   ChevronRight,
   Copy,
   Eye,
-  FileDown,
-  FileText,
   Maximize2,
   Minimize2,
   Minus,
@@ -29,10 +27,14 @@ import {
   X,
 } from "lucide-react";
 import { useTranslations } from "next-intl";
+import { DocumentDownloadActions } from "@/components/document-download-actions";
 import { DocumentPaper } from "@/components/document-paper";
 import { Button } from "@/components/ui/button";
+import { formatUADate, isValidIsoDate } from "@/lib/date";
 import type { DocumentDefinition } from "@/lib/documents";
+import type { ExportFormat } from "@/lib/export-formats";
 import type { DocumentBlock, DocumentModel } from "@/lib/templates";
+import { amountInWordsUAH, formatUAHAmount, parseAmount } from "@/lib/words";
 import { cn } from "@/lib/utils";
 
 const SHEET_W = 794;
@@ -53,10 +55,9 @@ type Props = {
   values: Record<string, string>;
   label: string;
   pristine: boolean;
-  busy: "pdf" | "docx" | null;
+  busy: ExportFormat | null;
   copied: boolean;
-  onDownloadPdf: () => void;
-  onDownloadWord: () => void;
+  onDownload: (format: ExportFormat) => void;
   onCopyText: () => void;
   onPrint: () => void;
   fill?: boolean;
@@ -77,6 +78,30 @@ function blockText(block: DocumentBlock): string {
   }
 }
 
+/**
+ * Як значення поля виглядає в готовому документі.
+ * Дати й суми в тексті відформатовані, тому порівнюємо не лише сирий ввід.
+ */
+function tokensForField(fieldName: string, doc: DocumentDefinition, values: Record<string, string>): string[] {
+  const raw = values[fieldName]?.trim() ?? "";
+  if (!raw) return [];
+  const tokens = [raw];
+  const field = doc.fields.find((item) => item.name === fieldName);
+  if (field?.type === "date" && isValidIsoDate(raw)) {
+    const formatted = formatUADate(raw);
+    tokens.push(formatted);
+    if (formatted.endsWith(" р.")) tokens.push(`${formatted.slice(0, -2)}року`);
+    tokens.push(`${raw.slice(8, 10)}.${raw.slice(5, 7)}.${raw.slice(0, 4)}`);
+  }
+  if (field?.type === "money") {
+    const amount = parseAmount(raw);
+    if (amount !== null && amount > 0) {
+      tokens.push(formatUAHAmount(amount), amountInWordsUAH(amount));
+    }
+  }
+  return tokens;
+}
+
 /** Поле вважається пов'язаним із фрагментом, якщо його значення видно в тексті. */
 function fieldsForBlocks(blocks: DocumentBlock[], doc: DocumentDefinition, values: Record<string, string>): string[][] {
   const signatureFields = doc.fields
@@ -85,10 +110,11 @@ function fieldsForBlocks(blocks: DocumentBlock[], doc: DocumentDefinition, value
   return blocks.map((block) => {
     const text = blockText(block).toLocaleLowerCase();
     const matched = doc.fields
-      .filter((field) => {
-        const value = values[field.name]?.trim();
-        return Boolean(value && value.length >= 2 && text.includes(value.toLocaleLowerCase()));
-      })
+      .filter((field) =>
+        tokensForField(field.name, doc, values).some(
+          (token) => token.length >= 2 && text.includes(token.toLocaleLowerCase()),
+        ),
+      )
       .map((field) => field.name);
     if (block.kind === "meta") matched.push(...["date", "city"].filter((name) => doc.fields.some((field) => field.name === name)));
     if (block.kind === "signatures") matched.push(...signatureFields);
@@ -368,7 +394,7 @@ const PreviewPane = forwardRef<DocumentPreviewHandle, {
 });
 
 export const DocumentPreview = forwardRef<DocumentPreviewHandle, Props>(function DocumentPreview(
-  { model, doc, values, label, pristine, busy, copied, onDownloadPdf, onDownloadWord, onCopyText, onPrint, fill = false },
+  { model, doc, values, label, pristine, busy, copied, onDownload, onCopyText, onPrint, fill = false },
   ref,
 ) {
   const t = useTranslations("Preview");
@@ -453,14 +479,7 @@ export const DocumentPreview = forwardRef<DocumentPreviewHandle, Props>(function
 
   const actions = (compact = false) => (
     <div className={cn("flex flex-wrap items-center gap-1.5", compact && "justify-end")}> 
-      <Button type="button" variant="outline" size="sm" className="h-8 gap-1.5 bg-card px-2 text-[10px]" onClick={onDownloadPdf} disabled={busy !== null}>
-        {busy === "pdf" ? <span className="size-3.5 animate-spin rounded-full border-2 border-current border-t-transparent" aria-hidden="true" /> : <FileDown className="size-3.5" aria-hidden="true" />}
-        PDF
-      </Button>
-      <Button type="button" variant="outline" size="sm" className="h-8 gap-1.5 bg-card px-2 text-[10px]" onClick={onDownloadWord} disabled={busy !== null}>
-        {busy === "docx" ? <span className="size-3.5 animate-spin rounded-full border-2 border-current border-t-transparent" aria-hidden="true" /> : <FileText className="size-3.5" aria-hidden="true" />}
-        Word
-      </Button>
+      <DocumentDownloadActions busy={busy} onDownload={onDownload} layout="inline" compact />
       <Button type="button" variant="outline" size="sm" className="h-8 gap-1.5 bg-card px-2 text-[10px]" onClick={onCopyText}>
         {copied ? <Check className="size-3.5" aria-hidden="true" /> : <Copy className="size-3.5" aria-hidden="true" />}
         {t("copyText")}

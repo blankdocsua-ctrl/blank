@@ -35,7 +35,8 @@
   --destructive: #9c1b3c;
   --destructive-foreground: #fff7f8;
   --border: #d8d1c1;
-  --input: #c4bba7;
+  /* Межа полів — не декор, а межа контролю: контраст 4.6:1 на аркуші-картці. */
+  --input: #7d735f;
   --ring: #1a49c9;
   --ring-soft: rgba(26, 73, 201, 0.2);
 
@@ -54,6 +55,12 @@
   --personal: #5b21b6;
   --personal-soft: #ede5ff;
   --personal-border: #c9b5f2;
+  --household: #4f6218;
+  --household-soft: #eef3d8;
+  --household-border: #c9d9a1;
+  --appeals: #145a75;
+  --appeals-soft: #dff1f8;
+  --appeals-border: #a8d3e2;
 
   --success: #0c6047;
   --success-soft: #ddf3ea;
@@ -89,6 +96,95 @@
 
   --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
   --header-h: 68px;
+
+  --header-bg: rgba(248, 245, 237, 0.94);
+  --scrollbar: #c1b7a2;
+  --scrollbar-hover: #a39680;
+  --grain-blend: multiply;
+  --grain-opacity: 0.13;
+}
+
+/*
+  Темна тема — це той самий «офіційний папір», тільки після заходу сонця:
+  глибокий чорнильно-синій фон, теплі графітові аркуші-картки, синє світло
+  на акцентах. Папір документа (A4) лишається білим завжди — темна тема
+  стосується інтерфейсу, а не самого бланка.
+*/
+html.dark {
+  --background: #0c1420;
+  --background-deep: #080f19;
+  --paper: #111b28;
+  --surface: #101a27;
+  --card: #16212f;
+  --card-foreground: #f3efe5;
+  --popover: #16212f;
+  --popover-foreground: #f3efe5;
+
+  --foreground: #f3efe5;
+  --ink: #f4f0e6;
+  --ink-soft: #cbd5e3;
+  --ink-muted: #a8b7ca;
+
+  --muted: #1d2a3a;
+  --muted-foreground: #b3c1d2;
+  --primary: #a9c9ff;
+  --primary-foreground: #081524;
+  --secondary: #1e2c3d;
+  --secondary-foreground: #eef2f8;
+  --accent: #8ab4ff;
+  --accent-foreground: #081524;
+  --destructive: #ff9aa6;
+  --destructive-foreground: #2a060d;
+  --border: #3a4d63;
+  /* Контраст межі поля на темній картці — 4.8:1. */
+  --input: #7a8ea5;
+  --ring: #9cc0ff;
+  --ring-soft: rgba(156, 192, 255, 0.28);
+
+  --finance: #6ee0c8;
+  --finance-soft: #0e2f2b;
+  --finance-border: #2f6f63;
+  --work: #a9c9ff;
+  --work-soft: #172b4d;
+  --work-border: #3d5f96;
+  --housing: #f0bd7a;
+  --housing-soft: #33260f;
+  --housing-border: #7a5a28;
+  --consumer: #ff9db4;
+  --consumer-soft: #3a1520;
+  --consumer-border: #7f3a4d;
+  --personal: #c8b1ff;
+  --personal-soft: #2a1d47;
+  --personal-border: #57408a;
+  --household: #cbe48f;
+  --household-soft: #293013;
+  --household-border: #61722f;
+  --appeals: #8fd8f2;
+  --appeals-soft: #0d2b36;
+  --appeals-border: #2f6b80;
+
+  --success: #74e0b4;
+  --success-soft: #0f2f25;
+  --warning: #f3c26b;
+  --warning-soft: #33260f;
+  --warning-surface: #241b0d;
+  --warning-border: #6b5225;
+  --danger: #ff9aa6;
+  --danger-soft: #3a141d;
+  --info: #a9c9ff;
+  --info-soft: #172b4d;
+
+  --shadow-soft: 0 1px 1px rgba(0, 0, 0, 0.3), 0 2px 8px -4px rgba(0, 0, 0, 0.5), 0 16px 34px -26px rgba(0, 0, 0, 0.8);
+  --shadow-lift: 0 2px 4px rgba(0, 0, 0, 0.34), 0 10px 20px -10px rgba(0, 0, 0, 0.55), 0 32px 56px -34px rgba(0, 0, 0, 0.9);
+  --shadow-paper: 0 2px 4px rgba(0, 0, 0, 0.4), 0 30px 70px -30px rgba(0, 0, 0, 0.85);
+
+  --header-bg: rgba(12, 20, 32, 0.92);
+  --scrollbar: #46586d;
+  --scrollbar-hover: #5d7288;
+  --grain-blend: soft-light;
+  --grain-opacity: 0.09;
+
+  color-scheme: dark;
 }
 
 * {
@@ -122,13 +218,21 @@ body::before {
   inset: 0;
   z-index: -1;
   pointer-events: none;
-  opacity: 0.13;
+  opacity: var(--grain-opacity);
   background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.35'/%3E%3C/svg%3E");
-  mix-blend-mode: multiply;
+  mix-blend-mode: var(--grain-blend);
+}
+
+html.dark body {
+  background:
+    radial-gradient(1100px 620px at 86% -10%, rgba(90, 140, 255, 0.13), transparent 62%),
+    radial-gradient(880px 540px at -10% 16%, rgba(48, 190, 162, 0.07), transparent 60%),
+    radial-gradient(760px 520px at 60% 104%, rgba(240, 189, 122, 0.05), transparent 64%),
+    linear-gradient(180deg, #0e1826 0%, var(--background) 42%, var(--background) 100%);
 }
 
 ::selection {
-  background: rgba(26, 73, 201, 0.15);
+  background: color-mix(in srgb, var(--accent) 26%, transparent);
   color: var(--ink);
 }
 
@@ -142,18 +246,18 @@ body::before {
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #c1b7a2;
+  background: var(--scrollbar);
   border: 3px solid var(--background);
   border-radius: 999px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #a39680;
+  background: var(--scrollbar-hover);
 }
 
 * {
   scrollbar-width: thin;
-  scrollbar-color: #c1b7a2 var(--background);
+  scrollbar-color: var(--scrollbar) var(--background);
 }
 
 :focus-visible:not([class*="focus-visible:ring"]) {
@@ -167,6 +271,10 @@ body::before {
 */
 :is(a, button, [role="button"], [role="switch"]):active:not(:disabled) {
   box-shadow: inset 0 1px 2px rgba(10, 26, 48, 0.16);
+}
+
+html.dark :is(a, button, [role="button"], [role="switch"]):active:not(:disabled) {
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.45);
 }
 
 :is(input:not([type="checkbox"]):not([type="radio"]), textarea, [role="combobox"]):hover:not(:disabled):not([aria-invalid="true"]) {
@@ -298,6 +406,16 @@ select {
   --cat-soft: var(--personal-soft);
   --cat-border: var(--personal-border);
 }
+[data-category="household"] {
+  --cat: var(--household);
+  --cat-soft: var(--household-soft);
+  --cat-border: var(--household-border);
+}
+[data-category="appeals"] {
+  --cat: var(--appeals);
+  --cat-soft: var(--appeals-soft);
+  --cat-border: var(--appeals-border);
+}
 
 .cat-text {
   color: var(--cat);
@@ -339,8 +457,46 @@ select {
   animation: cursor-blink 1s steps(1) infinite;
 }
 
+/* ── Жива картка героя ────────────────────────────────────────────────────
+   Рухається лише прозорість і довжина ліній. Текст не масштабується,
+   не змінює товщину й не розмивається. */
+.hero-doc-line {
+  animation: hero-fade 460ms var(--ease-out-soft) both;
+}
+
+.hero-doc-days {
+  animation: hero-fade 420ms 180ms var(--ease-out-soft) both;
+}
+
+.hero-doc-sign {
+  animation: hero-fade 520ms 420ms var(--ease-out-soft) both;
+}
+
+.hero-doc-rule {
+  animation: hero-rule 620ms 420ms var(--ease-out-soft) both;
+}
+
+.hero-doc-progress {
+  animation: hero-progress 980ms 240ms var(--ease-out-soft) both;
+}
+
+@keyframes hero-fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes hero-rule {
+  from { width: 0; opacity: 0; }
+  to { width: 6rem; opacity: 1; }
+}
+
+@keyframes hero-progress {
+  from { width: 0; }
+  to { width: 100%; }
+}
+
 .header-blur {
-  background: rgba(248, 245, 237, 0.94);
+  background: var(--header-bg);
   backdrop-filter: blur(12px) saturate(120%);
   -webkit-backdrop-filter: blur(12px) saturate(120%);
 }
@@ -366,12 +522,34 @@ select {
   -webkit-mask-image: radial-gradient(ellipse at 50% 40%, black 0%, transparent 70%);
 }
 
+html.dark .hero-mesh {
+  background:
+    radial-gradient(ellipse 55% 70% at 12% 20%, rgba(90, 140, 255, 0.18), transparent 64%),
+    radial-gradient(ellipse 48% 60% at 86% 6%, rgba(48, 190, 162, 0.1), transparent 62%),
+    radial-gradient(ellipse 56% 58% at 74% 92%, rgba(240, 189, 122, 0.07), transparent 66%);
+}
+
+html.dark .hero-mesh::after {
+  background-image:
+    linear-gradient(rgba(220, 232, 248, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(220, 232, 248, 0.045) 1px, transparent 1px);
+}
+
 .paper-lines {
   background-image: repeating-linear-gradient(
     to bottom,
     transparent 0,
     transparent 27px,
     rgba(10, 26, 48, 0.05) 28px
+  );
+}
+
+html.dark .paper-lines {
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent 0,
+    transparent 27px,
+    rgba(235, 241, 250, 0.055) 28px
   );
 }
 
@@ -595,7 +773,7 @@ select {
 
 .doc-preview-scroll {
   overscroll-behavior: contain;
-  scrollbar-color: #c1b7a2 var(--secondary);
+  scrollbar-color: var(--scrollbar) var(--secondary);
 }
 
 .doc-preview-scroll::-webkit-scrollbar-track {
@@ -603,19 +781,21 @@ select {
 }
 
 .doc-preview-scroll::-webkit-scrollbar-thumb {
-  background: #c1b7a2;
+  background: var(--scrollbar);
   border-color: var(--secondary);
 }
 
 .doc-fragment-flash {
+  /* Підсвітка завжди «маркерна», навіть у темній темі: аркуш же білий. */
+  --flash-color: #b45309;
   animation: doc-flash 620ms ease-out;
   border-radius: 2px;
 }
 
 @keyframes doc-flash {
   0%, 45% {
-    background-color: color-mix(in srgb, var(--warning) 30%, transparent);
-    box-shadow: 0 0 0 3px color-mix(in srgb, var(--warning) 22%, transparent);
+    background-color: color-mix(in srgb, var(--flash-color) 28%, transparent);
+    box-shadow: 0 0 0 3px color-mix(in srgb, var(--flash-color) 20%, transparent);
   }
   100% {
     background-color: transparent;
@@ -679,6 +859,3 @@ input[type="color"]::-webkit-color-swatch {
   border-radius: 3px;
 }
 
-body.search-open {
-  overflow: hidden;
-}

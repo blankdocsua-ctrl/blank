@@ -1155,3 +1155,334 @@
     scroll-behavior: auto !important;
   }
 }
+
+/* -- ����� ���� ����� ----------------------------------------------------
+   ��� ����� ������� ����: ������� �������, ���� �������� ������,
+   ���� � ���������� ����� �� ��������. ��������� � � �����. */
+.admin-header .admin-theme-toggle {
+  background: rgba(255, 255, 255, 0.06) !important;
+  border-color: rgba(255, 255, 255, 0.22) !important;
+  color: rgba(248, 243, 232, 0.82) !important;
+}
+
+.admin-header .admin-theme-toggle:hover {
+  background: rgba(255, 255, 255, 0.14) !important;
+  color: #fff !important;
+}
+
+.admin-login-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.admin-login-top .admin-theme-toggle {
+  margin-left: auto;
+}
+
+.dark .admin-shell,
+.dark .admin-login {
+  --admin-navy: #f4f0e6;
+  --admin-navy-2: #d7e2f2;
+  --admin-paper: #0c1420;
+  --admin-surface: #16212f;
+  --admin-surface-2: #1e2c3d;
+  --admin-ink: #f1eee4;
+  --admin-muted: #a9b8cc;
+  --admin-line: rgba(226, 235, 247, 0.17);
+  --admin-blue: #9cc0ff;
+  --admin-blue-deep: #6f9df0;
+  --admin-emerald: #74e0b4;
+  --admin-amber: #f3c26b;
+  --admin-magenta: #ff9db4;
+  --admin-violet: #c8b1ff;
+  --admin-danger: #ff9aa6;
+  --admin-shadow: 0 20px 55px rgba(0, 0, 0, 0.55);
+}
+
+.dark .admin-shell {
+  background:
+    radial-gradient(900px 600px at 8% -10%, rgba(90, 140, 255, 0.16), transparent 60%),
+    radial-gradient(800px 600px at 100% 5%, rgba(255, 157, 180, 0.07), transparent 58%),
+    radial-gradient(700px 500px at 60% 100%, rgba(116, 224, 180, 0.06), transparent 60%),
+    var(--admin-paper);
+}
+
+.dark .admin-shell::before {
+  opacity: 0.07;
+  mix-blend-mode: screen;
+}
+
+.dark .admin-header {
+  background: rgba(9, 16, 26, 0.96);
+  border-bottom-color: rgba(255, 255, 255, 0.1);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.45);
+}
+
+.dark .admin-controls,
+.dark .admin-kpi-card,
+.dark .admin-panel,
+.dark .admin-empty,
+.dark .admin-error-state {
+  border-color: rgba(255, 255, 255, 0.1);
+  background: rgba(22, 33, 47, 0.92);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.32);
+}
+
+.dark .admin-controls {
+  border-color: rgba(255, 255, 255, 0.12);
+  background: rgba(22, 33, 47, 0.88);
+}
+
+.dark .admin-data-badge,
+.dark .admin-mini-badge {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.dark .admin-warning-badge {
+  color: #f3c26b;
+  border-color: rgba(243, 194, 107, 0.34);
+  background: rgba(243, 194, 107, 0.12);
+}
+
+.dark .admin-warning-badge svg {
+  color: #f3c26b;
+}
+
+.dark .admin-kpi-card::after {
+  background: radial-gradient(circle, rgba(156, 192, 255, 0.16), transparent 68%);
+}
+
+.dark .admin-primary-button {
+  color: #081524;
+  background: #a9c9ff;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.4);
+}
+
+.dark .admin-primary-button:hover {
+  background: #c3d9ff;
+}
+
+.dark .admin-secondary-button:hover {
+  border-color: rgba(156, 192, 255, 0.5);
+  background: rgba(30, 44, 61, 0.9);
+}
+
+.dark .admin-range-buttons button.is-active,
+.dark .admin-segmented button.is-active,
+.dark .admin-table-segments button.is-active {
+  color: var(--admin-ink);
+  background: var(--admin-surface-2);
+  box-shadow: 0 2px 7px rgba(0, 0, 0, 0.4);
+}
+
+.dark .admin-date-fields input,
+.dark .admin-select-wrap select,
+.dark .admin-search input,
+.dark .admin-password-field input {
+  color: var(--admin-ink);
+  border-color: var(--admin-line);
+  background: #0f1926;
+}
+
+.dark .admin-password-field input::placeholder,
+.dark .admin-search input::placeholder {
+  color: #8494a8;
+}
+
+.dark .admin-search input:focus,
+.dark .admin-date-fields input:focus,
+.dark .admin-select-wrap select:focus,
+.dark .admin-password-field input:focus {
+  border-color: rgba(156, 192, 255, 0.65);
+  box-shadow: 0 0 0 3px rgba(156, 192, 255, 0.16);
+}
+
+.dark .admin-sidebar::-webkit-scrollbar-thumb {
+  background: rgba(226, 235, 247, 0.22);
+}
+
+.dark .admin-sidebar::-webkit-scrollbar-thumb:hover {
+  background: rgba(226, 235, 247, 0.38);
+}
+
+.dark .admin-sidebar {
+  scrollbar-color: rgba(226, 235, 247, 0.26) transparent;
+}
+
+.dark .admin-demo-ribbon {
+  color: #f6d79b;
+  border-bottom-color: rgba(243, 194, 107, 0.3);
+  background: #2b2110;
+}
+
+.dark .admin-demo-ribbon svg {
+  color: #f3c26b;
+}
+
+.dark .admin-demo-ribbon button {
+  color: #f6d79b;
+  border-color: rgba(243, 194, 107, 0.4);
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.dark .admin-demo-row {
+  border-color: rgba(255, 157, 180, 0.28);
+}
+
+.dark .admin-switch {
+  border-color: rgba(226, 235, 247, 0.22);
+  background: #2a3a4d;
+}
+
+.dark .admin-switch i {
+  background: #f1eee4;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.5);
+}
+
+.dark .admin-inline-error {
+  color: #ffb3bc;
+  background: rgba(255, 154, 166, 0.12);
+  border-color: rgba(255, 154, 166, 0.28);
+}
+
+.dark .admin-inline-notice {
+  color: #f6d79b;
+  background: rgba(243, 194, 107, 0.12);
+  border-color: rgba(243, 194, 107, 0.26);
+}
+
+.dark .admin-filter-empty {
+  color: #c7d8ee;
+  background: rgba(156, 192, 255, 0.1);
+  border-color: rgba(156, 192, 255, 0.24);
+}
+
+.dark .admin-empty,
+.dark .admin-error-state {
+  border-color: rgba(226, 235, 247, 0.18);
+  background: rgba(22, 33, 47, 0.6);
+}
+
+.dark .admin-empty-icon {
+  background: rgba(156, 192, 255, 0.14);
+}
+
+.dark .admin-error-details pre {
+  color: #c7d8ee;
+  border-color: rgba(226, 235, 247, 0.16);
+  background: rgba(8, 15, 25, 0.7);
+}
+
+.dark .admin-skeleton-card,
+.dark .admin-skeleton-chart,
+.dark .admin-skeleton-panels div {
+  background: linear-gradient(100deg, rgba(30, 44, 61, 0.7) 20%, rgba(45, 62, 82, 0.95) 38%, rgba(30, 44, 61, 0.7) 56%);
+  background-size: 200% 100%;
+}
+
+.dark .admin-login-aside {
+  background:
+    radial-gradient(1000px 700px at 10% 0%, rgba(37, 99, 235, 0.5), transparent 62%),
+    radial-gradient(900px 700px at 95% 100%, rgba(190, 24, 93, 0.32), transparent 60%),
+    linear-gradient(135deg, #081426 0%, #102746 55%, #050d18 100%);
+}
+
+.dark .admin-login-card {
+  border-color: rgba(255, 255, 255, 0.12);
+  background: rgba(22, 33, 47, 0.96);
+  box-shadow: 0 34px 90px rgba(0, 0, 0, 0.6);
+}
+
+.dark .admin-drawer {
+  box-shadow: -20px 0 60px rgba(0, 0, 0, 0.55);
+}
+
+.dark .admin-chart-gridline {
+  stroke: rgba(226, 235, 247, 0.12);
+}
+
+.dark .admin-chart-previous,
+.dark .admin-drawer-prev {
+  stroke: #8294aa;
+}
+
+.dark .admin-chart-cursor line {
+  stroke: rgba(226, 235, 247, 0.4);
+}
+
+.dark .admin-drawer-area {
+  fill: rgba(156, 192, 255, 0.14);
+}
+
+.dark .admin-table tbody tr:hover,
+.dark .admin-table tbody tr:focus-visible {
+  background: rgba(156, 192, 255, 0.08);
+}
+
+.dark .admin-table td {
+  border-bottom-color: rgba(226, 235, 247, 0.09);
+}
+
+.dark .admin-drawer-list li {
+  border-bottom-color: rgba(226, 235, 247, 0.09);
+}
+
+.dark .admin-filter-pill {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+/* Другорядний текст і підписи в темній панелі. */
+.dark .admin-kpi-note,
+.dark .admin-panel-note,
+.dark .admin-footnote p,
+.dark .admin-chart-hint,
+.dark .admin-chart-axis,
+.dark .admin-channel-label span:last-child,
+.dark .admin-rank,
+.dark .admin-rank-share,
+.dark .admin-donut-center span,
+.dark .admin-audience-value,
+.dark .admin-page-path,
+.dark .admin-share-cell,
+.dark .admin-type-mark,
+.dark .admin-table-count,
+.dark .admin-table th button,
+.dark .admin-delta,
+.dark .admin-delta.is-flat,
+.dark .admin-drawer-path,
+.dark .admin-drawer-kpis span,
+.dark .admin-drawer-kpis small,
+.dark .admin-drawer-trend-labels,
+.dark .admin-drawer-list small,
+.dark .admin-error-state small,
+.dark .admin-error-hint,
+.dark .admin-error-details summary,
+.dark .admin-login-note,
+.dark .admin-login-privacy,
+.dark .admin-panel-icon,
+.dark .admin-search svg {
+  color: #a9b8cc;
+}
+
+.dark .admin-kpi-value,
+.dark .admin-empty h3,
+.dark .admin-error-state h3,
+.dark .admin-donut-center strong,
+.dark .admin-drawer-head h2,
+.dark .admin-drawer-kpis strong,
+.dark .admin-login-card h1,
+.dark .admin-login .admin-eyebrow {
+  color: var(--admin-ink);
+}
+
+@media (max-width: 720px) {
+  .dark .admin-table tr {
+    border-color: var(--admin-line);
+    background: rgba(30, 44, 61, 0.55);
+  }
+  .dark .admin-table td:first-child {
+    border-bottom-color: rgba(226, 235, 247, 0.12);
+  }
+}
