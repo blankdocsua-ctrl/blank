@@ -1242,7 +1242,7 @@
       "help": [
         {
           "q": "Must the employer provide a reference?",
-          "a": "There is no general duty to provide a reference as such. But on a written request the employer must issue documents about your work (Article 47 of the Labour Code)."
+          "a": "There is no separate duty to issue a “characteristic”. But on a written request the employer must issue a certificate about your work (Article 49 of the Labour Code)."
         },
         {
           "q": "What should it contain?",
@@ -1316,7 +1316,7 @@
       "help": [
         {
           "q": "Must the employer provide it?",
-          "a": "Yes, on a written request the employer must issue documents about work and income (Article 47 of the Labour Code)."
+          "a": "Yes, on a written request the employer must issue a certificate about your work and salary (Article 49 of the Labour Code)."
         },
         {
           "q": "For which period?",
@@ -1359,7 +1359,7 @@
     "zayava-pro-vydachu-kopiyi-trudovoyi-knyzhky": {
       "title": "Application for a copy of the employment record",
       "short": "Certified copies of your employment record and dismissal order.",
-      "intro": "Ask for certified copies of work documents — this is your right under Article 47 of the Labour Code.",
+      "intro": "Ask for certified copies of work documents: a copy of the dismissal order is guaranteed by Article 47 of the Labour Code, a copy of the employment record by Instruction No. 58.",
       "metaTitle": "Application for a copy of the employment record — free template",
       "metaDescription": "Application for a certified copy of the employment record and dismissal order: free PDF and Word.",
       "fields": {
@@ -1384,7 +1384,7 @@
       "help": [
         {
           "q": "Does an employee have a right to a copy?",
-          "a": "Yes. Under Article 47 of the Labour Code the employer must issue certified copies of documents about your work."
+          "a": "The employer issues a copy of the dismissal order under Article 47 of the Labour Code. A copy of the employment record is issued on request under the Instruction on keeping employment records (Ministry of Labour Order No. 58)."
         },
         {
           "q": "Can I get it after dismissal?",

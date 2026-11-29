@@ -1242,7 +1242,7 @@
       "help": [
         {
           "q": "Czy pracodawca musi wydać referencje?",
-          "a": "Nie ma ogólnego obowiązku wydawania samych referencji. Na pisemne żądanie pracownika pracodawca wydaje jednak dokumenty dotyczące pracy (art. 47 Kodeksu pracy)."
+          "a": "Nie ma odrębnego obowiązku wydawania „charakterystyki”. Na pisemne żądanie pracodawca wydaje jednak zaświadczenie o pracy (art. 49 Kodeksu pracy)."
         },
         {
           "q": "Co powinny zawierać?",
@@ -1316,7 +1316,7 @@
       "help": [
         {
           "q": "Czy pracodawca musi je wydać?",
-          "a": "Tak, na pisemne żądanie pracodawca wydaje dokumenty dotyczące pracy i dochodów (art. 47 Kodeksu pracy)."
+          "a": "Tak, na pisemne żądanie pracodawca wydaje zaświadczenie o pracy i wysokości wynagrodzenia (art. 49 Kodeksu pracy)."
         },
         {
           "q": "Za jaki okres?",
@@ -1359,7 +1359,7 @@
     "zayava-pro-vydachu-kopiyi-trudovoyi-knyzhky": {
       "title": "Podanie o kopię dokumentacji pracy",
       "short": "Poświadczone kopie dokumentacji pracy i świadectwa pracy.",
-      "intro": "Poproś o poświadczone kopie dokumentów dotyczących pracy — to Twoje prawo z art. 47 Kodeksu pracy.",
+      "intro": "Poproś o poświadczone kopie dokumentów dotyczących pracy: kopię świadectwa pracy gwarantuje art. 47 Kodeksu pracy, kopię dokumentacji pracy — instrukcja nr 58.",
       "metaTitle": "Podanie o kopię dokumentacji pracy — bezpłatny szablon",
       "metaDescription": "Podanie o poświadczoną kopię dokumentacji pracy i świadectwa pracy: bezpłatne PDF i Word.",
       "fields": {
@@ -1384,7 +1384,7 @@
       "help": [
         {
           "q": "Czy pracownik ma prawo do kopii?",
-          "a": "Tak. Zgodnie z art. 47 Kodeksu pracy pracodawca musi wydać poświadczone kopie dokumentów dotyczących pracy."
+          "a": "Kopię świadectwa pracy pracodawca wydaje na podstawie art. 47 Kodeksu pracy. Kopię dokumentacji pracy wydaje się na żądanie pracownika zgodnie z instrukcją prowadzenia dokumentacji pracowniczej (rozporządzenie MPiPS nr 58)."
         },
         {
           "q": "Czy można je otrzymać po zwolnieniu?",
