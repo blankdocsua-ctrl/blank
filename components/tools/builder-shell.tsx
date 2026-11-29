@@ -96,7 +96,7 @@ export function BuilderShell({
             <div className="space-y-4 p-4">{controls}</div>
           </div>
         </aside>
-        <section aria-live="polite" className={cn("min-w-0", mobileView === "editor" && "hidden lg:block")}>
+        <section aria-live="polite" className={cn("min-w-0 overflow-x-auto", mobileView === "editor" && "hidden lg:block")}>
           {result}
           {footerNote}
         </section>
