@@ -5,7 +5,7 @@ import { notFound } from "next/navigation";
 import { DraftsManager } from "@/components/drafts-manager";
 import { pickMessages } from "@/lib/client-messages";
 import { routing, type Locale } from "@/i18n/routing";
-import { absoluteUrl, localeAlternates, localePath, ogImageUrl, SITE_URL } from "@/lib/site";
+import { absoluteUrl, localeAlternates, localePath, SITE_URL } from "@/lib/site";
 
 type PageProps = { params: Promise<{ locale: string }> };
 
@@ -15,7 +15,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const t = await getTranslations({ locale, namespace: "Drafts" });
   const path = "/drafts";
   const canonical = absoluteUrl(localePath(locale, path));
-  const image = ogImageUrl(locale);
+  const image = `${canonical}opengraph-image.png`;
   return {
     metadataBase: new URL(SITE_URL),
     title: { absolute: t("metaTitle") },

@@ -6,7 +6,7 @@ import { ToolPageContent } from "@/components/tools/tool-content";
 import { toolPageMessages } from "@/lib/client-messages";
 import { routing, type Locale } from "@/i18n/routing";
 import { TOOLS, getTool } from "@/lib/tools";
-import { absoluteUrl, localeAlternates, localePath, ogImageUrl, SITE_URL } from "@/lib/site";
+import { absoluteUrl, localeAlternates, localePath, SITE_URL } from "@/lib/site";
 
 type PageProps = { params: Promise<{ locale: string; slug: string }> };
 
@@ -24,7 +24,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const canonical = absoluteUrl(localePath(locale, path));
   const title = t(`items.${slug}.metaTitle`);
   const description = t(`items.${slug}.metaDescription`);
-  const image = ogImageUrl(locale);
+  const image = `${canonical}opengraph-image.png`;
   return {
     metadataBase: new URL(SITE_URL),
     title: { absolute: title },

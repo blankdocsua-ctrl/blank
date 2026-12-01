@@ -1,7 +1,14 @@
-import { todayIso } from "@/lib/documents";
+/** Реалістичні приклади для кожної форми — без lorem ipsum і вигаданих «Іванів». */
+
+/*
+ * Дати прикладів фіксовані, а не відраховуються від дня відкриття.
+ * Так серверний приклад і кнопка «Заповнити прикладом» завжди дають
+ * один і той самий набір даних, навіть якщо сторінку відкрити пізніше.
+ */
+const EXAMPLE_TODAY = "2026-12-01";
 
 function shift(days: number): string {
-  const base = new Date(`${todayIso()}T12:00:00Z`);
+  const base = new Date(`${EXAMPLE_TODAY}T12:00:00Z`);
   base.setUTCDate(base.getUTCDate() + days);
   return base.toISOString().slice(0, 10);
 }
@@ -10,7 +17,7 @@ function shift(days: number): string {
 export const DOCUMENT_EXAMPLES: Record<string, Record<string, string>> = {
   "rozpyska-otrymannya-koshtiv": {
     city: "Київ",
-    date: todayIso(),
+    date: EXAMPLE_TODAY,
     debtorName: "Ковальчук Олена Петрівна",
     debtorPassport: "ID-картка № 012345678, видана 14.03.2019",
     debtorAddress: "м. Київ, вул. Антоновича, 24, кв. 7",
@@ -22,7 +29,7 @@ export const DOCUMENT_EXAMPLES: Record<string, Record<string, string>> = {
   },
   "rozpyska-povernennya-borgu": {
     city: "Київ",
-    date: todayIso(),
+    date: EXAMPLE_TODAY,
     lenderName: "Мельник Андрій Васильович",
     debtorName: "Ковальчук Олени Петрівни",
     amount: "25000",
@@ -85,7 +92,7 @@ export const DOCUMENT_EXAMPLES: Record<string, Record<string, string>> = {
   },
   "akt-pryjomu-peredachi-kvartyry": {
     city: "Київ",
-    date: todayIso(),
+    date: EXAMPLE_TODAY,
     landlordName: "Шевченко Наталія Олегівна",
     tenantName: "Ковальчук Олена Петрівна",
     apartmentAddress: "м. Київ, вул. Велика Васильківська, 72, кв. 15",
@@ -134,7 +141,7 @@ export const DOCUMENT_EXAMPLES: Record<string, Record<string, string>> = {
   },
   "dovirenist-na-otrymannya-korespondentsiyi": {
     city: "Київ",
-    date: todayIso(),
+    date: EXAMPLE_TODAY,
     principalName: "Ковальчук Олена Петрівна",
     principalPassport: "ID-картка № 012345678, видана 14.03.2019",
     principalAddress: "м. Київ, вул. Антоновича, 24, кв. 7",
@@ -157,7 +164,7 @@ export const DOCUMENT_EXAMPLES: Record<string, Record<string, string>> = {
       "перелік багатоквартирних будинків у м. Києві, включених до програми термомодернізації на 2026 рік, із зазначенням адрес та планових строків виконання робіт",
     preferredForm: "electronic",
     deliveryMethod: "email",
-    date: todayIso(),
+    date: EXAMPLE_TODAY,
   },
   "zayava-pro-vydachu-kharakterystyky": {
     company: "ТОВ «Лінія Росту»",
@@ -167,7 +174,7 @@ export const DOCUMENT_EXAMPLES: Record<string, Record<string, string>> = {
     purpose: "military",
     purposeDetails: "",
     deliveryMethod: "inPerson",
-    date: todayIso(),
+    date: EXAMPLE_TODAY,
   },
   "zayava-pro-vydachu-dovidky-pro-dokhody": {
     company: "ТОВ «Лінія Росту»",
@@ -177,7 +184,7 @@ export const DOCUMENT_EXAMPLES: Record<string, Record<string, string>> = {
     period: "січень — жовтень 2026 року",
     purpose: "bank",
     copies: "2",
-    date: todayIso(),
+    date: EXAMPLE_TODAY,
   },
   "zayava-pro-vydachu-kopiyi-trudovoyi-knyzhky": {
     company: "ТОВ «Лінія Росту»",
@@ -185,7 +192,7 @@ export const DOCUMENT_EXAMPLES: Record<string, Record<string, string>> = {
     applicantName: "Ковальчук Олени Петрівни",
     dismissalDate: shift(-10),
     whatToIssue: "both",
-    date: todayIso(),
+    date: EXAMPLE_TODAY,
   },
   "zayava-pro-nepovnyi-robochyi-chas": {
     company: "ТОВ «Лінія Росту»",
@@ -196,7 +203,7 @@ export const DOCUMENT_EXAMPLES: Record<string, Record<string, string>> = {
     daysPerWeek: "5",
     startDate: shift(14),
     reason: "догляд за дитиною дошкільного віку",
-    date: todayIso(),
+    date: EXAMPLE_TODAY,
   },
   "zayava-pro-dystantsiynu-robotu": {
     company: "ТОВ «Лінія Росту»",
@@ -207,7 +214,7 @@ export const DOCUMENT_EXAMPLES: Record<string, Record<string, string>> = {
     workplace: "м. Львів, вул. Городоцька, 12, кв. 5",
     communication:
       "електронна пошта olena.kovalchuk@example.com, телефон +380 (67) 123-45-67",
-    date: todayIso(),
+    date: EXAMPLE_TODAY,
   },
   "zayava-pro-vidklykannya-zhody-na-obrobku-danyh": {
     subjectName: "Ковальчук Олена Петрівна",
@@ -217,7 +224,7 @@ export const DOCUMENT_EXAMPLES: Record<string, Record<string, string>> = {
     dataList:
       "прізвище, ім’я, по батькові; номер телефону; електронна пошта; адреса проживання",
     action: "both",
-    date: todayIso(),
+    date: EXAMPLE_TODAY,
   },
   "zgoda-na-obrobku-personalnyh-danyh": {
     subjectName: "Ковальчук Олена Петрівна",
@@ -226,7 +233,7 @@ export const DOCUMENT_EXAMPLES: Record<string, Record<string, string>> = {
     dataList: "прізвище, ім’я, по батькові; номер телефону; електронна пошта; адреса проживання; дані про освіту та досвід роботи",
     purpose: "розгляд кандидатури на посаду HR-менеджера та ведення кадрового обліку в разі працевлаштування",
     term: "до 31 грудня 2027 року або до моменту відкликання згоди",
-    date: todayIso(),
+    date: EXAMPLE_TODAY,
   },
 };
 

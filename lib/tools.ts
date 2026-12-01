@@ -88,3 +88,12 @@ export const TOOL_ACCENTS: Record<ToolCategory, { color: string; soft: string; b
   calendar: { color: "var(--housing)", soft: "var(--housing-soft)", border: "var(--housing-border)" },
   career: { color: "var(--work)", soft: "var(--work-soft)", border: "var(--work-border)" },
 };
+
+/** Ті самі кольори у hex — для генерації OG-картинок без CSS-змінних. */
+export const TOOL_OG_COLORS: Record<ToolCategory, string> = {
+  dates: "#1a49c9",
+  finance: "#0d6e63",
+  generators: "#5b21b6",
+  calendar: "#8a5210",
+  career: "#1a49c9",
+};

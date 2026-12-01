@@ -1,5 +1,6 @@
 "use client";
 
+import { useState } from "react";
 import { ChevronDown, FileDown, Loader2 } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { Button } from "@/components/ui/button";
@@ -9,12 +10,14 @@ import {
   DropdownMenuItem,
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
+import type { DocumentDefinition } from "@/lib/documents";
 import { cn } from "@/lib/utils";
 import type { ExportFormat } from "@/lib/export-formats";
 
 const OTHER_FORMATS: Exclude<ExportFormat, "pdf">[] = ["docx", "txt", "rtf", "html", "odt"];
 
 type Props = {
+  doc: DocumentDefinition;
   busy: ExportFormat | null;
   onDownload: (format: ExportFormat) => void;
   layout?: "stack" | "inline";
@@ -28,6 +31,7 @@ type Props = {
   щоб панель не перетворювалася на частокіл кнопок.
 */
 export function DocumentDownloadActions({
+  doc,
   busy,
   onDownload,
   layout = "stack",
@@ -36,7 +40,28 @@ export function DocumentDownloadActions({
   title,
 }: Props) {
   const t = useTranslations("Workspace");
-  const blocked = disabled || busy !== null;
+  const [blankBusy, setBlankBusy] = useState(false);
+  const blocked = disabled || busy !== null || blankBusy;
+
+  async function downloadBlank() {
+    setBlankBusy(true);
+    try {
+      const [{ buildBlankDocumentModel }, { generatePdfBlob }, { downloadBlob }] =
+        await Promise.all([
+          import("@/lib/templates"),
+          import("@/lib/pdf"),
+          import("@/lib/download"),
+        ]);
+      downloadBlob(
+        await generatePdfBlob(buildBlankDocumentModel(doc)),
+        `${doc.slug}-blank.pdf`,
+      );
+    } catch (error) {
+      console.error(error);
+    } finally {
+      setBlankBusy(false);
+    }
+  }
 
   return (
     <div className={cn("flex gap-2", layout === "stack" ? "flex-col" : "flex-wrap items-center")}>
@@ -93,6 +118,20 @@ export function DocumentDownloadActions({
               </span>
             </DropdownMenuItem>
           ))}
+          <div className="my-1 h-px bg-border" role="separator" />
+          <DropdownMenuItem
+            onSelect={() => void downloadBlank()}
+            disabled={blankBusy}
+            className="items-start gap-2.5"
+          >
+            <span className="mt-0.5 grid min-w-9 place-items-center rounded border border-border bg-surface px-1 py-0.5 font-mono text-[12px] font-bold uppercase text-ink-muted">
+              PDF
+            </span>
+            <span className="min-w-0">
+              <span className="block text-[12px] font-extrabold text-ink">{t("blankPdf")}</span>
+              <span className="mt-0.5 block text-[12px] leading-4 text-ink-muted">{t("blankPdfHint")}</span>
+            </span>
+          </DropdownMenuItem>
         </DropdownMenuContent>
       </DropdownMenu>
     </div>

@@ -221,6 +221,22 @@ export function DocumentWorkspace({
     return () => window.clearTimeout(timer);
   }, [notice]);
 
+  // Приклад на сторінці заповнює ту саму форму тим самим набором даних.
+  useEffect(() => {
+    const onFillExample = (event: Event) => {
+      const detail = (event as CustomEvent<{ slug?: string }>).detail;
+      if (!detail || detail.slug !== doc.slug) return;
+      setValues({ ...initialValues(doc), ...exampleFor(doc.slug) });
+      setTouched({});
+      setDirty(true);
+      setSaving(true);
+      setError(null);
+      setMobileView("form");
+    };
+    window.addEventListener("blank:fill-example", onFillExample);
+    return () => window.removeEventListener("blank:fill-example", onFillExample);
+  }, [doc]);
+
   useEffect(() => () => {
     if (revealFrame.current) cancelAnimationFrame(revealFrame.current);
   }, []);
@@ -368,6 +384,7 @@ export function DocumentWorkspace({
   const actions = () => (
     <div className="space-y-2">
       <DocumentDownloadActions
+        doc={doc}
         busy={busy}
         onDownload={(format) => void download(format)}
         title={!validation.valid ? remainingHint : undefined}
@@ -686,6 +703,7 @@ export function DocumentWorkspace({
 
       <div className="grid gap-6 lg:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] lg:items-start lg:gap-8">
         <form
+          id="document-form"
           noValidate
           onSubmit={(event) => event.preventDefault()}
           onFocusCapture={(event) => {
@@ -693,7 +711,7 @@ export function DocumentWorkspace({
             if (name) previewRef.current?.revealField(name);
           }}
           aria-label={t("formTitle")}
-          className={cn("paper-panel overflow-hidden", mobileView === "preview" && "hidden lg:block")}
+          className={cn("paper-panel scroll-mt-[92px] overflow-hidden", mobileView === "preview" && "hidden lg:block")}
         >
           <div className="border-b border-border bg-surface/60 px-4 py-4 sm:px-5">
             <div className="flex flex-col gap-3">
@@ -986,7 +1004,7 @@ export function DocumentWorkspace({
       )}
 
       {nextSteps.length > 0 && (
-        <section className="mt-4 rounded-xl border border-border bg-card p-4 shadow-soft sm:p-5" aria-labelledby="next-steps-title">
+        <section id="next-steps" className="mt-4 rounded-xl border border-border bg-card p-4 shadow-soft sm:p-5" aria-labelledby="next-steps-title">
           <div className="flex items-center gap-2">
             <ListChecks className="size-4 text-[color:var(--finance)]" aria-hidden="true" />
             <h2 id="next-steps-title" className="text-[13.5px] font-extrabold text-ink">{t("nextStepsTitle")}</h2>

@@ -11,6 +11,7 @@ import { ToolIcon } from "@/components/tools/tool-icon";
 import { Link } from "@/i18n/navigation";
 import { heroMessages } from "@/lib/client-messages";
 import { routing, type Locale } from "@/i18n/routing";
+import { categoryPath } from "@/lib/categories";
 import { DOCUMENTS } from "@/lib/documents";
 import { sortByPopularity } from "@/lib/popularity";
 import { getTool, INDEX_TOOLS, TOOL_ACCENTS, toolCardKey } from "@/lib/tools";
@@ -18,7 +19,6 @@ import {
   absoluteUrl,
   localeAlternates,
   localePath,
-  ogImageUrl,
   SITE_URL,
 } from "@/lib/site";
 
@@ -29,7 +29,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   if (!hasLocale(routing.locales, locale)) return {};
   const t = await getTranslations({ locale, namespace: "Meta" });
   const canonical = absoluteUrl(localePath(locale, "/"));
-  const image = ogImageUrl(locale);
+  const image = `${canonical}opengraph-image.png`;
   return {
     metadataBase: new URL(SITE_URL),
     title: { absolute: t("title") },
@@ -84,7 +84,7 @@ export default async function HomePage({ params }: PageProps) {
     { id: "personal" as const, label: tc("personal") },
     { id: "household" as const, label: tc("household") },
     { id: "appeals" as const, label: tc("appeals") },
-  ];
+  ].map((category) => ({ ...category, href: categoryPath(category.id) }));
 
   return (
     <>
@@ -263,6 +263,7 @@ export default async function HomePage({ params }: PageProps) {
                 sort: t("catalog.sort"),
                 clear: t("catalog.clear"),
                 create: t("catalog.create"),
+                categoryPages: t("catalog.categoryPages"),
               }}
             />
           </div>

@@ -3,15 +3,17 @@ import { LockKeyhole } from "lucide-react";
 import { Brand } from "@/components/brand";
 import { Link } from "@/i18n/navigation";
 import { DOCUMENTS } from "@/lib/documents";
+import { CATEGORY_META, categoryPath } from "@/lib/categories";
 
 export async function SiteFooter() {
   const t = await getTranslations("Footer");
   const tn = await getTranslations("Nav");
   const td = await getTranslations("Docs");
+  const tc = await getTranslations("Categories");
 
   return (
     <footer className="mt-auto border-t border-border bg-surface/50">
-      <div className="container-page grid gap-10 py-12 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_0.7fr] lg:gap-14 lg:py-14">
+      <div className="container-page grid gap-10 py-12 sm:grid-cols-2 lg:grid-cols-[1.3fr_1fr_1fr_0.7fr] lg:gap-10 lg:py-14">
         <div>
           <Brand tagline={tn("brand")} />
           <p className="mt-4 max-w-[34ch] text-[13px] leading-6 text-ink-soft">{t("tagline")}</p>
@@ -45,6 +47,24 @@ export async function SiteFooter() {
                 {t("allDocuments")} →
               </Link>
             </li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 className="text-[12px] font-extrabold uppercase tracking-[0.16em] text-ink-muted">
+            {t("categories")}
+          </h2>
+          <ul className="mt-3.5 flex flex-col gap-2">
+            {CATEGORY_META.map((category) => (
+              <li key={category.id} data-category={category.id}>
+                <Link
+                  href={categoryPath(category.id)}
+                  className="text-[12.5px] leading-6 text-ink-soft transition-colors hover:text-[color:var(--cat)]"
+                >
+                  {tc(category.id)}
+                </Link>
+              </li>
+            ))}
           </ul>
         </div>
 

@@ -12,7 +12,6 @@ import {
   absoluteUrl,
   localeAlternates,
   localePath,
-  ogImageUrl,
   SITE_NAME,
   SITE_URL,
 } from "@/lib/site";
@@ -33,7 +32,7 @@ export async function generateMetadata({ params }: LayoutProps): Promise<Metadat
   if (!hasLocale(routing.locales, locale)) return {};
   const t = await getTranslations({ locale, namespace: "Meta" });
   const canonical = absoluteUrl(localePath(locale, "/"));
-  const image = ogImageUrl(locale);
+  const image = `${canonical}opengraph-image.png`;
   const gscVerification = process.env.NEXT_PUBLIC_GSC_VERIFICATION?.trim();
   return {
     metadataBase: new URL(SITE_URL),

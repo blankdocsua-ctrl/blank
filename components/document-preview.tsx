@@ -480,7 +480,7 @@ export const DocumentPreview = forwardRef<DocumentPreviewHandle, Props>(function
 
   const actions = (compact = false) => (
     <div className={cn("flex flex-wrap items-center gap-1.5", compact && "justify-end")}> 
-      <DocumentDownloadActions busy={busy} onDownload={onDownload} layout="inline" compact />
+      <DocumentDownloadActions doc={doc} busy={busy} onDownload={onDownload} layout="inline" compact />
       <Button type="button" variant="outline" size="sm" className="h-8 gap-1.5 bg-card px-2 text-[12px]" onClick={onCopyText}>
         {copied ? <Check className="size-3.5" aria-hidden="true" /> : <Copy className="size-3.5" aria-hidden="true" />}
         {t("copyText")}

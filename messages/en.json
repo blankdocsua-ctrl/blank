@@ -76,7 +76,8 @@
       "clear": "Clear search",
       "create": "Create",
       "freeBadge": "20 templates · 3 languages",
-      "sort": "Most needed first"
+      "sort": "Most needed first",
+      "categoryPages": "Categories"
     },
     "trustLine": "free • no registration • data stays in your browser",
     "disclaimer": "Templates are provided for information only and are not legal advice.",
@@ -207,7 +208,9 @@
     "progressLabel": "Form completion progress",
     "stepsLabel": "Form steps",
     "fillExampleTitle": "Do not want to start from scratch?",
-    "fillExampleHint": "We will put a realistic example into every field — replace it with your own data later."
+    "fillExampleHint": "We will put a realistic example into every field — replace it with your own data later.",
+    "blankPdf": "Blank form (to fill in by hand)",
+    "blankPdfHint": "Same fields, with lines for handwriting."
   },
   "DocumentPage": {
     "breadcrumbLabel": "Breadcrumb",
@@ -223,7 +226,15 @@
     "disclaimer": "Templates are provided for information only and are not legal advice. Check current requirements and consult a lawyer if needed.",
     "mistakesTitle": "Common mistakes",
     "mistakesSubtitle": "The mistakes that most often force people to redo the document.",
-    "formatsBadge": "A4 · 6 formats"
+    "formatsBadge": "A4 · 6 formats",
+    "ogBadge": "Template",
+    "exampleTitle": "Example of a completed document",
+    "exampleNote": "Example. All details are fictitious.",
+    "exampleCopy": "Copy the example",
+    "exampleCopied": "Example copied",
+    "exampleFill": "Fill the form with this example",
+    "exampleError": "Could not copy. Select the text manually.",
+    "blankHint": "Need paper? The download menu includes a blank form (to fill in by hand)."
   },
   "TemplateNotice": {
     "title": "The legal text is in Ukrainian",
@@ -238,7 +249,8 @@
     "local": "Data never leaves the browser",
     "analytics": "Documents and entered data never leave your browser. Visits are measured with privacy-friendly analytics without cookies.",
     "disclaimer": "Templates are provided for information only and are not legal advice.",
-    "copyright": "© 2026 Бланк"
+    "copyright": "© 2026 Бланк",
+    "categories": "Categories"
   },
   "NotFound": {
     "code": "404",
@@ -468,7 +480,7 @@
         },
         {
           "q": "How long can it be?",
-          "a": "By agreement, usually up to 15 calendar days per year. The exact period is set by the agreement."
+          "a": "By agreement between the parties — up to 30 calendar days per year. If the reason falls under Article 25 of the Law “On Leave”, the employer must grant the leave for the stated period."
         },
         {
           "q": "Is the employer's consent required?",
@@ -837,7 +849,7 @@
         },
         {
           "q": "Which goods cannot be exchanged?",
-          "a": "For example, underwear, perfume and jewellery of proper quality. The list is approved by Resolution No. 172 of the Cabinet of Ministers of Ukraine dated 19.03.1994."
+          "a": "Resolution No. 172 of 19.03.1994 was replaced by Cabinet of Ministers Resolution No. 1243 of 01.11.2024. The current list covers food, medicines, personal hygiene products, cosmetics and detergents without protective packaging, and goods cut to the buyer’s size. The template text still mentions No. 172 — replace it with No. 1243."
         },
         {
           "q": "How should I submit the application?",
@@ -1324,7 +1336,7 @@
     "zayava-pro-vydachu-kopiyi-trudovoyi-knyzhky": {
       "title": "Application for a copy of the employment record",
       "short": "Certified copies of your employment record and dismissal order.",
-      "intro": "Ask for certified copies of work documents: a copy of the dismissal order is guaranteed by Article 47 of the Labour Code, a copy of the employment record by Instruction No. 58.",
+      "intro": "Ask for certified copies of your employment documents: the dismissal order is covered by Article 47 of the Labour Code, and an extract from the employment record by Article 48 and Instruction No. 58.",
       "metaTitle": "Application for a copy of the employment record — free template",
       "metaDescription": "Application for a certified copy of the employment record and dismissal order: free PDF and Word.",
       "fields": {
@@ -1349,7 +1361,7 @@
       "help": [
         {
           "q": "Does an employee have a right to a copy?",
-          "a": "The employer issues a copy of the dismissal order under Article 47 of the Labour Code. A copy of the employment record is issued on request under the Instruction on keeping employment records (Ministry of Labour Order No. 58)."
+          "a": "The employer issues a copy of the dismissal order under Article 47 of the Labour Code. At the employee’s request, the employer makes entries in the employment record kept by the employee and issues a certified extract from it under Article 48 and clause 2.7 of Instruction No. 58."
         },
         {
           "q": "Can I get it after dismissal?",
@@ -2455,5 +2467,218 @@
     "pageLabel": "Page {current} of {total}",
     "copyText": "Copy text",
     "print": "Print"
+  },
+  "CategoryPages": {
+    "eyebrow": "Document category",
+    "breadcrumbHome": "Home",
+    "helpEyebrow": "Quick guide",
+    "helpTitle": "Help",
+    "helpSubtitle": "Answers to common questions about this category.",
+    "forWhatLabel": "What for:",
+    "documentsLabel": "Documents in this category",
+    "documentsCount": "Documents: {count}",
+    "otherTitle": "Other categories",
+    "ogBadge": "Category",
+    "items": {
+      "work": {
+        "h1": "Documents for work",
+        "metaTitle": "Work documents — leave requests and employer letters | Blank",
+        "metaDescription": "Ready-to-fill leave requests, resignation letters, transfer requests and employer certificates. Free PDF and Word.",
+        "intro": "These templates help when you arrange leave, change position, resign or ask your employer for a certificate. Fill in the form in your browser and download the finished document.",
+        "faq": [
+          {
+            "q": "How do I submit an application to my employer?",
+            "a": "Print it, sign it and hand it to HR or your manager. Keep a copy stamped as received — it proves the date you submitted it."
+          },
+          {
+            "q": "Can I fill the document in by hand?",
+            "a": "Yes. Download the PDF, print it and fill it in with a pen, or use the blank form with fixed lines."
+          },
+          {
+            "q": "Is there a deadline for submitting it?",
+            "a": "Annual leave dates are agreed in advance. For resignation at will, the law sets a two-week notice period. Confirm the exact timing with HR."
+          }
+        ],
+        "forWhat": {
+          "zayava-na-vidpustku": "Apply for annual paid leave.",
+          "zayava-pro-zvilnennya": "Resign at your own request.",
+          "zayava-vidpustka-za-vlasnyi-rakhunok": "Take leave without pay.",
+          "poyasnyuvalna-zapyska": "Give a written explanation for a disciplinary review.",
+          "zayava-na-pryjom-na-robotu": "Apply in writing for a position.",
+          "zayava-pro-perevedennya": "Ask to move to another position.",
+          "zayava-pro-vydachu-kharakterystyky": "Request a reference from your employer.",
+          "zayava-pro-vydachu-dovidky-pro-dokhody": "Get an income certificate for a bank or social service.",
+          "zayava-pro-vydachu-kopiyi-trudovoyi-knyzhky": "Get certified copies of your employment record and dismissal order.",
+          "zayava-pro-nepovnyi-robochyi-chas": "Agree on part-time work.",
+          "zayava-pro-dystantsiynu-robotu": "Arrange remote work."
+        }
+      },
+      "finance": {
+        "h1": "Loan and debt documents",
+        "metaTitle": "Loan receipts — borrowing and repayment | Blank",
+        "metaDescription": "Free receipts for lending money and for repaying a debt. Enter the amount, deadline and parties, then download PDF or Word.",
+        "intro": "A receipt confirms in writing that money was lent or that a debt was repaid. Complete it together with the other party, state the amount and deadline, and keep the signed copy.",
+        "faq": [
+          {
+            "q": "Is a receipt legally binding?",
+            "a": "Yes, a receipt can confirm that a loan agreement was made and its terms. State the parties, amount, repayment date and signatures clearly."
+          },
+          {
+            "q": "Do I need witnesses?",
+            "a": "The law does not require witnesses for the receipt itself, but they reduce the risk of a dispute about whether the money was actually handed over."
+          },
+          {
+            "q": "How do I prove a debt was repaid?",
+            "a": "Use a separate repayment receipt: it names the lender and borrower, the amount and the date, and confirms that there are no remaining claims."
+          },
+          {
+            "q": "Should I include passport details?",
+            "a": "They are optional. An identity document number helps identify the person if the details in the receipt are later disputed."
+          }
+        ],
+        "forWhat": {
+          "rozpyska-otrymannya-koshtiv": "Record the fact and terms of lending money.",
+          "rozpyska-povernennya-borgu": "Confirm that a debt has been repaid and reduce future disputes."
+        }
+      },
+      "housing": {
+        "h1": "Home and rental documents",
+        "metaTitle": "Apartment handover act — template | Blank",
+        "metaDescription": "Free apartment handover act: condition, meter readings, property and defects. Fill it in your browser and download PDF or Word.",
+        "intro": "A handover act is used when a landlord gives a flat to a tenant or takes it back after the tenancy. It records the condition, meter readings and property so that later disputes about the deposit are easier to resolve.",
+        "faq": [
+          {
+            "q": "When should the act be signed?",
+            "a": "On the day the keys and the flat are actually handed over, before the tenant moves in. When returning the flat — together with the landlord, after the inspection."
+          },
+          {
+            "q": "Do I need to record meter readings?",
+            "a": "Yes, they help split utility bills and confirm how much electricity, water and gas were used before the handover."
+          },
+          {
+            "q": "What should I do about defects?",
+            "a": "Describe them in the act or its annex and take photos. Signatures next to the description reduce the risk of a later dispute about who caused the damage."
+          },
+          {
+            "q": "How many copies are needed?",
+            "a": "Two, one for each party, signed and dated. Add a third for the agency if an agent is involved."
+          }
+        ],
+        "forWhat": {
+          "akt-pryjomu-peredachi-kvartyry": "Record the condition, meter readings and property at handover."
+        }
+      },
+      "consumer": {
+        "h1": "Consumer claims and complaints",
+        "metaTitle": "Consumer claims — exchange, repair, refund | Blank",
+        "metaDescription": "Claim templates for goods of good and poor quality: exchange, refund, repair. Free PDF and Word.",
+        "intro": "If a product does not fit or has a defect, a written claim sets out exactly what you want from the seller. Choose the right template, describe the product and the defect, and keep a copy with the date of submission.",
+        "faq": [
+          {
+            "q": "How long do I have to exchange a product of good quality?",
+            "a": "Fourteen days, not counting the day of purchase, unless the seller offers a longer period. The product must not have been used and its appearance, seals, labels and receipt must be kept."
+          },
+          {
+            "q": "How should I submit a claim?",
+            "a": "Prepare two copies. Leave one with the seller and keep the other with a receipt mark. You can also send it by registered mail with a description of the contents."
+          },
+          {
+            "q": "When can I ask for a refund for a defective product?",
+            "a": "For a significant defect, or if the seller cannot repair or replace the product within the statutory period. The exact ground depends on the situation and the warranty terms."
+          },
+          {
+            "q": "Which goods cannot be exchanged?",
+            "a": "Resolution No. 172 of 19.03.1994 was replaced by Cabinet of Ministers Resolution No. 1243 of 01.11.2024. The current list covers food, medicines, personal hygiene products, cosmetics and detergents without protective packaging, and goods cut to the buyer’s size. The template text still mentions No. 172 — replace it with No. 1243."
+          }
+        ],
+        "forWhat": {
+          "pretenziya-tovar-nalezhnoi-yakosti": "Exchange or return a product that does not fit.",
+          "pretenziya-tovar-nenalezhnoi-yakosti": "Ask for repair, replacement or a refund for a defect."
+        }
+      },
+      "personal": {
+        "h1": "Personal data documents",
+        "metaTitle": "Personal data consent and withdrawal | Blank",
+        "metaDescription": "Free templates for consent to personal data processing and for withdrawal of consent. Set the purpose, data list and term.",
+        "intro": "Consent allows a company or institution to process your data for a stated purpose; withdrawal stops that processing. Both documents are made in writing and remain in your hands.",
+        "faq": [
+          {
+            "q": "Why is consent needed?",
+            "a": "A controller processes personal data for specific and lawful purposes defined by your consent. State the data, purpose, term and any possible transfers."
+          },
+          {
+            "q": "How do I withdraw consent?",
+            "a": "Send a written statement to the controller. Give your name, the date of consent and the data concerned, and ask to stop processing and delete the data."
+          },
+          {
+            "q": "Can I change the purpose?",
+            "a": "Yes, you can give a new consent for another purpose, a shorter list of data or a shorter term. A new purpose needs a separate consent."
+          },
+          {
+            "q": "Are the data deleted immediately?",
+            "a": "The controller must stop processing and destroy the data if there is no other legal ground. Keep a copy of your request and proof of receipt."
+          }
+        ],
+        "forWhat": {
+          "zgoda-na-obrobku-personalnyh-danyh": "Allow your data to be processed for a specific purpose.",
+          "zayava-pro-vidklykannya-zhody-na-obrobku-danyh": "Withdraw consent and stop data processing."
+        }
+      },
+      "household": {
+        "h1": "Everyday documents",
+        "metaTitle": "Mail collection authorisation — template | Blank",
+        "metaDescription": "Free power of attorney for collecting postal items and correspondence. Name the representative, the office and the validity period.",
+        "intro": "A power of attorney for collecting mail is useful when you cannot pick up letters or parcels in person. Name the representative, the post office and the period — the template handles the rest.",
+        "faq": [
+          {
+            "q": "When do I need a mail power of attorney?",
+            "a": "When you cannot collect a letter or parcel yourself and want another person to do it. The postal operator may ask for the representative’s identity document."
+          },
+          {
+            "q": "Who can I authorise?",
+            "a": "A specific individual you trust. Give their full name and identity document details to avoid confusion."
+          },
+          {
+            "q": "Does it need to be notarised?",
+            "a": "The law does not require notarisation for collecting postal items. The operator may have its own rules, so check them in advance."
+          },
+          {
+            "q": "When does the authorisation end?",
+            "a": "On the date stated in it, or earlier if you revoke it and notify the representative and the post office."
+          }
+        ],
+        "forWhat": {
+          "dovirenist-na-otrymannya-korespondentsiyi": "Let another person collect your mail."
+        }
+      },
+      "appeals": {
+        "h1": "Requests to public authorities",
+        "metaTitle": "Public information request — template | Blank",
+        "metaDescription": "Free template for a public information request to a public authority. Describe the information, choose the form and method of reply.",
+        "intro": "A public information request helps you obtain official data that is not restricted by law. Describe what you need and choose how you want to receive the answer — the template handles the rest.",
+        "faq": [
+          {
+            "q": "Who should I send the request to?",
+            "a": "The information controller — a public authority, local government body, enterprise, institution or organisation that holds the information you need."
+          },
+          {
+            "q": "How long does a reply take?",
+            "a": "No later than five working days from receipt. For information about life protection or the environment — 48 hours. For a large volume of data the term may be extended to 20 working days."
+          },
+          {
+            "q": "Can the request be refused?",
+            "a": "Yes, only in cases provided by law. A refusal must be in writing, state the grounds and explain how it can be appealed."
+          },
+          {
+            "q": "How do I receive the answer?",
+            "a": "Give an email address, postal address or a way to collect it in person. The reply is provided in the form and manner you choose."
+          }
+        ],
+        "forWhat": {
+          "zapyt-na-publichnu-informatsiyu": "Obtain official information from a public authority."
+        }
+      }
+    },
+    "breadcrumbLabel": "Breadcrumb"
   }
 }

@@ -1,16 +1,15 @@
-import { copyFile, readdir, readFile, writeFile } from "node:fs/promises";
-import { join } from "node:path";
+import { copyFile, readdir, readFile, rename, writeFile } from "node:fs/promises";
+import { join, relative, sep } from "node:path";
 
 const OUT = "out";
-const LOCALES = ["en", "pl"];
 
-async function htmlFiles(dir) {
+async function walk(dir) {
   const entries = await readdir(dir, { withFileTypes: true });
   const files = [];
   for (const entry of entries) {
     const path = join(dir, entry.name);
-    if (entry.isDirectory()) files.push(...(await htmlFiles(path)));
-    else if (entry.name.endsWith(".html")) files.push(path);
+    if (entry.isDirectory()) files.push(...(await walk(path)));
+    else files.push(path);
   }
   return files;
 }
@@ -18,12 +17,23 @@ async function htmlFiles(dir) {
 // Конфіг `serve` лежить у корені, але CLI шукає його всередині теки, яку віддає.
 await copyFile("serve.json", join(OUT, "serve.json"));
 
-// Кореневий layout рендерить lang="uk"; для статичного експорту виставляємо мову кожної гілки.
-for (const locale of LOCALES) {
-  const files = await htmlFiles(join(OUT, locale));
-  for (const file of files) {
-    const html = await readFile(file, "utf8");
-    const next = html.replace(/<html([^>]*) lang="uk"/, `<html$1 lang="${locale}"`);
-    if (next !== html) await writeFile(file, next);
+// next/og зберігає статичні PNG без розширення. Додаємо .png, щоб будь-який
+// статичний хостинг віддавав правильний Content-Type без окремих правил.
+for (const file of await walk(OUT)) {
+  if (file.endsWith("opengraph-image")) {
+    await rename(file, `${file}.png`);
   }
+}
+
+// Кореневий layout рендерить lang="uk"; для статичного експорту виставляємо мову кожної гілки
+// і водночас оновлюємо посилання на перейменовані OG-картинки.
+for (const file of (await walk(OUT)).filter((item) => item.endsWith(".html"))) {
+  const html = await readFile(file, "utf8");
+  const rel = relative(OUT, file).split(sep).join("/");
+  const locale = rel.startsWith("en/") ? "en" : rel.startsWith("pl/") ? "pl" : null;
+  const localized = locale
+    ? html.replace(/<html([^>]*) lang="uk"/, `<html$1 lang="${locale}"`)
+    : html;
+  const next = localized.replace(/\/opengraph-image(?!\.png)(?=["'?\s])/g, "/opengraph-image.png");
+  if (next !== html) await writeFile(file, next);
 }

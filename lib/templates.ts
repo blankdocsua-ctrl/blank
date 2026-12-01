@@ -653,6 +653,29 @@ export function buildDocumentModel(
       return { blocks: [] };
   }
 }
+/** Порожній бланк: ті самі рядки шаблону, але без жодного введеного значення. */
+export function buildBlankDocumentModel(doc: DocumentDefinition): DocumentModel {
+  const values: Record<string, string> = {};
+  for (const field of doc.fields) values[field.name] = "";
+  const model = buildDocumentModel(doc, values);
+  const blankDate = /^\d{1,2}\s+\S+\s+\d{4}\s+р\./;
+  return {
+    blocks: model.blocks.map((block) =>
+      block.kind === "signatures"
+        ? {
+            ...block,
+            items: block.items.map((item) => ({
+              ...item,
+              text: blankDate.test(item.text)
+                ? item.text.replace(blankDate, "____ ________ 20__ р.")
+                : item.text,
+            })),
+          }
+        : block,
+    ),
+  };
+}
+
 /** Текст документа для кнопки «Копіювати» — той самий порядок, що в прев'ю. */
 export function documentToText(model: DocumentModel): string {
   const lines: string[] = [];

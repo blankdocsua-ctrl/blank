@@ -76,7 +76,8 @@
       "clear": "Wyczyść wyszukiwanie",
       "create": "Utwórz",
       "freeBadge": "20 szablonów · 3 języki",
-      "sort": "Najpotrzebniejsze najpierw"
+      "sort": "Najpotrzebniejsze najpierw",
+      "categoryPages": "Kategorie"
     },
     "trustLine": "bezpłatnie • bez rejestracji • dane pozostają w przeglądarce",
     "disclaimer": "Szablony są udostępniane w celach informacyjnych i nie stanowią porady prawnej.",
@@ -207,7 +208,9 @@
     "progressLabel": "Postęp wypełniania formularza",
     "stepsLabel": "Kroki formularza",
     "fillExampleTitle": "Nie chcesz zaczynać od zera?",
-    "fillExampleHint": "Wstawimy realistyczny przykład do wszystkich pól — potem zamienisz go na swoje dane."
+    "fillExampleHint": "Wstawimy realistyczny przykład do wszystkich pól — potem zamienisz go na swoje dane.",
+    "blankPdf": "Pusty formularz (do wypełnienia ręcznie)",
+    "blankPdfHint": "Te same pola, ale z liniami do wpisania ręcznie."
   },
   "DocumentPage": {
     "breadcrumbLabel": "Ścieżka nawigacji",
@@ -223,7 +226,15 @@
     "disclaimer": "Szablony są udostępniane w celach informacyjnych i nie stanowią porady prawnej. Sprawdź aktualne wymagania i w razie potrzeby skonsultuj się z prawnikiem.",
     "mistakesTitle": "Typowe błędy",
     "mistakesSubtitle": "Najczęstsze błędy, przez które dokument trzeba przerabiać.",
-    "formatsBadge": "A4 · 6 formatów"
+    "formatsBadge": "A4 · 6 formatów",
+    "ogBadge": "Szablon",
+    "exampleTitle": "Przykład wypełnionego dokumentu",
+    "exampleNote": "Przykład. Wszystkie dane są fikcyjne.",
+    "exampleCopy": "Kopiuj przykład",
+    "exampleCopied": "Przykład skopiowany",
+    "exampleFill": "Wypełnij formularz tym przykładem",
+    "exampleError": "Nie udało się skopiować. Zaznacz tekst ręcznie.",
+    "blankHint": "Potrzebujesz papieru? W menu pobierania jest pusty formularz (do wypełnienia ręcznie)."
   },
   "TemplateNotice": {
     "title": "Tekst prawny jest w języku ukraińskim",
@@ -238,7 +249,8 @@
     "local": "Dane nie opuszczają przeglądarki",
     "analytics": "Dokumenty i wprowadzone dane nie opuszczają przeglądarki. Do statystyk odwiedzin używamy anonimowej analityki bez plików cookie.",
     "disclaimer": "Szablony są udostępniane w celach informacyjnych i nie stanowią porady prawnej.",
-    "copyright": "© 2026 Бланк"
+    "copyright": "© 2026 Бланк",
+    "categories": "Kategorie"
   },
   "NotFound": {
     "code": "404",
@@ -468,7 +480,7 @@
         },
         {
           "q": "Na jak długo można go wziąć?",
-          "a": "Za zgodą stron zwykle do 15 dni kalendarzowych w roku. Konkretny okres określa porozumienie."
+          "a": "Za zgodą stron — do 30 dni kalendarzowych w roku. Jeśli przyczyna jest objęta artykułem 25 ustawy „O urlopach”, pracodawca musi udzielić urlopu na wskazany okres."
         },
         {
           "q": "Czy potrzebna jest zgoda pracodawcy?",
@@ -837,7 +849,7 @@
         },
         {
           "q": "Których towarów nie można wymienić?",
-          "a": "Na przykład bielizny, perfum i biżuterii odpowiedniej jakości. Wykaz zatwierdza uchwała Rady Ministrów Ukrainy nr 172 z 19.03.1994."
+          "a": "Uchwałę nr 172 z 19.03.1994 zastąpiono uchwałą Rady Ministrów Ukrainy nr 1243 z 01.11.2024. Obecny wykaz obejmuje żywność, leki, środki higieny osobistej, kosmetyki i detergenty bez opakowania ochronnego oraz towary przycięte na wymiar kupującego. W treści szablonu nadal jest nr 172 — zastąp go numerem 1243."
         },
         {
           "q": "Jak złożyć wniosek?",
@@ -1324,7 +1336,7 @@
     "zayava-pro-vydachu-kopiyi-trudovoyi-knyzhky": {
       "title": "Podanie o kopię dokumentacji pracy",
       "short": "Poświadczone kopie dokumentacji pracy i świadectwa pracy.",
-      "intro": "Poproś o poświadczone kopie dokumentów dotyczących pracy: kopię świadectwa pracy gwarantuje art. 47 Kodeksu pracy, kopię dokumentacji pracy — instrukcja nr 58.",
+      "intro": "Poproś o uwierzytelnione kopie dokumentów pracy: kopię wypowiedzenia lub rozwiązania umowy potwierdza artykuł 47 Kodeksu pracy, a wyciąg z dokumentacji zatrudnienia — artykuł 48 i instrukcja nr 58.",
       "metaTitle": "Podanie o kopię dokumentacji pracy — bezpłatny szablon",
       "metaDescription": "Podanie o poświadczoną kopię dokumentacji pracy i świadectwa pracy: bezpłatne PDF i Word.",
       "fields": {
@@ -1349,7 +1361,7 @@
       "help": [
         {
           "q": "Czy pracownik ma prawo do kopii?",
-          "a": "Kopię świadectwa pracy pracodawca wydaje na podstawie art. 47 Kodeksu pracy. Kopię dokumentacji pracy wydaje się na żądanie pracownika zgodnie z instrukcją prowadzenia dokumentacji pracowniczej (rozporządzenie MPiPS nr 58)."
+          "a": "Kopię nakazu rozwiązania umowy o pracę pracodawca wydaje na podstawie artykułu 47 Kodeksu pracy. Na wniosek pracownika pracodawca dokonuje wpisów w dokumentacji zatrudnienia przechowywanej przez pracownika i wydaje z niej uwierzytelniony wyciąg na podstawie artykułu 48 oraz punktu 2.7 instrukcji nr 58."
         },
         {
           "q": "Czy można je otrzymać po zwolnieniu?",
@@ -2455,5 +2467,218 @@
     "pageLabel": "Strona {current} z {total}",
     "copyText": "Kopiuj tekst",
     "print": "Drukuj"
+  },
+  "CategoryPages": {
+    "eyebrow": "Kategoria dokumentów",
+    "breadcrumbHome": "Strona główna",
+    "helpEyebrow": "Krótko",
+    "helpTitle": "Pomoc",
+    "helpSubtitle": "Odpowiedzi na najczęstsze pytania o tę kategorię.",
+    "forWhatLabel": "Do czego:",
+    "documentsLabel": "Dokumenty w tej kategorii",
+    "documentsCount": "Dokumentów: {count}",
+    "otherTitle": "Inne kategorie",
+    "ogBadge": "Kategoria",
+    "items": {
+      "work": {
+        "h1": "Dokumenty do pracy",
+        "metaTitle": "Dokumenty do pracy — wnioski i zaświadczenia | Blank",
+        "metaDescription": "Gotowe szablony wniosków o urlop, wypowiedzenia, przyjęcia do pracy, przeniesienia i zaświadczeń od pracodawcy. Bezpłatnie, PDF i Word.",
+        "intro": "Te szablony przydają się, gdy ustalasz urlop, zmieniasz stanowisko, odchodzisz z pracy albo prosisz pracodawcę o zaświadczenie. Formularz wypełnisz w przeglądarce i od razu pobierzesz gotowy dokument.",
+        "faq": [
+          {
+            "q": "Jak złożyć wniosek u pracodawcy?",
+            "a": "Wydrukuj, podpisz i przekaż do kadr lub przełożonemu. Zachowaj kopię z potwierdzeniem przyjęcia — potwierdza datę złożenia."
+          },
+          {
+            "q": "Czy mogę wypełnić dokument ręcznie?",
+            "a": "Tak. Pobierz PDF, wydrukuj i wypełnij piórem albo skorzystaj z pustego formularza z liniami do wpisania danych."
+          },
+          {
+            "q": "Czy jest termin na złożenie?",
+            "a": "Terminy urlopu wypoczynkowego ustala się z wyprzedzeniem. Przy wypowiedzeniu umowy prawo przewiduje dwa tygodnie okresu wypowiedzenia. Dokładny termin potwierdź w kadrach."
+          }
+        ],
+        "forWhat": {
+          "zayava-na-vidpustku": "Złóż wniosek o coroczny płatny urlop.",
+          "zayava-pro-zvilnennya": "Zrezygnuj z pracy na własną prośbę.",
+          "zayava-vidpustka-za-vlasnyi-rakhunok": "Weź urlop bezpłatny.",
+          "poyasnyuvalna-zapyska": "Złóż pisemne wyjaśnienie w sprawie dyscyplinarnej.",
+          "zayava-na-pryjom-na-robotu": "Złóż pisemny wniosek o zatrudnienie.",
+          "zayava-pro-perevedennya": "Poproś o przeniesienie na inne stanowisko.",
+          "zayava-pro-vydachu-kharakterystyky": "Poproś pracodawcę o opinię z pracy.",
+          "zayava-pro-vydachu-dovidky-pro-dokhody": "Uzyskaj zaświadczenie o wynagrodzeniu dla banku lub opieki społecznej.",
+          "zayava-pro-vydachu-kopiyi-trudovoyi-knyzhky": "Uzyskaj uwierzytelnione kopie dokumentów pracy.",
+          "zayava-pro-nepovnyi-robochyi-chas": "Uzgodnij pracę w niepełnym wymiarze.",
+          "zayava-pro-dystantsiynu-robotu": "Zorganizuj pracę zdalną."
+        }
+      },
+      "finance": {
+        "h1": "Dokumenty pożyczek i zwrotu długu",
+        "metaTitle": "Pokwitowania pożyczki i zwrotu długu | Blank",
+        "metaDescription": "Bezpłatne szablony pokwitowania pożyczki i zwrotu długu. Wpisz kwotę, termin i strony, a następnie pobierz PDF lub Word.",
+        "intro": "Pokwitowanie pisemnie potwierdza, że pieniądze pożyczono albo że dług zwrócono. Wypełnij je wspólnie z drugą stroną, podaj kwotę i termin, a podpisany egzemplarz zachowaj dla siebie.",
+        "faq": [
+          {
+            "q": "Czy pokwitowanie ma moc prawną?",
+            "a": "Tak, pokwitowanie może potwierdzać zawarcie umowy pożyczki i jej warunki. Ważne, by jasno wskazać strony, kwotę, termin zwrotu i podpisy."
+          },
+          {
+            "q": "Czy potrzebni są świadkowie?",
+            "a": "Prawo nie wymaga świadków samego pokwitowania, ale zmniejszają one ryzyko sporu o to, czy pieniądze rzeczywiście przekazano."
+          },
+          {
+            "q": "Jak potwierdzić zwrot długu?",
+            "a": "Użyj osobnego pokwitowania zwrotu: wskaż pożyczkodawcę, dłużnika, kwotę i datę oraz potwierdź, że nie ma dalszych roszczeń."
+          },
+          {
+            "q": "Czy wpisywać dane paszportu?",
+            "a": "Nie jest to obowiązkowe. Numer dokumentu tożsamości pomaga zidentyfikować stronę, jeśli dane w pokwitowaniu zostaną później zakwestionowane."
+          }
+        ],
+        "forWhat": {
+          "rozpyska-otrymannya-koshtiv": "Utrwal fakt i warunki pożyczenia pieniędzy.",
+          "rozpyska-povernennya-borgu": "Potwierdź zwrot długu i ogranicz przyszły spór."
+        }
+      },
+      "housing": {
+        "h1": "Dokumenty mieszkaniowe i wynajmu",
+        "metaTitle": "Protokół zdania mieszkania — szablon | Blank",
+        "metaDescription": "Bezpłatny szablon protokołu zdania mieszkania: stan, liczniki, wyposażenie i usterki. Wypełnij w przeglądarce i pobierz PDF lub Word.",
+        "intro": "Protokół zdania mieszkania przydaje się, gdy lokal przekazujesz najemcy lub odbierasz po zakończeniu najmu. Zapisuje stan, odczyty liczników i wyposażenie, co ułatwia późniejsze rozstrzyganie sporów o kaucję.",
+        "faq": [
+          {
+            "q": "Kiedy podpisać protokół?",
+            "a": "W dniu faktycznego przekazania kluczy i mieszkania, przed wprowadzeniem się. Przy zwrocie — wspólnie z wynajmującym, po oględzinach."
+          },
+          {
+            "q": "Czy trzeba zapisywać odczyty liczników?",
+            "a": "Tak, pomagają podzielić rachunki za media i potwierdzić, ile prądu, wody i gazu zużyto przed przekazaniem."
+          },
+          {
+            "q": "Co zrobić z usterkami?",
+            "a": "Opisz je w protokole lub załączniku i zrób zdjęcia. Podpisy przy opisie zmniejszają ryzyko sporu o to, kto uszkodził wyposażenie."
+          },
+          {
+            "q": "Ile kopii potrzeba?",
+            "a": "Dwie, po jednej dla każdej strony, z podpisami i datą. W razie potrzeby dodaj trzecią dla agencji."
+          }
+        ],
+        "forWhat": {
+          "akt-pryjomu-peredachi-kvartyry": "Zapisz stan mieszkania, liczniki i wyposażenie przy przekazaniu."
+        }
+      },
+      "consumer": {
+        "h1": "Roszczenia i reklamacje konsumenckie",
+        "metaTitle": "Reklamacje konsumenckie — wymiana, naprawa, zwrot | Blank",
+        "metaDescription": "Szablony reklamacji towaru dobrego i wadliwego: wymiana, zwrot pieniędzy, naprawa. Bezpłatnie, PDF i Word.",
+        "intro": "Jeśli towar nie pasuje albo ma wadę, pisemna reklamacja jasno określa, czego oczekujesz od sprzedawcy. Wybierz szablon, opisz towar i wadę, a kopię z datą złożenia zachowaj dla siebie.",
+        "faq": [
+          {
+            "q": "Ile mam czasu na wymianę dobrego towaru?",
+            "a": "Czternaście dni bez dnia zakupu, jeśli sprzedawca nie ogłosił dłuższego terminu. Towar nie może być używany, a jego wygląd, plomby, metki i dowód zakupu muszą zostać zachowane."
+          },
+          {
+            "q": "Jak złożyć reklamację?",
+            "a": "Przygotuj dwa egzemplarze. Jeden zostaw sprzedawcy, na drugim poproś o potwierdzenie przyjęcia. Możesz też wysłać przesyłkę poleconą z opisem zawartości."
+          },
+          {
+            "q": "Kiedy mogę żądać zwrotu pieniędzy za wadę?",
+            "a": "Przy istotnej wadzie albo gdy sprzedawca nie może naprawić lub wymienić towaru w ustawowym terminie. Podstawa zależy od sytuacji i warunków gwarancji."
+          },
+          {
+            "q": "Których towarów nie można wymieniać?",
+            "a": "Uchwałę nr 172 z 19.03.1994 zastąpiono uchwałą Rady Ministrów Ukrainy nr 1243 z 01.11.2024. Obecny wykaz obejmuje żywność, leki, środki higieny osobistej, kosmetyki i detergenty bez opakowania ochronnego oraz towary przycięte na wymiar kupującego. W treści szablonu nadal jest nr 172 — zastąp go numerem 1243."
+          }
+        ],
+        "forWhat": {
+          "pretenziya-tovar-nalezhnoi-yakosti": "Wymień lub zwróć towar, który nie pasuje.",
+          "pretenziya-tovar-nenalezhnoi-yakosti": "Zażądaj naprawy, wymiany lub zwrotu pieniędzy za wadę."
+        }
+      },
+      "personal": {
+        "h1": "Dokumenty dotyczące danych osobowych",
+        "metaTitle": "Zgoda na przetwarzanie danych osobowych i wycofanie | Blank",
+        "metaDescription": "Bezpłatne szablony zgody na przetwarzanie danych osobowych i wycofania zgody. Wpisz cel, zakres danych i termin.",
+        "intro": "Zgoda pozwala firmie lub instytucji przetwarzać Twoje dane w określonym celu, a jej wycofanie zatrzymuje przetwarzanie. Oba dokumenty sporządza się pisemnie i zachowuje u siebie.",
+        "faq": [
+          {
+            "q": "Po co jest zgoda?",
+            "a": "Administrator przetwarza dane osobowe w konkretnych i zgodnych z prawem celach określonych w zgodzie. Warto wskazać dane, cel, termin i ewentualne przekazanie."
+          },
+          {
+            "q": "Jak wycofać zgodę?",
+            "a": "Wyślij administratorowi pisemne oświadczenie. Podaj imię i nazwisko, datę zgody oraz zakres danych, a także poproś o zaprzestanie przetwarzania i usunięcie danych."
+          },
+          {
+            "q": "Czy można zmienić cel?",
+            "a": "Tak, można udzielić nowej zgody na inny cel, węższy zakres danych lub krótszy termin. Nowy cel wymaga odrębnej zgody."
+          },
+          {
+            "q": "Czy dane są usuwane od razu?",
+            "a": "Administrator musi zaprzestać przetwarzania i zniszczyć dane, jeśli nie ma innej podstawy prawnej. Zachowaj kopię wniosku i potwierdzenie jego otrzymania."
+          }
+        ],
+        "forWhat": {
+          "zgoda-na-obrobku-personalnyh-danyh": "Pozwól na przetwarzanie danych w określonym celu.",
+          "zayava-pro-vidklykannya-zhody-na-obrobku-danyh": "Wycofaj zgodę i zatrzymaj przetwarzanie danych."
+        }
+      },
+      "household": {
+        "h1": "Dokumenty codzienne",
+        "metaTitle": "Pełnomocnictwo do odbioru poczty — szablon | Blank",
+        "metaDescription": "Bezpłatny szablon pełnomocnictwa do odbioru przesyłek i korespondencji. Wskaż przedstawiciela, placówkę i okres ważności.",
+        "intro": "Pełnomocnictwo do odbioru poczty przydaje się, gdy nie możesz osobiście odebrać listu lub paczki. Wskaż przedstawiciela, placówkę i okres — resztę przygotuje szablon.",
+        "faq": [
+          {
+            "q": "Kiedy potrzebne jest pełnomocnictwo pocztowe?",
+            "a": "Gdy nie możesz osobiście odebrać listu lub przesyłki i chcesz, aby zrobiła to inna osoba. Operator może poprosić o dokument tożsamości przedstawiciela."
+          },
+          {
+            "q": "Komu można je udzielić?",
+            "a": "Konkretnej osobie fizycznej, do której masz zaufanie. Podaj pełne imię i nazwisko oraz dane dokumentu tożsamości, aby uniknąć pomyłek."
+          },
+          {
+            "q": "Czy trzeba je notarialnie poświadczyć?",
+            "a": "Do odbioru przesyłek pocztowych prawo nie wymaga poświadczenia notarialnego. Operator może mieć własne zasady — sprawdź je wcześniej."
+          },
+          {
+            "q": "Kiedy pełnomocnictwo wygasa?",
+            "a": "W podanym terminie lub wcześniej, jeśli je odwołasz i powiadomisz przedstawiciela oraz placówkę."
+          }
+        ],
+        "forWhat": {
+          "dovirenist-na-otrymannya-korespondentsiyi": "Pozwól innej osobie odbierać Twoją pocztę."
+        }
+      },
+      "appeals": {
+        "h1": "Wnioski i zapytania do urzędów",
+        "metaTitle": "Wniosek o informację publiczną — szablon | Blank",
+        "metaDescription": "Bezpłatny szablon wniosku o informację publiczną do organu władzy. Opisz potrzebną informację, wybierz formę i sposób odpowiedzi.",
+        "intro": "Wniosek o informację publiczną pomaga uzyskać oficjalne dane, które nie są objęte prawnym ograniczeniem dostępu. Opisz, czego potrzebujesz, i wybierz sposób odpowiedzi — resztę przygotuje szablon.",
+        "faq": [
+          {
+            "q": "Do kogo złożyć wniosek?",
+            "a": "Do dysponenta informacji — organu władzy, samorządu, przedsiębiorstwa, instytucji lub organizacji, która posiada potrzebne informacje."
+          },
+          {
+            "q": "Ile czeka się na odpowiedź?",
+            "a": "Nie dłużej niż pięć dni roboczych od otrzymania wniosku. Przy informacjach o ochronie życia lub środowiska — 48 godzin. Przy dużej ilości danych termin można przedłużyć do 20 dni roboczych."
+          },
+          {
+            "q": "Czy można odmówić?",
+            "a": "Tak, tylko w przypadkach przewidzianych prawem. Odmowa musi być pisemna, z podaniem przyczyn i informacją o sposobie odwołania."
+          },
+          {
+            "q": "Jak otrzymać odpowiedź?",
+            "a": "Wskaż e-mail, adres pocztowy lub sposób odbioru osobistego. Odpowiedź przekazuje się w wybranej formie i sposób."
+          }
+        ],
+        "forWhat": {
+          "zapyt-na-publichnu-informatsiyu": "Uzyskaj oficjalną informację od organu władzy."
+        }
+      }
+    },
+    "breadcrumbLabel": "Ścieżka nawigacji"
   }
 }

@@ -11,7 +11,8 @@
     "deploy": "npm run verify:urls && wrangler pages deploy out --project-name=blank-ua --branch=blank-ua --commit-dirty=true",
     "dev:admin": "wrangler pages dev out",
     "build:prod": "node scripts/build-prod.mjs",
-    "verify:urls": "node scripts/verify-urls.mjs"
+    "verify:urls": "node scripts/verify-urls.mjs",
+    "indexnow": "node scripts/indexnow.mjs"
   },
   "dependencies": {
     "@radix-ui/react-accordion": "^1.2.12",

@@ -3,10 +3,11 @@
 import { useMemo, useState } from "react";
 import { X } from "lucide-react";
 import { DocumentCard, type DocumentCardData } from "@/components/document-card";
+import { Link } from "@/i18n/navigation";
 import type { Category } from "@/lib/documents";
 import { cn } from "@/lib/utils";
 
-type CatalogCategory = { id: Category; label: string };
+type CatalogCategory = { id: Category; label: string; href: string };
 
 type DocumentCatalogProps = {
   documents: DocumentCardData[];
@@ -17,6 +18,7 @@ type DocumentCatalogProps = {
     sort: string;
     clear: string;
     create: string;
+    categoryPages: string;
   };
 };
 
@@ -65,6 +67,22 @@ export function DocumentCatalog({ documents, categories, labels }: DocumentCatal
               />
               {item.label}
             </button>
+          ))}
+        </div>
+
+        <div className="mt-2.5 flex flex-wrap items-baseline gap-x-3 gap-y-1 border-t border-border/70 px-1 pt-2.5 text-[12px]">
+          <span className="font-extrabold uppercase tracking-[0.08em] text-ink-muted">
+            {labels.categoryPages}:
+          </span>
+          {categories.map((item) => (
+            <Link
+              key={item.id}
+              href={item.href}
+              data-category={item.id}
+              className="font-bold text-ink-soft underline decoration-border underline-offset-2 transition-colors hover:text-[color:var(--cat)] hover:decoration-[color:var(--cat-border)]"
+            >
+              {item.label}
+            </Link>
           ))}
         </div>
       </div>

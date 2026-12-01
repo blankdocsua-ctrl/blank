@@ -6,7 +6,7 @@ import { ToolCatalog } from "@/components/tools/tool-catalog";
 import { toolIndexMessages } from "@/lib/client-messages";
 import { routing, type Locale } from "@/i18n/routing";
 import { INDEX_TOOLS } from "@/lib/tools";
-import { absoluteUrl, localeAlternates, localePath, ogImageUrl, SITE_URL } from "@/lib/site";
+import { absoluteUrl, localeAlternates, localePath, SITE_URL } from "@/lib/site";
 
 type PageProps = { params: Promise<{ locale: string }> };
 
@@ -16,7 +16,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const t = await getTranslations({ locale, namespace: "Tools" });
   const path = "/tools";
   const canonical = absoluteUrl(localePath(locale, path));
-  const image = ogImageUrl(locale);
+  const image = `${canonical}opengraph-image.png`;
   return {
     metadataBase: new URL(SITE_URL),
     title: { absolute: t("metaTitle") },
@@ -43,6 +43,16 @@ export default async function ToolsPage({ params }: PageProps) {
   const t = await getTranslations("Tools");
   const clientMessages = toolIndexMessages(await getMessages());
   const pageUrl = absoluteUrl(localePath(locale, "/tools"));
+  const homeUrl = absoluteUrl(localePath(locale, "/"));
+
+  const breadcrumbJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: t("home"), item: homeUrl },
+      { "@type": "ListItem", position: 2, name: t("title"), item: pageUrl },
+    ],
+  };
 
   const collectionJsonLd = {
     "@context": "https://schema.org",
@@ -65,6 +75,7 @@ export default async function ToolsPage({ params }: PageProps) {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(collectionJsonLd).replace(/</g, "\\u003c") }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd).replace(/</g, "\\u003c") }} />
       <NextIntlClientProvider messages={clientMessages}>
         <ToolCatalog />
       </NextIntlClientProvider>

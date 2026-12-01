@@ -15,18 +15,19 @@ import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/
 import { Badge } from "@/components/ui/badge";
 import { DocumentCard } from "@/components/document-card";
 import { DocumentWorkspaceLoader } from "@/components/document-workspace-loader";
+import { ExampleDocument } from "@/components/example-document";
 import { CategoryPill } from "@/components/category-pill";
 import { ShareButton } from "@/components/share-button";
 import { Link } from "@/i18n/navigation";
 import { documentPageMessages } from "@/lib/client-messages";
 import { routing, type Locale } from "@/i18n/routing";
+import { categoryPath } from "@/lib/categories";
 import { DOCUMENTS, documentsByCategory, getDocument } from "@/lib/documents";
 import { sortByPopularity } from "@/lib/popularity";
 import {
   absoluteUrl,
   localeAlternates,
   localePath,
-  ogImageUrl,
   SITE_URL,
 } from "@/lib/site";
 
@@ -48,7 +49,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const canonical = absoluteUrl(localePath(locale, path));
   const title = t(`${slug}.metaTitle`);
   const description = t(`${slug}.metaDescription`);
-  const image = ogImageUrl(locale);
+  const image = `${canonical}opengraph-image.png`;
 
   return {
     metadataBase: new URL(SITE_URL),
@@ -95,9 +96,13 @@ export default async function DocumentPage({ params }: PageProps) {
   const scenario = td(`${slug}.scenario`);
   const help = td.raw(`${slug}.help`) as { q: string; a: string }[];
   const mistakes = (td.raw(`${slug}.mistakes`) ?? []) as string[];
+  const nextSteps = (td.raw(`${slug}.nextSteps`) ?? []) as string[];
 
   const pageUrl = absoluteUrl(localePath(locale, `/documents/${slug}`));
   const homeUrl = absoluteUrl(localePath(locale, "/"));
+  const categoryUrl = absoluteUrl(localePath(locale, categoryPath(doc.category)));
+  const categoryLabel = tc(doc.category);
+  const tw = await getTranslations({ locale, namespace: "Workspace" });
 
   const breadcrumbJsonLd = {
     "@context": "https://schema.org",
@@ -110,7 +115,13 @@ export default async function DocumentPage({ params }: PageProps) {
         name: t("breadcrumbDocuments"),
         item: `${homeUrl}#documents`,
       },
-      { "@type": "ListItem", position: 3, name: title, item: pageUrl },
+      {
+        "@type": "ListItem",
+        position: 3,
+        name: categoryLabel,
+        item: categoryUrl,
+      },
+      { "@type": "ListItem", position: 4, name: title, item: pageUrl },
     ],
   };
 
@@ -121,6 +132,22 @@ export default async function DocumentPage({ params }: PageProps) {
       "@type": "Question",
       name: item.q,
       acceptedAnswer: { "@type": "Answer", text: item.a },
+    })),
+  };
+
+  const howToJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    name: tw("nextStepsTitle"),
+    description: intro,
+    url: pageUrl,
+    inLanguage: locale === "uk" ? "uk-UA" : locale === "en" ? "en-US" : "pl-PL",
+    step: nextSteps.map((step, index) => ({
+      "@type": "HowToStep",
+      position: index + 1,
+      name: step,
+      text: step,
+      url: `${pageUrl}#next-steps`,
     })),
   };
 
@@ -147,6 +174,12 @@ export default async function DocumentPage({ params }: PageProps) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd).replace(/</g, "\\u003c") }}
       />
+      {nextSteps.length > 0 && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(howToJsonLd).replace(/</g, "\\u003c") }}
+        />
+      )}
 
       <div data-category={doc.category} className="document-route">
         <section className="relative overflow-hidden border-b border-border/60 pb-7 pt-5 sm:pb-9 sm:pt-7">
@@ -162,6 +195,13 @@ export default async function DocumentPage({ params }: PageProps) {
               <ChevronRight className="size-3" aria-hidden="true" />
               <Link href="/#documents" className="transition-colors hover:text-primary">
                 {t("breadcrumbDocuments")}
+              </Link>
+              <ChevronRight className="size-3" aria-hidden="true" />
+              <Link
+                href={categoryPath(doc.category)}
+                className="transition-colors hover:text-primary"
+              >
+                {categoryLabel}
               </Link>
               <ChevronRight className="size-3" aria-hidden="true" />
               <span className="line-clamp-1 text-ink-soft" aria-current="page">
@@ -190,6 +230,9 @@ export default async function DocumentPage({ params }: PageProps) {
                 </p>
                 <p className="mt-2 max-w-[62ch] text-[12px] leading-5 text-ink-muted">
                   <span className="font-extrabold text-ink-soft">{t("scenarioLabel")}</span> {scenario}
+                </p>
+                <p className="mt-1.5 max-w-[62ch] text-[12px] leading-5 text-ink-muted">
+                  {t("blankHint")}
                 </p>
               </div>
 
@@ -222,6 +265,8 @@ export default async function DocumentPage({ params }: PageProps) {
             </span>
           </div>
         </section>
+
+        <ExampleDocument doc={doc} />
 
         <section className="border-y border-border/70 bg-surface/35 py-12 sm:py-14">
           <div className="container-page grid gap-8 lg:grid-cols-[0.38fr_0.62fr] lg:gap-14">
