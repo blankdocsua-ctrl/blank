@@ -35,3 +35,6 @@ pnpm-debug.log*
 
 # local verification screenshots
 /_verify
+
+# local Cloudflare deploy token (never commit)
+/key.txt
